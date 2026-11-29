@@ -16,6 +16,79 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "usufruttuario-affitto-sfratto-inquilino",
+    title: "Usufruttuario e affitto: chi può affittare la casa e chi può sfrattare l'inquilino",
+    description: "Usufruttuario e affitto: chi firma il contratto, chi incassa i canoni, chi può fare lo sfratto e cosa succede all'inquilino quando l'usufrutto finisce.",
+    excerpt: "Casa in usufrutto data in affitto: firma e incassa l'usufruttuario, che è anche chi può fare lo sfratto. Quando l'usufrutto finisce il nudo proprietario subentra, ma il contratto con data certa prosegue fino a cinque anni. Errori da evitare e documenti da preparare.",
+    lead: "Genitori usufruttuari, figli nudi proprietari e un inquilino che non paga: ecco chi deve firmare, chi incassa e chi agisce in Tribunale, prima e dopo la fine dell'usufrutto.",
+    publishedAt: "2026-11-29",
+    updatedAt: "2026-11-29",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-11-29. Keyword: usufruttuario affitto, vol 110, KD 0.",
+    html: `<p>Capita spesso: i genitori donano la casa ai figli <strong>riservandosi l'usufrutto</strong>, oppure un immobile arriva in eredità diviso tra chi ha l'usufrutto e chi ha la nuda proprietà. Poi la casa viene affittata e, prima o poi, sorge la domanda: <strong>usufruttuario e affitto</strong>, chi decide? Chi firma il contratto, chi incassa il canone e, se l'inquilino smette di pagare, <strong>chi può fare lo sfratto</strong>? Questa guida è pensata per chi è usufruttuario o nudo proprietario di un immobile dato in locazione e vuole sapere come muoversi senza errori.</p>
+
+<h2>Usufrutto e nuda proprietà in due parole</h2>
+<p>L'<strong>usufruttuario</strong> è chi ha il diritto di usare l'immobile e di trarne ogni utilità, rispettandone la destinazione: può abitarlo oppure affittarlo e incassare i canoni. Il <strong>nudo proprietario</strong> è il titolare della proprietà "spogliata" del godimento: finché dura l'usufrutto non può usare la casa né affittarla, ma quando l'usufrutto finisce diventa pieno proprietario.</p>
+<p>L'usufrutto non è eterno: non può durare oltre la vita dell'usufruttuario e, se è stato costituito a tempo, finisce alla scadenza. Questo dettaglio, come vedremo, è decisivo per la sorte del contratto di affitto.</p>
+
+<h2>Usufruttuario e affitto: chi può affittare la casa in usufrutto</h2>
+<p>La regola è semplice: <strong>affitta l'usufruttuario</strong>. È lui che ha il godimento dell'immobile, quindi è lui a firmare il contratto come locatore, a registrarlo all'Agenzia delle Entrate e a scegliere il regime fiscale (anche la cedolare secca). I canoni sono "frutti civili" dell'immobile e spettano a lui, giorno per giorno, per tutta la durata dell'usufrutto. Sempre a lui spetta dichiarare quei redditi.</p>
+<p>Il nudo proprietario, invece, durante l'usufrutto non ha titolo per dare la casa in affitto da solo: un contratto firmato solo da lui non è opponibile all'usufruttuario. Può però <strong>partecipare al contratto</strong> insieme all'usufruttuario: è una scelta prudente quando si vuole che l'accordo regga anche dopo la fine dell'usufrutto, perché chiarisce fin da subito che anche lui ne accetta durata e condizioni.</p>
+<h3>Attenzione: il diritto di abitazione non si affitta</h3>
+<p>L'usufrutto va distinto dal <strong>diritto di abitazione</strong> (per esempio quello che spetta al coniuge rimasto vedovo sulla casa familiare). Chi ha solo il diritto di abitazione può viverci, ma <strong>non può dare la casa in locazione</strong>: la legge lo vieta espressamente. Prima di firmare, quindi, verifica con precisione quale diritto risulta dall'atto di donazione, dalla successione o dalla visura catastale.</p>
+
+<h2>Chi può fare lo sfratto all'inquilino</h2>
+<p>Se l'inquilino non paga o il contratto è scaduto, lo sfratto lo promuove <strong>il locatore</strong>, cioè chi ha firmato il contratto. Quando la casa è in usufrutto e il contratto l'ha firmato l'usufruttuario, è quindi l'<strong>usufruttuario</strong> a intimare lo sfratto per morosità o per finita locazione davanti al Tribunale. Se il nudo proprietario non ha firmato il contratto, non ne è parte e, finché l'usufrutto è in corso, di norma non è lui a dover agire.</p>
+<p>Questo vale anche nel caso più comune: genitore anziano usufruttuario, figlio nudo proprietario che segue le pratiche. Il figlio può aiutare, raccogliere i documenti e parlare con l'avvocato, ma l'atto di sfratto va fatto <strong>in nome dell'usufruttuario</strong>, che firma la procura all'avvocato. Se il genitore non è più in grado di firmare, serve uno strumento adeguato (una procura valida o, nei casi più delicati, un amministratore di sostegno): è un aspetto da verificare prima di partire, perché un errore sulla parte che agisce può far perdere mesi.</p>
+<h3>Cosa preparare per lo sfratto</h3>
+<ul>
+<li>Il <strong>contratto di locazione</strong> registrato e le eventuali proroghe.</li>
+<li>L'<strong>atto da cui nasce l'usufrutto</strong> (donazione con riserva, testamento, dichiarazione di successione) o almeno una visura catastale aggiornata.</li>
+<li>Il <strong>prospetto dei canoni non pagati</strong>, mese per mese, e le eventuali diffide già inviate.</li>
+<li>I dati anagrafici dell'usufruttuario e, se diverso, di chi lo rappresenta.</li>
+</ul>
+<p>Per il resto la procedura è quella ordinaria della convalida di sfratto: intimazione, udienza davanti al giudice e, se l'inquilino non si oppone, provvedimento che ordina il rilascio. Se vuoi un quadro completo dei passaggi, trovi i dettagli nella pagina dedicata allo <a href="/servizi/sfratto-per-morosita/">sfratto per morosità</a>.</p>
+
+<h2>Cosa succede all'affitto quando finisce l'usufrutto</h2>
+<p>È il punto che crea più problemi. Quando l'usufrutto si estingue (tipicamente per la <strong>morte dell'usufruttuario</strong>), il nudo proprietario diventa pieno proprietario. E l'inquilino? Il Codice civile prevede che i contratti di locazione firmati dall'usufruttuario, se risultano da un atto con <strong>data certa anteriore</strong> (la registrazione del contratto la attribuisce), <strong>continuano per la durata stabilita, ma non oltre cinque anni</strong> dalla fine dell'usufrutto.</p>
+<p>Se invece l'usufrutto era stato costituito <strong>a tempo</strong> e finisce per scadenza del termine, la tutela dell'inquilino è molto più corta: il contratto dura al massimo per l'anno in corso.</p>
+<p>In pratica, per il nudo proprietario che diventa pieno proprietario:</p>
+<ul>
+<li>da quel momento <strong>è lui il locatore</strong>: i canoni successivi spettano a lui e va comunicato all'inquilino a chi pagare;</li>
+<li>i <strong>canoni arretrati</strong> maturati prima della morte dell'usufruttuario restano un credito dell'usufruttuario e passano ai suoi eredi;</li>
+<li>se l'inquilino non paga dopo il subentro, è il <strong>nuovo proprietario</strong> a poter agire con lo sfratto per morosità;</li>
+<li>quando il contratto arriva alla scadenza (o al limite dei cinque anni) e l'inquilino non lascia la casa, si procede con lo sfratto per finita locazione o con l'azione di rilascio più adatta al caso.</li>
+</ul>
+<p>Con i contratti di lunga durata come il 4+4, il coordinamento tra il limite dei cinque anni e le regole sulla durata e sul rinnovo delle locazioni abitative non è sempre automatico: conviene farlo valutare caso per caso prima di inviare disdette o avviare cause. Se il proprietario era già defunto o subentrano più eredi, può esserti utile anche la guida su <a href="/blog/successione-contratto-locazione-morte-locatore/">cosa succede al contratto di locazione alla morte del locatore</a>.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Far firmare il contratto al solo nudo proprietario</strong> mentre l'usufrutto è in corso: si crea un rapporto confuso, difficile da far valere.</li>
+<li><strong>Intimare lo sfratto a nome della persona sbagliata</strong> (il figlio nudo proprietario invece del genitore usufruttuario): l'errore sulla parte può costare il rigetto e mesi di ritardo.</li>
+<li><strong>Affittare una casa su cui si ha solo il diritto di abitazione</strong>: la locazione non è consentita.</li>
+<li><strong>Non registrare il contratto</strong>: la locazione non registrata è nulla per legge e, comunque, senza data certa anteriore il nudo proprietario non è tenuto a rispettarla dopo la fine dell'usufrutto.</li>
+<li><strong>Dimenticare di avvisare l'inquilino</strong> del cambio di locatore dopo la morte dell'usufruttuario: i pagamenti finiscono sul conto sbagliato e la morosità diventa difficile da dimostrare.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>L'usufruttuario può affittare senza il consenso del nudo proprietario?</h3>
+<p>Sì. Il godimento della casa spetta all'usufruttuario, che può affittarla da solo. Il consenso del nudo proprietario non è necessario, ma la sua partecipazione al contratto rende l'accordo più solido per il futuro.</p>
+<h3>Il nudo proprietario può sfrattare l'inquilino dell'usufruttuario?</h3>
+<p>Finché l'usufrutto è in corso, di regola no: il locatore è l'usufruttuario ed è lui ad agire. Il nudo proprietario potrà farlo quando, finito l'usufrutto, sarà subentrato nel contratto o potrà chiedere il rilascio dell'immobile.</p>
+<h3>Alla morte dell'usufruttuario l'inquilino deve andarsene subito?</h3>
+<p>No, se il contratto ha data certa anteriore (per esempio perché registrato): prosegue per la durata stabilita, ma non oltre cinque anni dalla fine dell'usufrutto. Nel frattempo i canoni vanno pagati al nuovo pieno proprietario.</p>
+<h3>Chi paga le riparazioni della casa affittata in usufrutto?</h3>
+<p>In linea generale le spese di manutenzione ordinaria sono a carico dell'usufruttuario, quelle straordinarie del nudo proprietario. Nei rapporti con l'inquilino, però, è il locatore a rispondere degli obblighi del contratto, anche per le riparazioni.</p>
+
+<h2>In conclusione</h2>
+<p>Con una casa in usufrutto il primo passo è sempre lo stesso: <strong>capire chi è il locatore</strong>. È lui che affitta, incassa e, se serve, fa lo sfratto. Quando l'usufrutto finisce, il nudo proprietario subentra ma deve rispettare i limiti previsti dalla legge. Mettere in ordine contratto, atti e documenti prima di agire evita gli errori più costosi.</p>
+<p>Se hai un inquilino che non paga in un immobile in usufrutto, o non sai chi debba firmare, il team di Sfratto Sicuro può aiutarti a impostare la pratica nel modo giusto: scopri il servizio di <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<p><small>Riferimenti normativi: artt. 820 («Frutti naturali e frutti civili»), 821 («Acquisto dei frutti»), 979 («Durata»), 981 («Contenuto del diritto di usufrutto»), 999 («Locazioni concluse dall'usufruttuario»), 1004 («Spese a carico dell'usufruttuario»), 1005 («Riparazioni straordinarie»), 1014 («Estinzione dell'usufrutto»), 1024 («Divieto di cessione») e 2704 («Data della scrittura privata nei confronti dei terzi») c.c.; art. 1, comma 346, L. 30 dicembre 2004, n. 311; artt. 657 («Intimazione di licenza e di sfratto per finita locazione») e 658 («Intimazione di sfratto per morosità») c.p.c.; art. 26 D.P.R. 22 dicembre 1986, n. 917 («Imputazione dei redditi fondiari»).</small></p>
+<p><em>Contenuto a scopo informativo, aggiornato a novembre 2026: non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "ospitare-persona-casa-in-affitto",
     title: "Ospitare una persona in casa in affitto: cosa può fare il proprietario",
     description: "Ospitare una persona in casa in affitto: l'inquilino può farlo? Limiti, differenza con la sublocazione, ospiti stranieri e tutele del proprietario.",
