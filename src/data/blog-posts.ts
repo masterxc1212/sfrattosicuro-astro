@@ -16,6 +16,94 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "cedolare-secca-codice-tributo-acconti-f24",
+    title: "Cedolare secca: codice tributo F24, acconti e saldo",
+    description: "Cedolare secca e codice tributo F24: 1840, 1841 e 1842, quanto pagare di acconto e saldo, scadenze di giugno e novembre e cosa fare se salti un versamento.",
+    excerpt: "Per pagare la cedolare secca con l'F24 servono tre codici tributo: 1840, 1841 e 1842. Quanto vale l'acconto, quando si paga, cosa cambia con il 730 e come rimediare se hai saltato una scadenza.",
+    lead: "Saldo a giugno, acconti a giugno e novembre, tre codici tributo e un campo \"anno di riferimento\" che fa sbagliare molti: la guida pratica per il proprietario che paga la cedolare secca.",
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-07. Keyword: cedolare secca codice tributo, vol 1300, KD 0.",
+    html: `<p>Hai scelto la <strong>cedolare secca</strong> per il tuo affitto e ora devi pagarla? Oppure il commercialista ti ha mandato un promemoria e non sai se tocca a te versare qualcosa? In questa guida per il proprietario che affitta trovi il <strong>codice tributo della cedolare secca</strong> da usare nel modello F24, le scadenze di saldo e acconti, quanto si versa e cosa fare se una scadenza è già passata.</p>
+
+<h2>Cedolare secca: cosa si paga e quando</h2>
+<p>La cedolare secca è un'imposta "sostitutiva": al posto dell'IRPEF (l'imposta sul reddito delle persone fisiche) e delle addizionali, sul canone di affitto si paga un'aliquota fissa, di regola il 21% per i contratti a canone libero e il 10% per quelli a canone concordato. Sostituisce anche l'imposta di registro e il bollo sul contratto. Se vuoi capire se ti conviene, trovi i dettagli nella nostra guida sulla <a href="/blog/cedolare-secca-affitto/">cedolare secca sull'affitto e quando conviene</a>.</p>
+<p>Il pagamento segue lo stesso calendario delle imposte sui redditi. Ogni anno le scadenze sono due:</p>
+<ul>
+<li><strong>entro il 30 giugno</strong>: il <strong>saldo</strong> della cedolare dell'anno precedente e il <strong>primo acconto</strong> dell'anno in corso (con possibilità di pagare entro il 30 luglio aggiungendo lo 0,40%);</li>
+<li><strong>entro il 30 novembre</strong>: il <strong>secondo acconto</strong> (o l'acconto unico, se l'importo è basso).</li>
+</ul>
+
+<h2>Il codice tributo della cedolare secca nel modello F24</h2>
+<p>Se paghi tu direttamente, usi il modello F24 (il modulo con cui si pagano le imposte, in banca, in posta o online), nella <strong>Sezione Erario</strong>. I codici tributo della cedolare secca sono tre:</p>
+<ul>
+<li><strong>1840</strong> – cedolare secca locazioni, <strong>acconto prima rata</strong>;</li>
+<li><strong>1841</strong> – cedolare secca locazioni, <strong>acconto seconda rata o acconto in unica soluzione</strong>;</li>
+<li><strong>1842</strong> – cedolare secca locazioni, <strong>saldo</strong>.</li>
+</ul>
+<p>Un dettaglio che fa sbagliare molti: il campo <strong>"anno di riferimento"</strong>. Per gli acconti (1840 e 1841) si indica l'anno in corso, cioè quello per cui stai anticipando l'imposta. Per il saldo (1842) si indica l'anno a cui il saldo si riferisce, cioè l'anno precedente. Esempio: a giugno 2026 il saldo riguarda il 2025 (anno 2025), mentre il primo acconto riguarda il 2026 (anno 2026).</p>
+
+<h2>Quanto si paga di acconto</h2>
+<p>Con il metodo più usato, detto "storico", l'acconto è pari al <strong>100% della cedolare dovuta per l'anno precedente</strong>, cioè l'importo che risulta dalla dichiarazione dei redditi (modello 730 o Redditi). Poi:</p>
+<ul>
+<li>se la cedolare dell'anno precedente <strong>non supera 51,65 euro</strong>, l'acconto non è dovuto;</li>
+<li>se l'acconto è <strong>inferiore a 257,52 euro</strong>, si paga in un'unica soluzione entro il 30 novembre (codice 1841);</li>
+<li>se è di <strong>257,52 euro o più</strong>, si divide in due rate: <strong>40% entro il 30 giugno</strong> (codice 1840) e <strong>60% entro il 30 novembre</strong> (codice 1841).</li>
+</ul>
+<p>Chi esercita attività per cui sono previsti gli ISA (gli indici di affidabilità fiscale, legati alla partita IVA), anche in regime forfetario, versa invece due rate del 50%, con scadenze che possono essere prorogate: in quel caso verifica con il tuo consulente.</p>
+<p><strong>Esempio.</strong> Nel 2025 hai incassato 9.600 euro di canoni con cedolare al 21%: la cedolare 2025 è 2.016 euro. Per il 2026 l'acconto è quindi 2.016 euro: 806,40 euro entro il 30 giugno 2026 e 1.209,60 euro entro il 30 novembre 2026.</p>
+
+<h3>Il primo anno non si paga l'acconto</h3>
+<p>Se il 2026 è il primo anno in cui hai scelto la cedolare secca, con il metodo storico non c'è una base dell'anno prima su cui calcolare l'acconto: quindi, in generale, <strong>il primo anno l'acconto non è dovuto</strong> e paghi tutto con il saldo, a giugno dell'anno successivo.</p>
+
+<h3>Quando conviene il metodo "previsionale"</h3>
+<p>Se quest'anno incasserai molto meno dell'anno scorso (contratto finito, casa rimasta sfitta, canone ridotto, revoca della cedolare), puoi calcolare l'acconto sulla base di quanto prevedi di dovere davvero: è il <strong>metodo previsionale</strong>. Il rischio è sbagliare per difetto: se alla fine l'acconto versato risulta insufficiente, sulla differenza scattano sanzioni e interessi.</p>
+
+<h2>Se presenti il 730 con un datore di lavoro o l'INPS</h2>
+<p>Se presenti il <strong>modello 730</strong> e hai un <strong>sostituto d'imposta</strong> (il datore di lavoro o l'ente che paga la pensione), saldo e acconti della cedolare vengono <strong>trattenuti direttamente in busta paga o sulla pensione</strong>: il saldo e il primo acconto dalla busta paga di luglio (per i pensionati da agosto o settembre), il secondo acconto a novembre. Se lo stipendio o la pensione di novembre non bastano, la parte mancante viene trattenuta a dicembre con una piccola maggiorazione di interessi.</p>
+<p>Devi pagare tu con l'F24 se presenti il modello Redditi, se presenti il 730 senza sostituto d'imposta, o se il 730 viene chiuso con un debito da versare in proprio.</p>
+
+<h2>Passi pratici per pagare la cedolare secca senza errori</h2>
+<ol>
+<li><strong>Controlla la dichiarazione</strong>: nel 730 o nel modello Redditi trovi la cedolare dovuta e gli acconti calcolati.</li>
+<li><strong>Verifica chi paga</strong>: busta paga/pensione (730 con sostituto) oppure F24 in proprio.</li>
+<li><strong>Scegli il codice giusto</strong>: 1840 primo acconto, 1841 secondo acconto o acconto unico, 1842 saldo.</li>
+<li><strong>Compila l'anno di riferimento</strong> correttamente (anno in corso per gli acconti, anno precedente per il saldo).</li>
+<li><strong>Se l'immobile è in comproprietà</strong>, ogni proprietario paga la propria quota con il proprio codice fiscale e il proprio F24, in base alla quota di reddito che dichiara.</li>
+<li><strong>Conserva le quietanze</strong> dell'F24: sono la tua prova di pagamento in caso di controlli.</li>
+</ol>
+<p>Ricorda che la cedolare la paghi anche se l'inquilino è in ritardo con l'affitto, salvo i casi e le regole specifiche per i canoni non percepiti: ne parliamo nell'articolo su <a href="/blog/affitti-non-percepiti-tasse/">affitti non percepiti e tasse</a>.</p>
+
+<h2>Hai saltato una scadenza? Il ravvedimento operoso</h2>
+<p>Se ti accorgi di non aver pagato un acconto o il saldo (per esempio il secondo acconto scaduto il 30 novembre), puoi rimediare da solo con il <strong>ravvedimento operoso</strong>: versi l'imposta, una sanzione ridotta e gli interessi al tasso legale, prima che l'Agenzia delle Entrate ti contesti la violazione.</p>
+<p>Per le violazioni commesse dal 1° settembre 2024 la sanzione piena per omesso versamento è del <strong>25%</strong> (dimezzata al 12,5% se si paga entro 90 giorni) e con il ravvedimento si riduce ancora molto: per esempio, chi paga tra il 15° e il 30° giorno di ritardo versa una sanzione dell'1,25% dell'imposta. L'imposta va pagata con lo stesso codice tributo (es. 1841), mentre sanzione e interessi vanno indicati con i codici appositi: prima di pagare verifica i codici sul sito dell'Agenzia delle Entrate o fatti aiutare dal consulente.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Usare l'F24 ELIDE</strong> (il modello dell'imposta di registro): la cedolare si paga con l'F24 ordinario, nella Sezione Erario.</li>
+<li><strong>Sbagliare l'anno di riferimento</strong>, soprattutto tra saldo e acconto pagati lo stesso giorno di giugno.</li>
+<li><strong>Dimenticare il secondo acconto di novembre</strong> quando non c'è un sostituto d'imposta che lo trattiene.</li>
+<li><strong>Pagare un acconto ridotto senza basi</strong>: il metodo previsionale va usato solo se il reddito da affitto cala davvero.</li>
+<li><strong>Non prevedere l'esborso del secondo anno</strong>: il primo anno non si paga l'acconto, ma l'anno dopo a giugno arrivano insieme il saldo e il primo acconto.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Qual è il codice tributo per il saldo della cedolare secca?</h3>
+<p>È il <strong>1842</strong>, da indicare nella Sezione Erario del modello F24 con l'anno a cui il saldo si riferisce.</p>
+<h3>L'acconto della cedolare secca si può rateizzare?</h3>
+<p>Il saldo e il primo acconto di giugno si possono rateizzare con le regole delle imposte sui redditi. Il secondo acconto di novembre, invece, va pagato in un'unica soluzione.</p>
+<h3>La cedolare secca la paga l'inquilino?</h3>
+<p>No. È un'imposta sul reddito del proprietario e la paga solo il locatore: non è una spesa da addebitare all'inquilino in aggiunta al canone pattuito.</p>
+
+<h2>In sintesi</h2>
+<p>Per pagare la cedolare secca ti bastano tre codici tributo: <strong>1840</strong> per il primo acconto, <strong>1841</strong> per il secondo acconto o l'acconto unico, <strong>1842</strong> per il saldo. L'acconto è pari al 100% della cedolare dell'anno precedente, diviso 40% a giugno e 60% a novembre, e il primo anno non si paga. Senza sostituto d'imposta, segna in agenda giugno e novembre e, se salti una scadenza, rimedia subito con il ravvedimento.</p>
+<p>Il fisco è solo una parte della gestione di un immobile in affitto. Se l'inquilino non paga, il contratto ha dei punti deboli o vuoi capire come tutelarti, <a href="/servizi/tutela-proprietario/">Sfratto Sicuro può affiancarti</a> con un'assistenza pensata per i proprietari.</p>
+<p><em>Riferimenti normativi: art. 3 del D.Lgs. 14 marzo 2011, n. 23 (cedolare secca sugli affitti); risoluzione dell'Agenzia delle Entrate n. 59/E del 25 maggio 2011 (codici tributo 1840, 1841 e 1842); artt. 14 (ravvedimento) e 38 (ritardati od omessi versamenti diretti) del D.Lgs. 5 novembre 2024, n. 173, Testo unico delle sanzioni tributarie, applicabile dal 1° gennaio 2026 (per le violazioni precedenti: art. 13 del D.Lgs. 18 dicembre 1997, n. 471, come modificato dal D.Lgs. 14 giugno 2024, n. 87).</em></p>
+<p><em>Questo contenuto ha finalità informative e non sostituisce una consulenza legale o fiscale sul tuo caso specifico: per il calcolo degli importi e la compilazione dell'F24 il riferimento resta il tuo commercialista o CAF.</em></p>`,
+  },
+  {
     slug: "usufruttuario-affitto-sfratto-inquilino",
     title: "Usufruttuario e affitto: chi può affittare la casa e chi può sfrattare l'inquilino",
     description: "Usufruttuario e affitto: chi firma il contratto, chi incassa i canoni, chi può fare lo sfratto e cosa succede all'inquilino quando l'usufrutto finisce.",
