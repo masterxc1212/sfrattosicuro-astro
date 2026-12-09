@@ -16,6 +16,87 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "cacciare-di-casa-figlio-maggiorenne",
+    title: "Cacciare di casa un figlio maggiorenne: cosa può fare il genitore proprietario",
+    description: "Un genitore può cacciare di casa un figlio maggiorenne? Quando finisce il diritto di restare, perché non serve lo sfratto e come riavere la casa.",
+    excerpt: "Il figlio adulto non ha un diritto illimitato di restare nella casa dei genitori, ma non si può sfrattarlo come un inquilino. Quando cessa il mantenimento, la lettera di rilascio, mediazione e causa, gli errori da evitare.",
+    lead: "Nessuna norma dà al figlio maggiorenne il diritto di restare per sempre nella casa dei genitori: ecco il percorso corretto, passo per passo, per riavere l'immobile senza farsi giustizia da sé.",
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-09. Keyword: un genitore può cacciare di casa un figlio maggiorenne, vol 170, KD 0.",
+    html: `<p>Sei il proprietario della casa in cui vive tuo figlio, ormai adulto, e vorresti che andasse a vivere per conto suo, ma lui non ne vuole sapere? La domanda è semplice: <strong>un genitore può cacciare di casa un figlio maggiorenne</strong>? In questa guida trovi la risposta, i passi da seguire in ordine e gli errori che rischiano di peggiorare le cose, anche sul piano legale.</p>
+
+<p>In breve: la legge non dà al figlio adulto un diritto illimitato di restare nella casa di proprietà dei genitori. Ma non si può nemmeno "sfrattarlo" come un inquilino, né buttarlo fuori da un giorno all'altro. Esiste un percorso preciso.</p>
+
+<h2>Un genitore può cacciare di casa un figlio maggiorenne?</h2>
+<p>Sì, a certe condizioni. Il punto chiave è il <strong>dovere di mantenimento</strong>: i genitori devono mantenere, istruire ed educare i figli, e questo dovere non finisce automaticamente a 18 anni. Finché il figlio studia o sta seguendo un percorso serio per diventare autonomo, il genitore deve sostenerlo, anche con la casa.</p>
+<p>Il dovere però <strong>non dura per sempre</strong>. La Corte di cassazione (ordinanza n. 17183 del 2020) ha chiarito che il mantenimento del figlio maggiorenne non può essere protratto oltre ragionevoli limiti di tempo e di misura, e che più il figlio è grande, più deve dimostrare lui di avere ragioni concrete per non essere ancora autonomo. Diversi tribunali, applicando questo principio, hanno affermato che <strong>non esiste una norma che dia al figlio adulto il diritto di restare nella casa dei genitori contro la loro volontà</strong>, per il solo legame familiare (per esempio Tribunale di Torino, sentenza n. 3885/2023; Tribunale di Padova, sentenza n. 1366/2025; Tribunale di Ravenna, sentenza n. 188/2026).</p>
+<p>Il rilascio è stato ordinato, per esempio, a figli che lavoravano, ultratrentenni senza studi né ricerca di impiego, o con un proprio patrimonio. Il quadro cambia se il figlio ha una disabilità, è ancora in un percorso di studi regolare o è appena diventato maggiorenne: in questi casi il dovere di assistenza pesa molto di più e conviene farsi consigliare prima di muoversi.</p>
+
+<h2>Perché non si può usare lo sfratto</h2>
+<p>Lo sfratto vero e proprio, con la convalida davanti al giudice (articoli 657 e seguenti del Codice di procedura civile, "c.p.c."), è pensato per chi ha un contratto: l'inquilino, oppure chi ha ricevuto la casa in comodato (cioè in prestito gratuito) con una scadenza. Il figlio che vive con i genitori di solito non ha nessun contratto scritto, né una data di uscita concordata. Per questo la strada è diversa.</p>
+<p>I giudici, nei casi che abbiamo citato, hanno inquadrato la permanenza del figlio adulto in due modi:</p>
+<ul>
+<li>come un <strong>prestito gratuito senza durata</strong>, simile al comodato "precario" dell'articolo 1810 del Codice civile ("c.c."), che obbliga a restituire la casa quando il proprietario la richiede;</li>
+<li>oppure come un'<strong>occupazione senza titolo</strong>, una volta venuto meno il dovere di mantenimento, che consente al genitore un'azione di restituzione senza dover dimostrare la proprietà risalendo a tutti i passaggi precedenti.</li>
+</ul>
+<p>Se invece hai prestato a tuo figlio un appartamento diverso dal tuo, magari perché ci vivesse con la sua famiglia, la situazione è quella del comodato vero e proprio, con regole più rigide per riaverlo: ne parliamo nella guida sui <a href="/blog/comodato-uso-gratuito-rischi-proprietario/">rischi del comodato d'uso gratuito per il proprietario</a>.</p>
+
+<h2>I passi per mandare via di casa un figlio maggiorenne</h2>
+
+<h3>1. Prova prima a parlarne, con un piano</h3>
+<p>Proponi una data realistica, magari con un aiuto iniziale (qualche mese di affitto altrove, una mano per il trasloco). Un avvocato o un mediatore familiare possono fare da tramite.</p>
+
+<h3>2. Metti la richiesta per iscritto</h3>
+<p>Se il confronto non funziona, invia una <strong>richiesta formale di rilascio</strong> con raccomandata con ricevuta di ritorno o PEC (posta elettronica certificata). Indica che l'ospitalità è revocata e fissa un <strong>termine ragionevole</strong> per lasciare la casa. I giudici chiedono proprio questo: il genitore ha diritto di riavere l'immobile, ma deve concedere un tempo adeguato, che tenga conto di quanti anni il figlio ha vissuto lì. Conta anche il tempo concesso prima della causa.</p>
+
+<h3>3. Raccogli i documenti</h3>
+<ul>
+<li>atto di acquisto o altro titolo che dimostra che la casa è tua;</li>
+<li>certificato di stato di famiglia e di residenza;</li>
+<li>la lettera di richiesta e la ricevuta di consegna;</li>
+<li>elementi sulla situazione del figlio: età, lavoro, studi interrotti, redditi o beni propri.</li>
+</ul>
+
+<h3>4. Mediazione e causa davanti al tribunale</h3>
+<p>Se il figlio non se ne va entro il termine, serve una causa per ottenere una sentenza che ordini il rilascio. Quando il rapporto è inquadrato come comodato (come fanno spesso i giudici in questi casi), prima del giudizio è obbligatorio tentare la <strong>mediazione</strong> (articolo 5 del D.Lgs. 28/2010, il decreto legislativo sulla mediazione civile): un incontro davanti a un organismo di conciliazione, che spesso aiuta a chiudere con un accordo scritto. Se l'accordo non arriva, si avvia la causa: con il rito previsto per locazioni e comodato (articolo 447-bis c.p.c.) se il rapporto è un comodato, oppure con il <strong>procedimento semplificato</strong> della riforma Cartabia (articoli 281-decies e seguenti c.p.c.) se si agisce per occupazione senza titolo. Un errore di rito non fa perdere la causa: il giudice dispone il cambio.</p>
+
+<h3>5. L'esecuzione, se il figlio non rispetta la sentenza</h3>
+<p>Ottenuta la sentenza, se il figlio resta in casa si procede come per qualunque rilascio: precetto, poi preavviso dell'ufficiale giudiziario almeno dieci giorni prima dell'accesso (articolo 608 c.p.c.) e consegna delle chiavi.</p>
+
+<h2>Gli errori da evitare</h2>
+<ul>
+<li><strong>Cambiare la serratura o mettere fuori le sue cose.</strong> Anche se la casa è tua, farsi giustizia da sé può esporti a un'azione per lo spoglio e a conseguenze penali (per esempio per esercizio arbitrario delle proprie ragioni, art. 392 del Codice penale), oltre a indebolire la tua posizione. Vale lo stesso principio che spieghiamo per <a href="/blog/cambiare-serratura-inquilino-moroso/">la serratura cambiata all'inquilino</a>.</li>
+<li><strong>Staccare luce o gas</strong> per costringerlo ad andarsene: stessi rischi.</li>
+<li><strong>Dare un ultimatum di pochi giorni.</strong> Un termine troppo breve può essere ritenuto contrario a buona fede.</li>
+<li><strong>Chiedergli un "affitto" a voce</strong> per spingerlo all'autonomia: rischi di creare un rapporto diverso e più confuso, difficile da sciogliere.</li>
+<li><strong>Agire senza valutare il mantenimento.</strong> Se il figlio è giovane, studia o ha problemi di salute, una causa potrebbe essere respinta.</li>
+</ul>
+
+<h2>Se ci sono violenze o minacce</h2>
+<p>Quando la convivenza è diventata pericolosa, il discorso è diverso e più urgente. Se il figlio convivente mette in grave pregiudizio la tua integrità fisica o morale, il giudice può emettere un <strong>ordine di protezione contro gli abusi familiari</strong>, che può includere l'allontanamento dalla casa (oggi disciplinato dagli articoli 473-bis.69 e seguenti c.p.c., dopo che il D.Lgs. 164/2024 ha abrogato i vecchi articoli 342-bis e 342-ter c.c.). Nei casi di dipendenza, coinvolgi anche i servizi sociali. In caso di pericolo immediato, chiama il 112.</p>
+
+<h2>Domande frequenti</h2>
+<h3>A che età un figlio può essere mandato via di casa?</h3>
+<p>Non c'è un'età fissa scritta nella legge. I giudici valutano caso per caso: età, studi, lavoro, impegno nel cercarlo.</p>
+<h3>Mio figlio ha la residenza in casa mia: cambia qualcosa?</h3>
+<p>No. La residenza è un dato anagrafico e non dà alcun diritto a restare nell'immobile. Dopo l'uscita, se non la trasferisce, il Comune può verificare la situazione e cancellarla: il meccanismo è simile a quello della <a href="/blog/cancellazione-anagrafica-irreperibilita-ex-inquilino/">cancellazione anagrafica dell'ex inquilino</a>.</p>
+<h3>Se lo mando via devo ancora mantenerlo?</h3>
+<p>Dipende dalla sua situazione. Se il dovere di mantenimento è cessato, no, salvo il diritto agli alimenti se il figlio è in stato di bisogno (articolo 433 c.c.). Se invece esiste ancora (per esempio perché sta finendo gli studi), può essere adempiuto in altri modi, ad esempio con un contributo economico, ma non può essere ignorato.</p>
+<h3>Quanto tempo ci vuole per riavere la casa?</h3>
+<p>Nelle sentenze citate il termine va dal rilascio immediato a circa tre mesi dalla decisione. Un accordo in mediazione è di solito la via più rapida.</p>
+
+<h2>Il quadro normativo in sintesi</h2>
+<p>Articolo 315-bis c.c. (Diritti e doveri del figlio); articolo 1810 c.c. (Comodato senza determinazione di durata); articolo 657 c.p.c. (Intimazione di licenza e di sfratto per finita locazione); articolo 5 D.Lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo); articolo 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione, di comodato e di affitto); articolo 281-decies c.p.c. (Ambito di applicazione), che apre il procedimento semplificato introdotto dal D.Lgs. 149/2022; articolo 608 c.p.c. (Modo del rilascio); articolo 473-bis.69 c.p.c. (Ordini di protezione contro gli abusi familiari).</p>
+
+<h2>Cosa fare adesso</h2>
+<p>Se vuoi riavere la tua casa, il percorso è: dialogo, richiesta scritta con un termine ragionevole, mediazione e, solo se serve, causa e rilascio. Prima di inviare la lettera, conviene verificare con un legale se il dovere di mantenimento è davvero cessato: è il punto su cui si gioca tutta la partita. Se ti serve aiuto, Sfratto Sicuro può valutare la tua situazione e accompagnarti in ogni fase: trovi come contattarci nella pagina dedicata alla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+<p><em>Questo articolo ha scopo informativo e non sostituisce una consulenza legale sul tuo caso specifico.</em></p>
+`,
+  },
+  {
     slug: "cedolare-secca-codice-tributo-acconti-f24",
     title: "Cedolare secca: codice tributo F24, acconti e saldo",
     description: "Cedolare secca e codice tributo F24: 1840, 1841 e 1842, quanto pagare di acconto e saldo, scadenze di giugno e novembre e cosa fare se salti un versamento.",
