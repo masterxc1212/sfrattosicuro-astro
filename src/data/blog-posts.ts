@@ -16,6 +16,95 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "muffa-casa-in-affitto-chi-paga",
+    title: "Muffa in casa in affitto: chi paga e cosa deve fare il proprietario",
+    description: "Muffa in casa in affitto: chi paga tra proprietario e inquilino, come accertare la causa, se l'inquilino può ridurre l'affitto e come tutelarti.",
+    excerpt: "Infiltrazioni o condensa? Da dove viene l'umidità decide chi paga. I primi passi del proprietario, l'autoriduzione del canone, la cauzione a fine contratto e gli errori da evitare.",
+    lead: "Con la muffa in una casa in affitto conta una sola domanda: da dove viene l'umidità. Ecco come scoprirlo, cosa fare subito e come difenderti se l'inquilino smette di pagare.",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-10. Keyword: muffa casa in affitto, vol 210, KD 0.",
+    html: `<p>L'inquilino ti scrive che in casa è comparsa la <strong>muffa</strong> e ti chiede di intervenire, oppure annuncia che pagherà meno affitto finché il problema non sarà risolto. Con la <strong>muffa in casa in affitto</strong>, chi paga? La risposta dipende quasi sempre da una sola cosa: <strong>da dove viene l'umidità</strong>. In questa guida trovi come capirlo, cosa fare nei primi giorni e come difenderti se l'inquilino smette di pagare.</p>
+
+<h2>Muffa in casa in affitto: chi paga?</h2>
+<p>La muffa non è un problema "dell'inquilino" o "del proprietario" in automatico. Bisogna distinguere due grandi famiglie di cause.</p>
+<h3>Quando paga il proprietario</h3>
+<p>Il proprietario deve consegnare la casa in buono stato e mantenerla adatta all'uso. Se la muffa nasce da un <strong>difetto dell'immobile</strong>, la sistemazione è a suo carico. Gli esempi tipici sono:</p>
+<ul>
+<li><strong>infiltrazioni</strong> da tetto, terrazzo, facciata o tubature rotte;</li>
+<li><strong>umidità di risalita</strong> dal terreno, frequente nei piani terra e nei seminterrati;</li>
+<li><strong>ponti termici</strong>, cioè punti delle pareti (angoli, travi, pilastri) più freddi del resto, dove il vapore si condensa anche con un uso corretto della casa;</li>
+<li>infissi vecchi o non a tenuta, impianti di aerazione guasti.</li>
+</ul>
+<p>Se l'infiltrazione arriva da parti comuni del palazzo (tetto, facciata, colonne di scarico), il proprietario deve comunque attivarsi con l'inquilino, ma può chiedere al condominio di riparare e di rimborsare i danni.</p>
+<h3>Quando paga l'inquilino</h3>
+<p>Se invece la muffa dipende dal <strong>modo in cui la casa viene usata</strong>, ne risponde l'inquilino. Succede quando la casa non viene mai arieggiata, quando si stendono i panni in casa senza ventilare, quando il riscaldamento resta spento per lunghi periodi in inverno o quando si chiudono le prese d'aria. In questi casi si parla di muffa da <strong>condensa</strong>: il vapore prodotto in casa si deposita sulle pareti fredde.</p>
+<p>Un indizio utile: la muffa da condensa compare di solito negli angoli alti, dietro i mobili addossati al muro, in bagno e in cucina, e peggiora in inverno. Quella da infiltrazione segue spesso il percorso dell'acqua, con macchie che si allargano dopo la pioggia. Sono solo indizi: decide il tecnico.</p>
+
+<h2>I primi passi del proprietario</h2>
+<p>Quando arriva la segnalazione, muoversi subito e in modo ordinato ti protegge in ogni scenario.</p>
+<ol>
+<li><strong>Rispondi per iscritto</strong>, via email o PEC (posta elettronica certificata), e chiedi foto e una descrizione: stanze coinvolte, da quando, se peggiora con la pioggia.</li>
+<li><strong>Fissa un sopralluogo</strong> concordato con l'inquilino. Il proprietario non può entrare senza il suo consenso, ma può chiedere un accesso per verificare il problema.</li>
+<li><strong>Durante il sopralluogo fai fotografare tutto</strong> con data, compresa la disposizione dei mobili, lo stato delle finestre e delle bocchette di aerazione.</li>
+<li><strong>Coinvolgi un tecnico</strong> (geometra, ingegnere o un'impresa specializzata) per individuare la causa.</li>
+<li><strong>Metti nero su bianco l'esito</strong>: se il difetto è dell'immobile, programma i lavori e comunicali; se dipende dall'uso, scrivi all'inquilino indicando cosa deve fare (arieggiare, riscaldare, non stendere in casa) e chiedi di pulire e sanificare le pareti.</li>
+</ol>
+<p>Se il difetto è tuo e non intervieni, i danni crescono, e con loro il rischio di una richiesta di risarcimento.</p>
+
+<h2>L'inquilino può smettere di pagare l'affitto per la muffa?</h2>
+<p>È la domanda più frequente, ed è il punto su cui il proprietario deve essere più fermo. <strong>L'inquilino non può smettere di pagare del tutto se la casa resta abitabile.</strong> Secondo la Corte di cassazione, se il godimento della casa è solo ridotto, una riduzione decisa dall'inquilino può essere legittima solo se proporzionata al disagio effettivo e conforme a buona fede; una sospensione totale o sproporzionata, invece, lo espone alla risoluzione del contratto e allo sfratto per morosità. Sulla proporzione decide il giudice, e il proprietario deve poter dimostrare di aver mantenuto la casa adatta all'uso. Un po' di muffa in una stanza, quindi, non autorizza a non pagare.</p>
+<p>Questo non significa che l'inquilino resti senza tutela. Se il difetto è serio e dipende dall'immobile, anche se è comparso durante il contratto, può chiedere al giudice una <strong>riduzione del canone</strong> o la <strong>risoluzione del contratto</strong>, oltre al risarcimento dei danni. E se la muffa mette in serio pericolo la salute sua o dei familiari, può chiedere la risoluzione anche se conosceva il problema quando ha firmato.</p>
+<p>Se l'inquilino ha già smesso di pagare e il difetto è reale, valuta bene prima di agire: lo sfratto rischia di diventare una causa lunga. Leggi anche <a href="/blog/inquilino-non-paga-affitto-cosa-fare/">cosa fare quando l'inquilino non paga l'affitto</a>.</p>
+
+<h2>Se non siete d'accordo sulla causa</h2>
+<p>Quando proprietario e inquilino danno la colpa l'uno all'altro, il problema diventa di prova. Gli strumenti utili sono tre:</p>
+<ul>
+<li><strong>perizia di parte</strong>: la relazione di un tecnico di tua fiducia, con foto e misurazioni;</li>
+<li><strong>mediazione</strong>: per le liti sulla locazione è di regola obbligatoria prima di andare in causa (non serve però per avviare uno sfratto), ed è spesso la sede giusta per chiudere con un accordo su lavori e canone;</li>
+<li><strong>accertamento tecnico preventivo</strong> o <strong>consulenza tecnica preventiva</strong> (articoli 696 e 696-bis del Codice di procedura civile): un tecnico nominato dal giudice accerta la causa prima che i segni vengano cancellati da lavori o pulizie. La consulenza dell'articolo 696-bis è pensata anche per favorire un accordo tra le parti.</li>
+</ul>
+<p>Per capire in generale come si dividono le spese di riparazione, trovi una guida dedicata su <a href="/blog/manutenzione-riparazioni-affitto-chi-paga/">manutenzione e riparazioni nell'affitto</a>.</p>
+
+<h2>Muffa a fine contratto: si può trattenere la cauzione?</h2>
+<p>Alla riconsegna l'inquilino deve restituire la casa nello stato in cui l'ha ricevuta, salvo il normale deterioramento d'uso. Se trovi pareti annerite dalla muffa da condensa, puoi chiedere il costo di pulizia, trattamento e tinteggiatura. Se l'inquilino è d'accordo, l'importo si compensa con il <a href="/blog/deposito-cauzionale-affitto/">deposito cauzionale</a>; senza accordo, non trattenerlo di tua iniziativa ma fai valere il danno davanti al giudice. La legge ti aiuta: se manca una descrizione, si presume che l'inquilino abbia ricevuto la casa in buono stato, ed è lui a dover provare che il deterioramento non dipende da lui. Un verbale di consegna con foto all'ingresso e uno di riconsegna all'uscita restano comunque la prova più solida.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Ignorare la prima segnalazione</strong>.</li>
+<li><strong>Dare per scontata la colpa dell'inquilino</strong> senza un accertamento tecnico.</li>
+<li><strong>Far ridipingere subito</strong> prima di aver documentato la causa: cancelli la prova.</li>
+<li><strong>Accettare a voce sconti sull'affitto</strong>: ogni accordo sul canone va messo per iscritto e, se lo riduce, conviene registrarlo all'Agenzia delle Entrate (se l'accordo riguarda solo la riduzione, la registrazione è esente da imposta di registro e di bollo), così pagherai le tasse sul canone effettivamente incassato.</li>
+<li><strong>Entrare in casa senza consenso</strong>: è vietato anche se è tua.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Chi paga la muffa causata da infiltrazioni condominiali?</h3>
+<p>Verso l'inquilino risponde il proprietario, che deve far eliminare il problema. Il proprietario però può rivolgersi al condominio, che ha la custodia delle parti comuni, per ottenere la riparazione e il rimborso dei danni.</p>
+<h3>L'inquilino può chiamare l'ASL per la muffa?</h3>
+<p>Sì, può chiedere un sopralluogo ai servizi di igiene pubblica dell'ASL (Azienda sanitaria locale) o del Comune. La relazione non decide chi ha torto, ma può pesare in causa: tieni pronta anche la tua documentazione tecnica.</p>
+<h3>Posso inserire nel contratto una clausola sull'aerazione?</h3>
+<p>Sì. Una clausola che chieda di arieggiare, riscaldare e segnalare subito macchie e umidità è utile come prova degli obblighi d'uso. Non può però scaricare su di lui i difetti strutturali della casa.</p>
+<h3>La muffa da condensa è sempre colpa dell'inquilino?</h3>
+<p>No. Se la casa ha ponti termici o isolamento carente, la condensa si forma anche con un uso corretto. In quel caso la causa è l'immobile, e la soluzione (isolamento, infissi, aeratori) spetta al proprietario.</p>
+
+<h2>Conclusione: prima la causa, poi le spese</h2>
+<p>La regola pratica è una: <strong>documentare prima, decidere dopo</strong>. Rispondi subito, fai accertare la causa da un tecnico, intervieni se il difetto è dell'immobile e metti per iscritto gli obblighi dell'inquilino se dipende dall'uso. Non accettare riduzioni dell'affitto decise da sole e sproporzionate rispetto al problema reale.</p>
+<p>Se l'inquilino ha già smesso di pagare o minaccia una causa per la muffa, il team di Sfratto Sicuro può aiutarti a valutare la situazione: scopri come funziona la nostra <a href="/servizi/controversie-locazione/">assistenza nelle controversie di locazione</a>.</p>
+
+<h3>Riferimenti normativi</h3>
+<ul>
+<li>Codice civile: art. 1575 (obbligazioni principali del locatore), art. 1576 (mantenimento della cosa in buono stato locativo), art. 1577 (necessità di riparazioni), art. 1578 (vizi della cosa locata), art. 1580 (cose pericolose per la salute), art. 1581 (vizi sopravvenuti), art. 1588 (perdita e deterioramento della cosa locata), art. 1590 (restituzione della cosa locata), art. 1609 (piccole riparazioni a carico dell'inquilino), art. 1460 (eccezione d'inadempimento), art. 2051 (danno cagionato da cosa in custodia).</li>
+<li>Codice di procedura civile, art. 696 (accertamento tecnico e ispezione giudiziale) e art. 696-bis (consulenza tecnica preventiva ai fini della composizione della lite).</li>
+<li>Decreto legislativo 4 marzo 2010, n. 28, art. 5, commi 1 e 6 (condizione di procedibilità e rapporti con il processo).</li>
+<li>Decreto-legge 12 settembre 2014, n. 133, art. 19 (esenzione per gli accordi di riduzione del canone).</li>
+</ul>
+
+<p><em>Questo articolo ha scopo informativo e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "cacciare-di-casa-figlio-maggiorenne",
     title: "Cacciare di casa un figlio maggiorenne: cosa può fare il genitore proprietario",
     description: "Un genitore può cacciare di casa un figlio maggiorenne? Quando finisce il diritto di restare, perché non serve lo sfratto e come riavere la casa.",
