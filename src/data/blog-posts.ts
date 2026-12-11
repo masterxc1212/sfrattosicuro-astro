@@ -16,6 +16,80 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "autoriduzione-canone-locazione",
+    title: "Autoriduzione del canone di locazione: si può sfrattare l'inquilino?",
+    description: "Autoriduzione del canone di locazione: quando l'inquilino che paga meno per i difetti della casa è moroso e cosa può fare il proprietario.",
+    excerpt: "L'inquilino paga meno, o non paga, finché non sistemi i difetti della casa? Ecco quando è moroso, quando può avere ragione e i passi del proprietario per tutelarsi, fino allo sfratto.",
+    lead: "L'inquilino annuncia che pagherà meno affitto finché non risolvi un problema della casa. Ecco cosa dice la legge sull'autoriduzione del canone e come muoverti, dalla parte del proprietario.",
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-11. Keyword: autoriduzione canone locazione, vol n.d. (nessun dato DataForSEO, tema validato con ricerca web), KD n.d.",
+    html: `<p>L'inquilino ti scrive che la caldaia non funziona bene, che c'è un'infiltrazione o che la finestra non chiude, e ti avvisa che <strong>pagherà meno affitto</strong> (o nulla) finché non sistemi. È l'<strong>autoriduzione del canone di locazione</strong>: una situazione frequente, che mette il proprietario davanti a una domanda precisa. Posso considerarlo moroso e chiedere lo sfratto? Questa guida ti spiega quando l'inquilino ha torto, quando può avere ragione e come muoverti senza indebolire la tua posizione.</p>
+
+<h2>Autoriduzione del canone di locazione: cos'è</h2>
+<p>Si parla di autoriduzione quando l'inquilino decide <strong>da solo</strong>, senza un accordo con te e senza un provvedimento del giudice, di pagare un affitto più basso di quello scritto nel contratto, oppure di sospendere del tutto i pagamenti. Di solito la giustifica con un problema della casa: umidità, impianti guasti, lavori non fatti, rumori, una stanza inutilizzabile.</p>
+<p>Va distinta dalla <strong>riduzione del canone concordata</strong>, che è un accordo scritto tra le parti, e dalla riduzione decisa dal giudice al termine di una causa. L'autoriduzione, invece, è una scelta unilaterale dell'inquilino.</p>
+
+<h2>La regola: l'inquilino non può farsi giustizia da solo</h2>
+<p>Pagare il canone è l'obbligo principale dell'inquilino. Il codice civile gli dà strumenti precisi se la casa ha difetti: può chiedere al proprietario le riparazioni, e se i difetti riducono in modo apprezzabile l'uso dell'immobile può domandare <strong>la riduzione del canone o la risoluzione del contratto</strong>. Ma deve chiederlo, al proprietario o al giudice: di regola non può decidere da solo quanto pagare.</p>
+<p>Secondo l'orientamento prevalente della Corte di Cassazione, l'inquilino può sospendere del tutto il pagamento solo in casi estremi, quando viene meno <strong>completamente</strong> la possibilità di usare l'immobile (per esempio una casa inagibile). Se invece la casa resta abitabile, anche con disagi, chi smette di pagare si espone alla <strong>morosità</strong>. Alcune decisioni ammettono una riduzione proporzionata al minor godimento, ma il rischio di sbagliare la misura resta interamente a carico dell'inquilino: se la trattenuta è sproporzionata rispetto al difetto, diventa lui l'inadempiente.</p>
+<p>C'è un limite generale: chi oppone l'inadempimento dell'altra parte (la cosiddetta <strong>eccezione di inadempimento</strong>) deve farlo in buona fede e in modo proporzionato. Trattenere l'intero affitto per una tapparella rotta non lo è.</p>
+
+<h3>Quando l'inquilino può avere ragione</h3>
+<p>Va detto però che non tutte le lamentele sono pretestuose. L'inquilino ha diritti concreti quando:</p>
+<ul>
+<li>la casa diventa <strong>del tutto inutilizzabile</strong> per un difetto non imputabile a lui;</li>
+<li>i difetti erano presenti alla consegna (non noti né facilmente riconoscibili) o sono sorti durante la locazione, e <strong>riducono in modo apprezzabile</strong> l'uso della casa: in questo caso può chiedere la riduzione del canone o la fine del contratto, ed eventualmente il risarcimento;</li>
+<li>il proprietario fa riparazioni che durano più di un sesto della durata della locazione e comunque più di venti giorni: la legge prevede una riduzione del canone proporzionata al disagio;</li>
+<li>si tratta di riparazioni urgenti che il proprietario non fa: l'inquilino può farle direttamente, avvisandoti, e chiederne il rimborso.</li>
+</ul>
+<p>In tutti questi casi, però, la strada corretta resta la richiesta (a te o al giudice), non la trattenuta unilaterale.</p>
+
+<h2>Cosa fare quando l'inquilino annuncia l'autoriduzione</h2>
+<p>La reazione dei primi giorni pesa molto sull'esito. Ecco i passi consigliati.</p>
+<h3>1. Prendi sul serio la segnalazione</h3>
+<p>Rispondi per iscritto e organizza un sopralluogo, se serve con un tecnico. Se il difetto è a tuo carico (impianti, infiltrazioni, parti strutturali), intervenire in fretta ti tutela due volte: togli all'inquilino l'argomento per non pagare e, se ci sarà una causa, dimostri di aver fatto la tua parte. Su chi deve pagare cosa trovi una guida alle <a href="/blog/manutenzione-riparazioni-affitto-chi-paga/">manutenzioni e riparazioni nell'affitto</a> e una dedicata alla <a href="/blog/muffa-casa-in-affitto-chi-paga/">muffa in casa in affitto</a>.</p>
+<h3>2. Documenta tutto</h3>
+<p>Conserva messaggi, email, foto, preventivi, fatture dei lavori e la data di ogni intervento. Se il tecnico accerta che il problema nasce dall'uso scorretto della casa (per esempio poca aerazione) o non esiste, fattelo mettere per iscritto.</p>
+<h3>3. Contesta la trattenuta per iscritto</h3>
+<p>Invia una comunicazione tracciabile (PEC, cioè posta elettronica certificata, o raccomandata con ricevuta di ritorno) in cui ricordi che il canone resta dovuto per intero, indichi l'importo non pagato e chiedi di saldarlo entro un termine. Non è un passaggio obbligatorio per legge, ma rende chiara la tua posizione. Qui trovi come impostare una <a href="/blog/lettera-diffida-inquilino-moroso/">lettera di diffida all'inquilino moroso</a>.</p>
+<h3>4. Valuta se ci sono i presupposti per lo sfratto</h3>
+<p>Nelle locazioni di abitazioni basta il mancato pagamento di <strong>una sola mensilità</strong> trascorsi venti giorni dalla scadenza. Anche il pagamento parziale può integrare la morosità. Le spese accessorie (per esempio il condominio) contano invece solo se il non pagato supera due mensilità di canone. A quel punto puoi avviare lo sfratto per morosità, che inizia con l'intimazione notificata all'inquilino e la citazione davanti al giudice per l'udienza di convalida, quella in cui il giudice può confermare lo sfratto.</p>
+<h3>5. Non accettare "accordi a voce"</h3>
+<p>Se decidi di concedere uno sconto temporaneo finché durano i lavori, mettilo per iscritto, con importo e durata. Così eviti che l'inquilino sostenga in seguito che avevi accettato la riduzione.</p>
+
+<h2>Cosa succede in tribunale se l'inquilino si difende con i difetti</h2>
+<p>Se l'inquilino non si presenta all'udienza, o si presenta senza opporsi, il giudice convalida lo sfratto, se il proprietario conferma che la morosità persiste. Se invece si oppone sostenendo che non pagava per colpa dei difetti della casa, il procedimento cambia strada. Il proprietario può chiedere subito un'<strong>ordinanza di rilascio</strong>, immediatamente esecutiva. Il giudice la concede se l'opposizione non si basa su una prova scritta e non ci sono gravi motivi in contrario (difetti gravi e documentati possono esserlo). Dei difetti si discute dopo, nella causa vera e propria (il giudizio di merito).</p>
+<p>In quella fase il giudice valuta se i difetti c'erano davvero, quanto erano gravi e se la trattenuta era proporzionata. È qui che la documentazione raccolta fin dall'inizio fa la differenza. Approfondisci nella guida all'<a href="/blog/opposizione-sfratto-per-morosita/">opposizione allo sfratto per morosità</a>.</p>
+<p>Ricorda anche che, per le abitazioni, l'inquilino può chiedere all'udienza il <strong>termine di grazia</strong> per pagare quanto dovuto, con interessi e spese: se paga tutto entro il termine, lo sfratto non viene convalidato. La sanatoria si può usare solo un numero limitato di volte (di regola tre in quattro anni).</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Ignorare la segnalazione</strong>: se il difetto è reale e non intervieni, rafforzi la difesa dell'inquilino.</li>
+<li><strong>Reagire con mezzi "fai da te"</strong>: staccare le utenze, cambiare la serratura o entrare in casa senza permesso è vietato e può avere conseguenze anche penali.</li>
+<li><strong>Lasciare correre per mesi</strong>: la morosità cresce e le prove si disperdono. Muoviti presto.</li>
+<li><strong>Accettare riduzioni senza scriverle</strong>: un tuo silenzio prolungato potrebbe essere invocato dall'inquilino come consenso.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>L'inquilino può pagare meno finché non faccio i lavori?</h3>
+<p>Di regola no. Può chiederti di intervenire e, se i difetti riducono in modo apprezzabile l'uso della casa, domandare a te o al giudice una riduzione. Ridursi il canone da solo lo espone al rischio di morosità e di sfratto, salvo i casi di casa del tutto inutilizzabile.</p>
+<h3>Posso sfrattare un inquilino che paga solo una parte dell'affitto?</h3>
+<p>Sì, se la parte non pagata integra la morosità prevista dalla legge. Per le abitazioni basta una mensilità non pagata da oltre venti giorni. La valutazione va però fatta caso per caso, considerando anche i difetti lamentati.</p>
+<h3>Se faccio i lavori, l'inquilino deve pagare gli arretrati?</h3>
+<p>Le somme trattenute restano dovute, salvo che un accordo scritto o il giudice riconoscano una riduzione per il periodo del disagio. Se i lavori sono durati a lungo, l'inquilino potrebbe avere diritto a una riduzione proporzionata.</p>
+<h3>Cosa cambia per un locale commerciale?</h3>
+<p>Le regole del codice civile sui difetti valgono anche per i negozi e gli uffici, ma non c'è una soglia di morosità fissata dalla legge: il giudice valuta in concreto se l'inadempimento è grave. Inoltre non c'è il termine di grazia previsto per le abitazioni. Conviene far valutare il caso con attenzione.</p>
+
+<h2>In sintesi</h2>
+<p>Di regola l'autoriduzione del canone espone l'inquilino al rischio di morosità; a te conviene comunque fare la tua parte: rispondi, intervieni se il problema è reale, documenta e contesta per iscritto le trattenute. Se la morosità si consolida, lo sfratto resta lo strumento per riavere l'immobile. Se vuoi una valutazione del tuo caso, scopri il servizio di <a href="/servizi/sfratto-per-morosita/">sfratto per morosità</a> di Sfratto Sicuro.</p>
+
+<p><strong>Riferimenti normativi</strong>: artt. 1460 (eccezione d'inadempimento), 1575 (obbligazioni principali del locatore), 1577 (necessità di riparazioni), 1578 (vizi della cosa locata), 1581 (vizi sopravvenuti), 1584 (diritti del conduttore in caso di riparazioni) e 1587 (obbligazioni principali del conduttore) del codice civile; artt. 5 (inadempimento del conduttore) e 55 (termine per il pagamento dei canoni scaduti) della legge 392/1978; artt. 658 (intimazione di sfratto per morosità), 663 (mancata comparizione o mancata opposizione dell'intimato) e 665 (opposizione, provvedimenti del giudice) del codice di procedura civile, nel testo vigente dopo la riforma Cartabia (D.Lgs. 149/2022) e il correttivo (D.Lgs. 164/2024).</p>
+<p><em>Contenuto informativo: non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "muffa-casa-in-affitto-chi-paga",
     title: "Muffa in casa in affitto: chi paga e cosa deve fare il proprietario",
     description: "Muffa in casa in affitto: chi paga tra proprietario e inquilino, come accertare la causa, se l'inquilino può ridurre l'affitto e come tutelarti.",
