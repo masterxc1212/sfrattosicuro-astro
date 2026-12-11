@@ -17,8 +17,12 @@ import { blogPosts } from '../data/blog-posts';
 import { pubblicazioni } from '../data/pubblicazioni';
 
 const SITO = 'https://www.sfrattosicuro.it';
-/** Quante voci esporre: il portale ne mostra tre, il resto è margine. */
-const QUANTI = 12;
+/**
+ * Quanti articoli esporre: tanti quanti ne mostra la pagina «Approfondimenti»
+ * del portale (40 per gruppo). Fino all'11/12/2026 erano 12, e la pagina del
+ * portale restava ferma agli ultimi 12.
+ */
+const QUANTI = 40;
 
 export const GET: APIRoute = () => {
   const articoli = blogPosts.slice(0, QUANTI).map((p) => {
@@ -34,7 +38,7 @@ export const GET: APIRoute = () => {
   });
 
   // Le pubblicazioni rimandano alla loro scheda, da cui si scarica il PDF.
-  const approfondimenti = pubblicazioni.slice(0, QUANTI).map((p) => ({
+  const approfondimenti = pubblicazioni.map((p) => ({
     titolo: p.title,
     descrizione: p.subtitle,
     url: `${SITO}/pubblicazioni/${p.slug}/`,
