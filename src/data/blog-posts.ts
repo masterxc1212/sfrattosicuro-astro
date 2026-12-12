@@ -16,6 +16,94 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "rinnovo-contratto-locazione-nuove-condizioni",
+    title: "Rinnovo del contratto di locazione a nuove condizioni: la guida del proprietario",
+    description: "Rinnovo del contratto di locazione a nuove condizioni: quando il proprietario può proporlo, entro quali termini e cosa succede se l'inquilino rifiuta.",
+    excerpt: "Vuoi rinnovare l'affitto ma con un canone o clausole diverse? Ecco quando la legge lo consente, come scrivere la proposta, i termini da rispettare e cosa succede se l'inquilino dice no.",
+    lead: "Il contratto sta per scadere e vorresti continuare a condizioni diverse. Ecco quando il proprietario può proporre il rinnovo a nuove condizioni e come farlo senza errori.",
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-12. Keyword: rinnovo contratto di locazione a nuove condizioni, vol 70, KD 0.",
+    html: `<p>Il contratto con il tuo inquilino si avvicina alla scadenza e vorresti continuare, ma non alle stesse condizioni: un canone aggiornato, una clausola diversa, una durata nuova. Il <strong>rinnovo del contratto di locazione a nuove condizioni</strong> è possibile, ma solo in certi momenti e con una procedura precisa. Questa guida è pensata per il proprietario di una casa affittata a uso abitativo: ti spiega quando puoi proporre il rinnovo, come scrivere la proposta, quali termini rispettare e cosa succede se l'inquilino non accetta.</p>
+
+<h2>Quando il proprietario può proporre il rinnovo a nuove condizioni</h2>
+<p>Il momento giusto dipende dal tipo di contratto. Sbagliare scadenza è l'errore più comune, e spesso costa anni di canone invariato.</p>
+
+<h3>Contratto a canone libero (4+4)</h3>
+<p>Nel contratto a canone libero, durata minima quattro anni rinnovabili per altri quattro, la <strong>prima scadenza non è il momento per cambiare le condizioni</strong>. A quella data il contratto si rinnova automaticamente per altri quattro anni. Il proprietario può evitarlo solo con una disdetta motivata da una delle ragioni previste dalla legge (ad esempio la necessità di andare ad abitare nell'immobile, oppure di venderlo se non possiedi altre abitazioni oltre alla tua), inviata almeno sei mesi prima.</p>
+<p>La proposta di rinnovo a nuove condizioni si fa invece alla <strong>seconda scadenza</strong>, cioè dopo otto anni. In quel momento ciascuna parte può avviare la procedura per rinnovare a condizioni diverse oppure per rinunciare al rinnovo.</p>
+
+<h3>Contratto a canone concordato (3+2)</h3>
+<p>Nel contratto a canone concordato, durata minima tre anni più una proroga di due, la proposta si fa <strong>alla fine della proroga biennale</strong>, cioè dopo cinque anni. Se nessuno manda la comunicazione, il contratto si rinnova tacitamente alle stesse condizioni per un altro biennio, e così a ogni scadenza successiva. Attenzione: anche con le nuove condizioni il canone deve restare dentro i valori dell'accordo territoriale del tuo Comune, altrimenti perdi le agevolazioni fiscali del canone concordato; se il contratto è stato firmato senza l'assistenza delle associazioni di categoria, serve anche l'<a href="/blog/attestazione-rispondenza-canone-concordato/">attestazione di rispondenza</a>.</p>
+
+<h3>E prima di queste scadenze?</h3>
+<p>Durante il contratto le condizioni si possono cambiare solo <strong>d'accordo con l'inquilino</strong>, mai per decisione del solo proprietario. Se ti interessa un aumento a metà contratto, leggi la guida su <a href="/blog/aumento-canone-locazione/">come e quando si può aumentare il canone</a>.</p>
+
+<h2>Come fare la proposta di rinnovo del contratto di locazione a nuove condizioni</h2>
+<p>La legge chiede una comunicazione scritta, con <strong>lettera raccomandata</strong>, inviata all'inquilino <strong>almeno sei mesi prima della scadenza</strong>. È un termine rigido: spedisci in modo che la lettera arrivi con anticipo, perché se la comunicazione è tardiva il contratto si rinnova alle vecchie condizioni.</p>
+
+<h3>I passi operativi</h3>
+<ul>
+<li><strong>Controlla la data di scadenza esatta.</strong> Parti dalla data di decorrenza scritta nel contratto e dalla ricevuta di registrazione all'Agenzia delle Entrate. Conta a ritroso sei mesi e prendi un margine di qualche settimana.</li>
+<li><strong>Decidi cosa vuoi cambiare.</strong> Canone, modalità di pagamento, ripartizione delle spese, durata, garanzie. Più la proposta è chiara, più è facile ottenere una risposta.</li>
+<li><strong>Scrivi la lettera.</strong> Indica i tuoi dati e quelli dell'inquilino, l'indirizzo dell'immobile, gli estremi del contratto (data e registrazione), la scadenza, la volontà di rinnovare a nuove condizioni e quali sono, e la richiesta di rispondere per iscritto.</li>
+<li><strong>Spedisci con ricevuta di ritorno</strong> e conserva sia la ricevuta di spedizione sia la cartolina di ritorno: sono la prova della data. Se l'inquilino ha un indirizzo PEC (posta elettronica certificata), la PEC inviata dalla tua PEC ha in genere lo stesso valore di una raccomandata con ricevuta di ritorno; sui pro e contro dei diversi canali vedi la guida su <a href="/blog/disdetta-affitto-raccomandata-pec-come-inviarla/">come inviare la disdetta</a>.</li>
+</ul>
+
+<h3>Cosa scrivere: lo schema della lettera</h3>
+<p>Non esiste un modulo ufficiale. Uno schema semplice può essere questo:</p>
+<ul>
+<li>oggetto: «Contratto di locazione dell'immobile di via … – proposta di rinnovo a nuove condizioni»;</li>
+<li>richiamo al contratto, alla sua data e alla scadenza;</li>
+<li>dichiarazione che intendi avvalerti della facoltà di proporre il rinnovo a nuove condizioni prevista dalla legge;</li>
+<li>elenco puntuale delle nuove condizioni (ad esempio il nuovo canone mensile e la decorrenza);</li>
+<li>invito a rispondere per iscritto entro sessanta giorni dal ricevimento;</li>
+<li>data e firma; se l'immobile ha più proprietari, la firma di tutti o di chi li rappresenta.</li>
+</ul>
+<p>Evita toni minacciosi o richieste che la legge non consente (per esempio pagamenti «in nero» o clausole che scaricano sull'inquilino costi che spettano a te): oltre a essere nulle, ti indeboliscono in caso di contestazione.</p>
+
+<h2>Cosa succede dopo la proposta</h2>
+<p>Nel contratto 4+4 la legge prevede che l'inquilino risponda, sempre con raccomandata, <strong>entro sessanta giorni</strong> dal ricevimento. Gli scenari sono tre:</p>
+<ul>
+<li><strong>L'inquilino accetta</strong>: mettete per iscritto il nuovo accordo, firmato da entrambi, e registratelo all'Agenzia delle Entrate entro trenta giorni (in genere con il modello RLI, lo stesso usato per registrare i contratti).</li>
+<li><strong>L'inquilino fa una controproposta</strong>: potete trattare. Fino alla scadenza resta in vigore il contratto attuale, alle condizioni attuali.</li>
+<li><strong>L'inquilino non risponde o non si trova un accordo</strong>: il contratto si considera scaduto alla data di fine locazione. L'inquilino è tenuto a rilasciare l'immobile alla scadenza.</li>
+</ul>
+<p>Nel contratto 3+2 la norma non ripete espressamente la regola dei sessanta giorni: per prudenza conviene chiedere comunque una risposta scritta in quel termine e, se manca l'accordo, farsi consigliare prima della scadenza su come procedere.</p>
+<p>Se alla scadenza l'inquilino non lascia la casa, la strada è lo <a href="/servizi/sfratto-per-finita-locazione/">sfratto per finita locazione</a>. Conviene muoversi subito: se continui a incassare il canone per molto tempo senza contestare nulla, l'inquilino potrebbe sostenere che il contratto è proseguito. Le somme ricevute dopo la scadenza conviene accettarle per iscritto come indennità di occupazione, non come canone.</p>
+
+<h2>Il nuovo accordo e la cedolare secca</h2>
+<p>Se hai scelto la <strong>cedolare secca</strong> (la tassazione sostitutiva con aliquota fissa sui canoni), ricorda che, se il nuovo accordo viene registrato come nuovo contratto, l'opzione va esercitata di nuovo nel modello RLI. Finché la cedolare è applicata non puoi chiedere l'aggiornamento ISTAT del canone: se vuoi un canone più alto, il rinnovo a nuove condizioni è il momento per fissarlo. Per capire cosa succede se invece non si rinnova nulla, vedi la guida su <a href="/blog/contratto-affitto-scaduto-non-rinnovato/">contratto di affitto scaduto e non rinnovato</a>.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Proporre nuove condizioni alla prima scadenza del 4+4</strong>, pensando di poter alzare il canone: a quella scadenza il contratto si rinnova per altri quattro anni alle stesse condizioni.</li>
+<li><strong>Spedire la lettera a meno di sei mesi dalla scadenza</strong>: il contratto si rinnova tacitamente com'è.</li>
+<li><strong>Accordarsi solo a voce</strong>: senza un testo scritto e registrato il nuovo canone è difficile da provare e crea problemi fiscali.</li>
+<li><strong>Non conservare le prove di spedizione e ricezione</strong>: in caso di lite servono a dimostrare che hai rispettato i termini.</li>
+<li><strong>Nel canone concordato, superare i valori dell'accordo territoriale</strong>: rischi di perdere le agevolazioni fiscali.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Posso aumentare l'affitto alla prima scadenza del contratto 4+4?</h3>
+<p>No, non in modo unilaterale. Alla prima scadenza il contratto si rinnova per altri quattro anni alle stesse condizioni, salvo disdetta per i motivi previsti dalla legge. Un aumento è possibile solo se l'inquilino è d'accordo.</p>
+<h3>Esiste un fac simile ufficiale per il rinnovo a nuove condizioni?</h3>
+<p>No. Basta una lettera chiara con gli elementi indicati sopra, inviata con raccomandata con ricevuta di ritorno almeno sei mesi prima della scadenza.</p>
+<h3>Se l'inquilino non risponde, il contratto si rinnova?</h3>
+<p>Nel 4+4, se hai inviato la proposta nei termini e l'inquilino non risponde entro sessanta giorni o non trovate un accordo, il contratto si considera scaduto alla data di fine locazione. Il rinnovo tacito alle stesse condizioni scatta invece quando nessuna delle due parti manda la comunicazione.</p>
+<h3>Il nuovo accordo va registrato?</h3>
+<p>Sì. Le nuove condizioni vanno messe per iscritto e comunicate all'Agenzia delle Entrate entro trenta giorni, così il canone dichiarato corrisponde a quello effettivamente pagato.</p>
+
+<h2>Il quadro normativo in breve</h2>
+<p>La materia è regolata dalla Legge 9 dicembre 1998, n. 431 (la legge sulle locazioni abitative): l'<strong>art. 2, comma 1</strong> disciplina il contratto a canone libero e la procedura di rinnovo a nuove condizioni alla seconda scadenza; l'<strong>art. 2, comma 3</strong> il contratto a canone concordato e il <strong>comma 5</strong> la sua durata, la proroga biennale e il rinnovo a nuove condizioni alla fine della proroga; l'<strong>art. 3</strong> i motivi di disdetta alla prima scadenza. L'art. 19-bis del D.L. 34/2019, che interpreta il comma 5, ha chiarito che nel 3+2, senza comunicazione, il contratto si rinnova tacitamente di biennio in biennio. Per la cedolare secca il riferimento è l'art. 3 del D.Lgs. 23/2011.</p>
+
+<h2>Come muoversi adesso</h2>
+<p>Prendi il contratto, segna la scadenza giusta (seconda scadenza del 4+4 o fine della proroga del 3+2) e calcola la data entro cui spedire la lettera. Se vuoi una verifica dei termini o una proposta scritta su misura, Sfratto Sicuro può aiutarti con il servizio di <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+<p><em>Questo articolo ha carattere informativo e non sostituisce una consulenza legale sul singolo caso.</em></p>`,
+  },
+  {
     slug: "autoriduzione-canone-locazione",
     title: "Autoriduzione del canone di locazione: si può sfrattare l'inquilino?",
     description: "Autoriduzione del canone di locazione: quando l'inquilino che paga meno per i difetti della casa è moroso e cosa può fare il proprietario.",
