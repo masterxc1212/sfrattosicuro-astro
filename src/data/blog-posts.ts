@@ -16,6 +16,100 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "licenziamento-badante-convivente-alloggio",
+    title: "Licenziamento della badante convivente e alloggio: come riavere la casa",
+    description: "Licenziamento della badante convivente: quando finisce il diritto all'alloggio e come il proprietario può riavere la casa, anche con lo sfratto.",
+    excerpt: "La badante è stata licenziata o l'assistito è morto, ma lei non lascia la casa? Ecco perché non è un'inquilina, come chiudere bene il rapporto e quali strade ha il proprietario per riavere l'immobile.",
+    lead: "Il rapporto con la badante convivente è finito, ma lei resta in casa. Ecco cosa prevede la legge, i passi da fare e gli errori che il proprietario deve evitare.",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-13. Keyword: licenziamento badante convivente alloggio, vol 170, KD 0.",
+    html: `<p>Hai assunto una badante che vive con tua madre, o hai ereditato la casa in cui abita ancora la badante di un genitore. Il rapporto di lavoro è finito, ma lei non se ne va. Questa guida spiega cosa succede all'alloggio dopo il <strong>licenziamento della badante convivente</strong>, quali passi deve fare il proprietario per riavere la casa e quali errori evitare.</p>
+
+<h2>La badante convivente non è un'inquilina</h2>
+<p>La badante che vive nell'abitazione dell'assistito non ha un contratto di affitto. Abita lì perché lavora lì: vitto e alloggio fanno parte di ciò che riceve in cambio del lavoro. Per questo i tribunali ripetono che il suo diritto di stare in casa è legato al rapporto di lavoro e finisce con esso, qualunque sia il motivo della cessazione: licenziamento, dimissioni, ricovero dell'assistito in una struttura, morte del datore di lavoro.</p>
+<p>Lo ha affermato, per esempio, il Tribunale di Rimini (sentenza n. 640 del 5 novembre 2026) nel caso di un'ex badante rimasta nella casa della madre defunta dei proprietari: l'apertura della successione non le dà alcun diritto di subentrare e, dopo la diffida, deve lasciare l'immobile e pagare un'indennità per il periodo di occupazione. Nello stesso senso il Tribunale di Firenze (sentenza n. 887 del 30 maggio 2024).</p>
+
+<h2>Licenziamento della badante convivente e alloggio: prima chiudi bene il rapporto</h2>
+<p>Per riavere la casa il rapporto di lavoro deve essere davvero concluso: un licenziamento fatto male dà alla badante argomenti per contestarlo. Quindi:</p>
+<ul>
+<li><strong>Lettera di licenziamento scritta</strong>, consegnata a mano con firma per ricevuta oppure inviata con raccomandata con avviso di ricevimento.</li>
+<li><strong>Preavviso</strong>: il contratto collettivo nazionale (CCNL) del lavoro domestico, rinnovato il 28 ottobre 2025, prevede un periodo di preavviso che cambia secondo l'anzianità e l'orario settimanale. Se non lo concedi, devi pagare un'indennità pari alla retribuzione di quel periodo. Fai verificare i giorni esatti al consulente del lavoro.</li>
+<li><strong>Comunicazione della cessazione all'INPS</strong>, nei termini indicati dall'Istituto.</li>
+<li><strong>Pagamento delle spettanze finali</strong>: TFR (trattamento di fine rapporto), ferie non godute, tredicesima maturata. Saldare tutto toglie alla badante pretesti per restare.</li>
+</ul>
+<p>Se l'assistito è morto, gli obblighi del rapporto passano agli eredi: tocca a loro comunicare la fine del rapporto, rispettare il preavviso (o pagare l'indennità) e liquidare quanto dovuto. Se l'assistito è vivo ma ricoverato e ha un amministratore di sostegno, è di regola l'amministratore ad agire, nei limiti del decreto di nomina.</p>
+
+<h3>E se la badante dice che le devi ancora dei soldi?</h3>
+<p>I giudici tengono separate le due cose: un eventuale credito di lavoro si discute a parte e non dà diritto a restare in casa. Lo hanno chiarito il Tribunale di Firenze (sentenza n. 56 del 9 gennaio 2025) e il Tribunale di Roma (sentenza n. 14309 del 16 ottobre 2025), quest'ultimo per l'alloggio di un portiere.</p>
+
+<h2>Cosa fare se la badante non lascia la casa: i passi</h2>
+
+<h3>1. Diffida scritta con una data</h3>
+<p>Finito il preavviso, invia una diffida, meglio se tramite avvocato, con raccomandata o PEC (posta elettronica certificata) se la badante ne ha una. Chiedi di liberare la casa e restituire le chiavi entro una data precisa. La diffida conta anche per i soldi: alcuni giudici fanno decorrere da lì l'indennità di occupazione.</p>
+
+<h3>2. Raccogli i documenti</h3>
+<p>Conserva lettera di assunzione, buste paga, lettera di licenziamento, ricevute dei pagamenti finali e i messaggi utili. Se ci sono altri eredi o comproprietari, coinvolgili: di norma ciascun comproprietario può agire per la casa comune, ma è meglio muoversi d'accordo (ne parliamo nella guida sullo <a href="/blog/sfratto-immobile-in-comproprieta/">sfratto di un immobile in comproprietà</a>).</p>
+
+<h3>3. Lo sfratto per fine del rapporto di lavoro (art. 659 c.p.c.)</h3>
+<p>Quando l'uso della casa è il compenso, anche solo in parte, di una prestazione di lavoro, il codice di procedura civile consente di usare la procedura rapida dello sfratto: l'intimazione di licenza o di sfratto con citazione per la convalida, che si può notificare quando il contratto cessa per qualsiasi causa. È la strada usata da tempo per l'alloggio del portiere e del custode, e può valere anche per il lavoratore domestico alloggiato in casa del datore, anche se nei casi di badanti i tribunali hanno spesso deciso con un'ordinaria azione di rilascio (vedi il punto 4). In pratica:</p>
+<ul>
+<li>l'avvocato notifica l'atto alla badante, lasciando almeno 20 giorni liberi prima dell'udienza;</li>
+<li>la causa si svolge davanti al tribunale del luogo in cui si trova la casa;</li>
+<li>se la badante non si presenta o non si oppone, il giudice convalida lo sfratto con un'ordinanza esecutiva, che permette di procedere con l'ufficiale giudiziario;</li>
+<li>se si oppone senza prove scritte, il giudice, su richiesta del proprietario e se non ci sono gravi motivi contrari, può emettere un'ordinanza di rilascio immediatamente esecutiva; la causa poi prosegue con un rito speciale (di regola quello delle locazioni).</li>
+</ul>
+<p>La Corte di Cassazione (ordinanza n. 1484 del 22 gennaio 2026), in un caso di alloggio del portiere, ha ribadito che in questa prima fase il tribunale non può sospendere la procedura in attesa di una causa di lavoro, tanto meno se il lavoratore dice solo di volerla iniziare.</p>
+
+<h3>4. Le altre strade possibili</h3>
+<p>Lo sfratto speciale non è sempre la via più adatta. Se l'alloggio non faceva parte della retribuzione, o la situazione è poco chiara (per esempio un rapporto mai regolarizzato), si può agire con una causa per il rilascio dell'immobile occupato senza titolo. Conta anche la scelta del giudice: alcuni tribunali ritengono che queste cause spettino al giudice del lavoro, perché nascono dal rapporto di lavoro (Tribunale di Macerata, sezione lavoro, sentenza n. 90 del 23 luglio 2024); altri, quando non c'è alcuna lite sul rapporto di lavoro, le trattano come cause civili ordinarie (Tribunale di Milano, sentenza n. 9383 del 23 novembre 2023).</p>
+
+<h3>5. L'indennità per il periodo di occupazione</h3>
+<p>Chi resta in casa senza titolo può essere condannato, su domanda del proprietario, a pagare un'indennità, che i giudici fanno decorrere dalla fine del rapporto o dalla diffida e calcolano di solito sui canoni di mercato della zona. Approfondisci nella guida sull'<a href="/blog/indennita-occupazione-senza-titolo/">indennità di occupazione senza titolo</a>.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Cambiare la serratura o portare fuori le sue cose.</strong> Farsi giustizia da soli quando si può ricorrere al giudice può integrare il reato di esercizio arbitrario delle proprie ragioni (artt. 392 e 393 del codice penale) ed esporti a denunce e richieste di danni.</li>
+<li><strong>Staccare luce, gas o acqua</strong> per spingerla ad andarsene: è una pressione che può ritorcersi contro di te anche in giudizio.</li>
+<li><strong>Licenziare senza preavviso e senza pagare il dovuto</strong>: dai alla badante un motivo concreto per contestare tutto.</li>
+<li><strong>Lasciar passare mesi con una tolleranza informale.</strong> Non le dà il diritto di restare, ma ritarda la soluzione.</li>
+<li><strong>Accettare soldi "per l'affitto" senza un accordo scritto</strong>: rischi che l'occupante sostenga di essere diventata un'inquilina.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+
+<h3>Quanto tempo ha la badante per lasciare la casa dopo il licenziamento?</h3>
+<p>Di regola il diritto all'alloggio finisce con il rapporto di lavoro, cioè alla scadenza del preavviso o, se lo paghi invece di farlo lavorare, alla cessazione del rapporto. Controlla comunque cosa prevede il CCNL per il tuo caso. Qualche giorno in più per trovare una sistemazione spesso evita la causa.</p>
+
+<h3>Dopo la morte dell'assistito la badante può restare finché gli eredi non decidono?</h3>
+<p>No. Se gli eredi la lasciano in casa per un periodo, è una tolleranza che possono interrompere con una diffida.</p>
+
+<h3>Posso chiamare i carabinieri per farla uscire?</h3>
+<p>No: per mandare via chi è entrato in casa legittimamente serve un provvedimento del giudice. Le forze dell'ordine intervengono nella fase di esecuzione, a supporto dell'ufficiale giudiziario.</p>
+
+<h3>La badante ha la residenza in casa: è un problema?</h3>
+<p>La residenza anagrafica non dà alcun diritto a restare nell'immobile. Dopo il rilascio, se non si trasferisce altrove, puoi segnalarlo al Comune perché verifichi la situazione anagrafica.</p>
+
+<h2>In sintesi</h2>
+<p>Quando il rapporto di lavoro finisce, finisce anche il diritto della badante all'alloggio. Il proprietario deve prima chiudere correttamente il rapporto (lettera scritta, preavviso, INPS, spettanze), poi inviare una diffida e, se non basta, agire in tribunale, con lo sfratto previsto dall'art. 659 c.p.c. o con un'azione di rilascio per occupazione senza titolo.</p>
+<p>Se la badante o un altro occupante non lascia la tua casa, Sfratto Sicuro può esaminare con te documenti e strada più adatta: trovi le informazioni nella pagina sulla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<h2>Norme e riferimenti citati</h2>
+<ul>
+<li>Art. 659 c.p.c. (Rapporto di locazione d'opera)</li>
+<li>Art. 660 c.p.c. (Forma dell'intimazione), nel testo modificato dalla riforma Cartabia (D.Lgs. 149/2022) e dal correttivo (D.Lgs. 164/2024)</li>
+<li>Art. 661 c.p.c. (Giudice competente)</li>
+<li>Art. 663 c.p.c. (Mancata comparizione o mancata opposizione dell'intimato)</li>
+<li>Art. 665 c.p.c. (Opposizione, provvedimenti del giudice) e art. 667 c.p.c. (Mutamento del rito)</li>
+<li>Artt. 392 e 393 c.p. (Esercizio arbitrario delle proprie ragioni con violenza sulle cose / alle persone)</li>
+<li>CCNL sulla disciplina del rapporto di lavoro domestico, rinnovato con l'accordo del 28 ottobre 2025</li>
+<li>Cass. civ., sez. III, ord. n. 1484/2026; Trib. Rimini n. 640/2026; Trib. Firenze n. 887/2024 e n. 56/2025; Trib. Roma n. 14309/2025; Trib. Milano n. 9383/2023; Trib. Macerata (lavoro) n. 90/2024</li>
+</ul>
+<p><em>Questo articolo ha scopo informativo e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "rinnovo-contratto-locazione-nuove-condizioni",
     title: "Rinnovo del contratto di locazione a nuove condizioni: la guida del proprietario",
     description: "Rinnovo del contratto di locazione a nuove condizioni: quando il proprietario può proporlo, entro quali termini e cosa succede se l'inquilino rifiuta.",
