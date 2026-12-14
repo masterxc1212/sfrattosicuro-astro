@@ -16,6 +16,96 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "modifica-contratto-locazione-gia-registrato",
+    title: "Modifica del contratto di locazione già registrato: errori, rettifica e nuovi accordi",
+    description: "Modifica del contratto di locazione già registrato: come rettificare un errore all'Agenzia delle Entrate e registrare i nuovi accordi. Guida pratica.",
+    excerpt: "Un dato sbagliato nella registrazione o un nuovo accordo con l'inquilino? Ecco come correggere un errore con l'istanza all'ufficio e come formalizzare canone, clausole e cambi di persone con il modello RLI.",
+    lead: "Correggere un errore nella registrazione e cambiare le condizioni dell'affitto sono due cose diverse. Ecco quale strada seguire in ciascun caso, i termini da rispettare e gli errori da evitare.",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-14. Keyword: modifica contratto di locazione già registrato, vol 90, KD 0.",
+    html: `<p>Hai registrato il contratto d'affitto e ti accorgi di un errore: un codice fiscale sbagliato, i dati catastali incompleti, una data inserita male. Oppure tu e l'inquilino avete deciso di cambiare qualcosa: il canone, una clausola, la persona che occupa la casa. In entrambi i casi la domanda è la stessa: come si fa la <strong>modifica del contratto di locazione già registrato</strong> senza creare problemi con il Fisco e senza indebolire la tua posizione se un giorno l'inquilino smettesse di pagare?</p>
+<p>Questa guida è pensata per il proprietario. Ti spiega la differenza tra <strong>correggere un errore</strong> e <strong>cambiare un accordo</strong>, quale strada seguire in ciascun caso e quali sbagli evitare.</p>
+
+<h2>Errore o modifica? Prima capisci in quale caso sei</h2>
+<p>Sono due situazioni molto diverse, anche se nel linguaggio comune si parla sempre di "rettifica".</p>
+<ul>
+<li><strong>Errore materiale nella registrazione</strong>: il contratto firmato è giusto, ma nel modello RLI (il modulo dell'Agenzia delle Entrate con cui si registrano i contratti di locazione) è finito un dato sbagliato. Qui non cambia l'accordo: va corretto il dato.</li>
+<li><strong>Modifica dell'accordo</strong>: tu e l'inquilino volete cambiare qualcosa del contratto. Qui serve un nuovo accordo scritto e, in molti casi, una comunicazione all'Agenzia delle Entrate.</li>
+</ul>
+
+<h2>Rettifica del contratto di locazione già registrato: come correggere un errore</h2>
+<p>Una registrazione inviata online non si cancella e non si sostituisce con un secondo invio. Per un errore nei dati la strada indicata dall'Agenzia delle Entrate è un'<strong>istanza di rettifica</strong> all'ufficio che ha registrato il contratto. L'ufficio valuta la richiesta e, se la ritiene fondata, corregge i dati nel proprio sistema.</p>
+<h3>I passi operativi</h3>
+<ul>
+<li><strong>Individua l'ufficio competente</strong>: è indicato nella ricevuta di registrazione, insieme agli estremi del contratto. Se non li trovi, segui la guida su <a href="/blog/codice-ufficio-contratto-locazione/">dove trovare il codice ufficio del contratto di locazione</a>.</li>
+<li><strong>Scrivi una richiesta chiara</strong>: indica gli estremi di registrazione o il codice identificativo del contratto, il dato sbagliato, il dato corretto e il motivo dell'errore.</li>
+<li><strong>Allega la prova</strong>: copia del contratto firmato, ricevuta di registrazione, documento d'identità ed eventuali documenti che dimostrano il dato giusto (per esempio la visura catastale).</li>
+<li><strong>Conserva la risposta dell'ufficio</strong> insieme al contratto: è la prova che la correzione è stata fatta.</li>
+</ul>
+<h3>Due casi particolari</h3>
+<p><strong>Dati catastali mai comunicati.</strong> Se in registrazione i dati catastali non erano stati indicati, il modello RLI permette di comunicarli con un adempimento successivo, barrando la casella dedicata alla comunicazione dei dati catastali. È diverso dal caso in cui i dati comunicati erano sbagliati: lì serve l'istanza all'ufficio.</p>
+<p><strong>Errore nella banca dati del Catasto.</strong> Se l'errore non sta nel contratto ma nei dati catastali dell'immobile (intestazione, classamento, indirizzo), la correzione si chiede al Catasto con l'apposita istanza, che è un procedimento diverso dalla registrazione dell'affitto.</p>
+<p>Quando l'errore è grave, per esempio è stato indicato un immobile diverso o una parte sbagliata, parlane con l'ufficio prima di agire: in casi del genere una semplice correzione dei dati potrebbe non bastare, e conviene farsi guidare.</p>
+
+<h2>Modifica del contratto di locazione già registrato: i nuovi accordi</h2>
+<p>Se invece volete cambiare le condizioni, la base è sempre la stessa: una <strong>scrittura integrativa</strong> firmata da te e dall'inquilino. Il contratto si può modificare solo con il consenso di entrambi, e per le locazioni di abitazioni la legge richiede la forma scritta: un accordo solo a voce espone il proprietario a contestazioni.</p>
+<p>La scrittura deve indicare con precisione gli estremi del contratto originario, quali clausole cambiano, il testo nuovo, da quando valgono le modifiche e che tutto il resto rimane invariato.</p>
+<p>Poi, a seconda di cosa cambia, ci sono adempimenti diversi con il modello RLI.</p>
+<h3>Cambio del canone</h3>
+<p>La variazione del canone si comunica come "rinegoziazione del canone" (codice 8 tra gli adempimenti successivi del modello RLI), indicando la data dell'accordo e il periodo di validità del nuovo importo.</p>
+<ul>
+<li><strong>Riduzione</strong>: la registrazione dell'accordo che riduce soltanto il canone è esente da imposta di registro e di bollo, purché l'accordo riguardi soltanto la riduzione. Trovi i dettagli nella guida sulla <a href="/blog/riduzione-canone-locazione/">riduzione del canone di locazione</a>.</li>
+<li><strong>Aumento</strong>: va allegato l'atto di rinegoziazione e si applicano le imposte previste. Attenzione se hai scelto la <strong>cedolare secca</strong>, cioè la tassa fissa sugli affitti che sostituisce l'IRPEF: per tutta la durata dell'opzione comporta la rinuncia a chiedere aggiornamenti del canone a qualsiasi titolo, compreso l'adeguamento ISTAT: verifica prima se l'aumento è compatibile con il tuo regime.</li>
+<li><strong>Accordi vecchi</strong>: se l'accordo o la decorrenza del nuovo canone risalgono a più di un anno prima, la comunicazione non si fa online ma all'ufficio che ha registrato il contratto.</li>
+</ul>
+<h3>Cambio delle persone</h3>
+<p>Se cambia l'inquilino o il proprietario non basta una scrittura tra le parti: il modello RLI prevede adempimenti specifici per la <strong>cessione</strong> del contratto e per il <strong>subentro</strong>. Prima di accettare un nuovo inquilino conviene controllarne l'affidabilità e chiudere le pendenze del precedente.</p>
+<h3>Proroga e risoluzione</h3>
+<p>Anche la proroga e la risoluzione anticipata hanno il loro codice nel modello RLI e vanno comunicate entro 30 giorni. Non sono "rettifiche": sono vicende del contratto, con regole proprie.</p>
+<h3>Altre clausole</h3>
+<p>Per modifiche che non toccano canone, durata o parti (per esempio una regola sugli animali o sulla ripartizione di alcune spese), la scrittura integrativa resta importante. Registrarla le dà una data certa, cioè una prova ufficiale di quando è stata firmata. Chiedi all'ufficio o a un professionista se nel tuo caso la registrazione è obbligatoria e quali imposte comporta.</p>
+
+<h2>Perché tutto questo conta anche in caso di sfratto</h2>
+<p>Se l'inquilino smette di pagare, l'atto di sfratto si basa sul contratto e sul canone che risultano dai documenti. Un aumento mai formalizzato, una riduzione concessa "a voce" o un nuovo occupante mai comunicato sono il terreno ideale per contestazioni sull'importo dovuto o su chi sia davvero l'inquilino. Un contratto con i dati corretti e le modifiche messe per iscritto riduce il rischio di contestazioni.</p>
+
+<h2>Checklist del proprietario</h2>
+<ul>
+<li>Ho capito se si tratta di un errore nei dati o di una modifica dell'accordo.</li>
+<li>Ho la ricevuta di registrazione e gli estremi del contratto.</li>
+<li>Per un errore: ho preparato l'istanza all'ufficio con le prove del dato corretto.</li>
+<li>Per una modifica: c'è una scrittura integrativa firmata da entrambi, con data e decorrenza.</li>
+<li>Ho comunicato con il modello RLI le variazioni che lo richiedono, nei termini.</li>
+<li>Ho verificato gli effetti sulla cedolare secca.</li>
+<li>Conservo tutto insieme al contratto originale.</li>
+</ul>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Accordi solo a voce</strong>: sconti, aumenti o nuovi occupanti non scritti sono difficili da provare.</li>
+<li><strong>Rifare un contratto da capo</strong> per correggere un dato: può creare due registrazioni sovrapposte e complicare le cose.</li>
+<li><strong>Lasciar passare il tempo</strong>: le comunicazioni in ritardo comportano sanzioni e, se il ritardo supera l'anno, non si possono più fare online ma solo in ufficio.</li>
+<li><strong>Dimenticare la cedolare secca</strong>: un aumento deciso senza verificare il regime fiscale può creare problemi.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Posso annullare la registrazione online e rifarla con i dati giusti?</h3>
+<p>No. La registrazione inviata non si annulla con un nuovo invio. Per gli errori nei dati si presenta un'istanza di rettifica all'ufficio che ha registrato il contratto.</p>
+<h3>L'inquilino deve firmare anche la correzione di un errore?</h3>
+<p>Se il contratto firmato è corretto e l'errore è solo nella registrazione, non serve un nuovo accordo: basta l'istanza. Se invece l'errore è nel contratto stesso, la correzione va concordata e firmata da entrambi.</p>
+<h3>Con la cedolare secca posso modificare il contratto già registrato?</h3>
+<p>Sì, le modifiche si comunicano con il modello RLI anche con la cedolare secca. Il regime però incide sugli aumenti del canone, quindi va verificato prima di firmare.</p>
+
+<h2>Il quadro normativo in breve</h2>
+<p>La forma scritta dei contratti di locazione abitativa è prevista dall'art. 1, comma 4, della legge 431/1998, mentre l'art. 13 della stessa legge pone a carico del locatore l'obbligo di registrare il contratto entro 30 giorni. L'esenzione da imposte per gli accordi che riducono il canone è prevista dall'art. 19 del D.L. 133/2014. Gli adempimenti per cessioni, risoluzioni e proroghe sono previsti dall'art. 17 del D.P.R. 131/1986 (testo unico dell'imposta di registro, che dal 1° gennaio 2027 confluisce nel nuovo Testo unico approvato con il D.Lgs. 123/2025). La cedolare secca è regolata dall'art. 3 del D.Lgs. 23/2011. Le modalità pratiche sono indicate nelle istruzioni del modello RLI dell'Agenzia delle Entrate.</p>
+
+<h2>Cosa fare adesso</h2>
+<p>Prendi il contratto e la ricevuta di registrazione, individua se hai davanti un errore o una modifica e muoviti nei termini. Se il contratto è complesso o temi che un errore possa pesare su un futuro sfratto, Sfratto Sicuro può verificarlo e aiutarti a sistemarlo con il servizio dedicato ai <a href="/servizi/contratti-di-locazione/">contratti di locazione</a>.</p>
+<p><em>Questo articolo ha carattere informativo e non sostituisce una consulenza legale o fiscale sul tuo caso specifico.</em></p>`,
+  },
+  {
     slug: "licenziamento-badante-convivente-alloggio",
     title: "Licenziamento della badante convivente e alloggio: come riavere la casa",
     description: "Licenziamento della badante convivente: quando finisce il diritto all'alloggio e come il proprietario può riavere la casa, anche con lo sfratto.",
