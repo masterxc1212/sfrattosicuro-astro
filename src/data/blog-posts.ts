@@ -16,6 +16,99 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "casa-all-asta-occupata",
+    title: "Casa all'asta occupata: come liberarla dopo l'acquisto",
+    description: "Casa all'asta occupata: quando l'affitto va rispettato, chi esegue l'ordine di liberazione e come usare il decreto di trasferimento per il rilascio.",
+    excerpt: "Hai acquistato all'asta un immobile ancora abitato? Ecco come capire se l'occupante ha un titolo da rispettare, quando interviene il custode e quando serve l'ufficiale giudiziario.",
+    lead: "Dopo un acquisto all'asta la casa può essere ancora abitata dal vecchio proprietario, da un inquilino o da altri. Ecco cosa controllare, quali strade prevede la legge e quali errori evitare.",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    category: "Sfratti",
+    readingTime: "8 min",
+    sourceNote: "Generato automaticamente 2026-12-15. Keyword: ho comprato una casa all'asta occupata, vol 140, KD 0.",
+    html: `<p>Hai comprato una <strong>casa all'asta occupata</strong> e vuoi sapere come e quando potrai entrarci, o metterla in affitto. La risposta dipende soprattutto da due cose: chi occupa l'immobile e se il giudice ha già emesso un ordine di liberazione, cioè il provvedimento che impone di lasciare libero l'immobile. Ecco cosa controllare, quali strade esistono e quando, invece, l'occupante può restare.</p>
+
+<h2>Casa all'asta occupata: prima domanda, chi c'è dentro?</h2>
+<p>La prima fonte è la <strong>perizia di stima</strong> pubblicata con l'avviso di vendita. L'esperto nominato dal giudice deve indicare se l'immobile è occupato e, se lo è da terzi, con quale titolo, segnalando in particolare i contratti registrati prima del pignoramento (l'atto con cui inizia l'espropriazione). I casi tipici sono tre.</p>
+<ul>
+<li><strong>Il vecchio proprietario con la famiglia.</strong> Di regola può abitare la casa fino al decreto di trasferimento, cioè il provvedimento con cui il giudice, dopo il pagamento del prezzo, trasferisce la proprietà a chi ha acquistato. Da quel momento non ha più titolo per restare.</li>
+<li><strong>Una persona senza un titolo valido verso di te.</strong> Per esempio chi è entrato senza contratto, o chi ha un affitto stipulato dopo il pignoramento senza l'autorizzazione del giudice.</li>
+<li><strong>Un inquilino con un contratto «opponibile».</strong> Significa che il contratto vale anche nei tuoi confronti: in questo caso devi rispettarlo.</li>
+</ul>
+<p>Un caso a parte è l'ex coniuge a cui il giudice ha assegnato la casa familiare: il suo diritto può valere anche verso di te, secondo l'ordine in cui risultano trascritti o iscritti l'assegnazione, le ipoteche e il pignoramento.</p>
+
+<h2>Quando l'affitto va rispettato</h2>
+<p>La regola è nell'art. 2923 del codice civile. L'affitto di un immobile è opponibile a chi compra all'asta se ha <strong>data certa anteriore al pignoramento</strong>; di solito la data certa deriva dalla registrazione del contratto. Ci sono però limiti importanti:</p>
+<ul>
+<li><strong>Canone troppo basso:</strong> non sei tenuto a rispettare l'affitto se il canone è inferiore di un terzo a quello giusto o a quello di precedenti locazioni. Per la Cassazione il confronto si fa con riferimento alla data del pignoramento.</li>
+<li><strong>Contratti oltre i nove anni:</strong> se non sono stati trascritti nei registri immobiliari prima del pignoramento, valgono verso di te solo per nove anni dall'inizio della locazione.</li>
+<li><strong>Contratto senza data certa, ma inquilino già in casa prima del pignoramento:</strong> devi rispettarlo solo per la durata che la legge prevede per gli affitti a tempo indeterminato. Per le case non arredate il codice civile indica un anno, salvi gli usi locali, ma l'applicazione non è sempre uniforme.</li>
+</ul>
+<p>Se il contratto è opponibile, dal giorno dell'acquisto diventi tu il locatore, con gli stessi diritti e obblighi. Potrai quindi usare gli strumenti ordinari: la disdetta nei termini di legge (alla prima scadenza, solo per i motivi previsti), lo sfratto per finita locazione o, se l'inquilino non paga i canoni dovuti a te, lo sfratto per morosità. Fai verificare anche i rinnovi avvenuti durante la procedura: secondo le Sezioni Unite della Cassazione quello alla prima scadenza opera per legge, mentre i successivi richiedono l'autorizzazione del giudice che segue la procedura.</p>
+
+<h2>Come si libera la casa se l'occupante non ha titolo</h2>
+<p>Le strade sono due: quale usare dipende da cosa è già stato deciso nella procedura.</p>
+<h3>1. L'ordine di liberazione attuato dal custode</h3>
+<p>Il custode è la persona incaricata dal giudice di gestire l'immobile durante la procedura. Con le regole in vigore per le procedure iniziate dopo il 28 febbraio 2023 (riforma Cartabia):</p>
+<ul>
+<li>se la casa non è abitata dal debitore, o è occupata da chi non ha un titolo opponibile, il giudice ne ordina la liberazione al più tardi quando autorizza la vendita;</li>
+<li>se ci vivono il debitore e la sua famiglia, l'ordine viene emesso insieme al decreto di trasferimento, salvo i casi in cui la legge consente di anticiparlo, per esempio quando si ostacolano le visite.</li>
+</ul>
+<p>L'ordine è eseguito dal custode <strong>senza spese a carico di chi ha acquistato</strong>, anche dopo il decreto di trasferimento e senza le formalità dell'esecuzione ordinaria. Il giudice può autorizzare l'uso della forza pubblica. Il custode non procede se lo esoneri espressamente: valuta bene prima di firmare una rinuncia. L'occupante può comunque opporsi all'ordine davanti al giudice.</p>
+<p><strong>Se la procedura è iniziata prima</strong>, valgono le norme precedenti: di regola, dopo il decreto di trasferimento, sei tu a dover chiedere al custode di liberare la casa, e il custode provvede tra 60 e 120 giorni dalla richiesta. Verifica quindi la data di inizio della procedura.</p>
+<h3>2. Il decreto di trasferimento come titolo per il rilascio</h3>
+<p>Il decreto contiene l'ordine di rilasciare l'immobile ed è un <strong>titolo esecutivo</strong>, cioè un documento che permette di agire senza una nuova causa. Se il custode non può intervenire, o lo hai esonerato, puoi usarlo tu, con l'assistenza di un avvocato. I passaggi sono questi:</p>
+<ul>
+<li>notifica del decreto e del <strong>precetto</strong>, l'intimazione a lasciare la casa entro un termine non inferiore a dieci giorni;</li>
+<li>notifica dell'<a href="/blog/preavviso-di-rilascio-immobile/">avviso di rilascio</a>, con cui l'ufficiale giudiziario comunica giorno e ora dell'accesso almeno dieci giorni prima;</li>
+<li>accesso dell'ufficiale giudiziario, che può chiedere l'assistenza della forza pubblica e ti consegna le chiavi.</li>
+</ul>
+<p>Nel 2025 la Cassazione ha osservato, in via incidentale e su un caso del 2018 regolato da norme ancora diverse, che l'ordine di liberazione non può essere emesso dopo il decreto di trasferimento. Conviene quindi verificare subito se l'ordine esiste.</p>
+
+<h2>I passi da fare, in ordine</h2>
+<ul>
+<li><strong>Prima dell'offerta:</strong> leggi nella perizia la parte sullo stato di occupazione, chiedi di visitare l'immobile e domanda al custode se c'è già un ordine di liberazione.</li>
+<li><strong>Dopo l'aggiudicazione:</strong> versa il prezzo e, se richiesta, rendi la dichiarazione antiriciclaggio entro il termine. Chi non lo fa decade dall'acquisto, perde la cauzione e può dover pagare la differenza se la rivendita, sommata la cauzione, rende meno. L'aggiudicazione, da sola, non ti rende ancora proprietario.</li>
+<li><strong>Dopo il decreto di trasferimento:</strong> procurati una copia del decreto e dell'eventuale ordine di liberazione e chiedi al custode tempi e modalità dell'accesso.</li>
+<li><strong>Verso l'occupante:</strong> comunica per iscritto, con raccomandata o PEC (posta elettronica certificata), che sei il nuovo proprietario. Chiedi il rilascio solo se non ha un titolo che devi rispettare.</li>
+<li><strong>Alla consegna:</strong> fai mettere a verbale lo stato della casa e i mobili rimasti, e scatta fotografie.</li>
+</ul>
+
+<h2>Posso chiedere un'indennità per i mesi di occupazione?</h2>
+<p>Sì, chi resta senza titolo dopo il decreto di trasferimento può essere tenuto a risarcirti. Non è automatico: devi indicare quale possibilità concreta di usare la casa, o di affittarla, hai perso e, se l'occupante lo contesta, provarlo, anche con presunzioni. Se l'importo esatto non si può provare, il giudice lo stima, spesso partendo dal canone di mercato.</p>
+<p>Sulla decorrenza i giudici di merito si sono divisi: dalla data del decreto o da quando l'occupante ha saputo del trasferimento. Nel 2026 la Cassazione, nel caso di un inquilino con canone troppo basso, ha affermato che decorre dall'acquisto, anche senza diffida. Inviare subito la comunicazione scritta resta prudente. Il tema è diverso dall'<a href="/blog/indennita-occupazione-senza-titolo/">indennità dovuta dall'ex inquilino</a> dopo la fine di un contratto.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Farsi giustizia da sé:</strong> cambiare la serratura o staccare le utenze con qualcuno in casa può esporti a responsabilità, anche penale.</li>
+<li><strong>Dare per scontato che un contratto registrato valga sempre:</strong> contano la data, il canone e la durata.</li>
+<li><strong>Dichiararsi nuovo locatore senza riflettere:</strong> se il contratto non è opponibile, la scelta di non rispettarlo è tua. Se però scrivi all'inquilino che subentri e chiedi i canoni, puoi trovarti vincolato.</li>
+<li><strong>Disfarsi dei mobili rimasti:</strong> esiste una procedura con un termine per ritirarli; se procede il custode è di almeno trenta giorni, salvo urgenza.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Se in casa ci sono minorenni, anziani o invalidi, la liberazione si blocca?</h3>
+<p>La loro presenza non dà, da sola, un diritto a restare nella casa venduta. Può però incidere su tempi e modalità: il giudice può adottare misure a tutela della salute e della sicurezza delle persone fragili.</p>
+<h3>Serve lo sfratto per mandare via il vecchio proprietario?</h3>
+<p>No. Lo sfratto riguarda chi occupa in base a un contratto, come l'affitto. Per il debitore si usa l'ordine di liberazione o il decreto di trasferimento.</p>
+<h3>Quanto tempo ci vuole?</h3>
+<p>Non c'è una durata fissa. Dipende dal tribunale, dall'esistenza dell'ordine di liberazione, dalla collaborazione dell'occupante e da eventuali opposizioni.</p>
+
+<h2>In sintesi</h2>
+<p>Verifica prima se l'occupante ha un titolo che devi rispettare; se non lo ha, controlla se c'è un ordine di liberazione e quando è iniziata la procedura. Da qui dipende se interviene il custode o se agisci tu con il decreto di trasferimento. Se desideri assistenza legale, puoi contattare Sfratto Sicuro dalla pagina sulla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<h2>Norme e riferimenti citati</h2>
+<ul>
+<li>Codice di procedura civile: art. 560 (Modo della custodia); art. 585 (Versamento del prezzo); art. 586 (Trasferimento del bene espropriato); art. 587 (Inadempienza dell'aggiudicatario); art. 480 (Forma del precetto); art. 605 (Precetto per consegna o rilascio); art. 608 (Modo del rilascio); art. 609 (Provvedimenti circa i mobili estranei all'esecuzione); art. 610 (Provvedimenti temporanei); art. 657 (Intimazione di licenza e di sfratto per finita locazione); art. 658 (Intimazione di sfratto per morosità)</li>
+<li>Art. 35 D.Lgs. 149/2022 (Disciplina transitoria) e art. 18-quater D.L. 162/2019, conv. L. 8/2020, per le procedure anteriori; art. 3 L. 431/1998 (Disdetta del contratto da parte del locatore)</li>
+<li>Disposizioni di attuazione del codice di procedura civile: art. 173-bis (Contenuto della relazione di stima e compiti dell'esperto)</li>
+<li>Codice civile: art. 2923 (Locazioni); art. 1574 (Locazione senza determinazione di tempo); art. 1602 (Effetti dell'opponibilità della locazione al terzo acquirente); art. 2704 (Data della scrittura privata nei confronti dei terzi). Codice penale: art. 392 (Esercizio arbitrario delle proprie ragioni con violenza sulle cose)</li>
+<li>Cassazione civile: Sez. III n. 7560/2025 (ordine di liberazione e decreto di trasferimento); Sez. III n. 19354/2026 (canone troppo basso e decorrenza del danno) e n. 7909/2024 (canone troppo basso); Sez. III n. 7776/2016 (casa familiare assegnata e ipoteca anteriore); Sez. Unite n. 11830/2013 (rinnovi durante la procedura: principio affermato per gli usi non abitativi, con motivazione riferita anche alle abitazioni); Sez. Unite n. 33645/2022 (danno da occupazione)</li>
+<li>Sulla decorrenza dell'indennità: Corte d'appello di Roma n. 4153/2026 e n. 5909/2025. Su occupanti anziani e invalidi: Tribunale di Matera n. 493/2025</li>
+</ul>
+<p><em>Questo articolo ha scopo informativo e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "modifica-contratto-locazione-gia-registrato",
     title: "Modifica del contratto di locazione già registrato: errori, rettifica e nuovi accordi",
     description: "Modifica del contratto di locazione già registrato: come rettificare un errore all'Agenzia delle Entrate e registrare i nuovi accordi. Guida pratica.",
