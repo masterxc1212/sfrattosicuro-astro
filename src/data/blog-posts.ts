@@ -16,6 +16,96 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "locazione-immobile-senza-agibilita",
+    title: "Locazione di un immobile senza agibilità: conseguenze per il proprietario",
+    description: "Locazione di un immobile senza agibilità: quando il contratto è valido, se l'inquilino può sospendere il canone e cosa verificare prima di affittare.",
+    excerpt: "La mancanza di agibilità non rende nullo il contratto di affitto, ma può esporre il proprietario a contestazioni. Validità, canone, locali commerciali, verifiche da svolgere ed errori da evitare.",
+    lead: "Affittare una casa priva del documento di agibilità è possibile, ma non senza cautele. Ecco quando il contratto è valido, quando il proprietario rischia e quali verifiche svolgere prima della firma.",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-16. Keyword: locazione immobile senza agibilità conseguenze, vol 50, KD 0.",
+    html: `<p>La <strong>locazione di un immobile senza agibilità</strong> è una situazione frequente, soprattutto per le case di vecchia costruzione. Questa guida spiega se il contratto è valido, se l'inquilino può smettere di pagare e quali verifiche svolgere prima della firma.</p>
+
+<p>In sintesi: la mancanza del documento, da sola, non rende nullo il contratto di affitto. Può però diventare un problema quando l'immobile non è in concreto utilizzabile come pattuito, oppure quando il proprietario si era impegnato a procurare l'agibilità.</p>
+
+<h2>Che cos'è l'agibilità e quando è richiesta</h2>
+<p>L'agibilità attesta che l'edificio e i suoi impianti rispettano le condizioni di sicurezza, igiene, salubrità e risparmio energetico previste dalla legge, e che l'opera è conforme al progetto presentato. In passato, per le case, si parlava di «abitabilità».</p>
+<p>Oggi non è più il Comune a rilasciare un certificato: chi ha ottenuto il titolo edilizio, o chi gli è subentrato, presenta allo sportello unico per l'edilizia una <strong>segnalazione certificata di agibilità</strong>, corredata dall'attestazione del direttore dei lavori o di un altro professionista abilitato. La segnalazione va presentata entro quindici giorni dalla fine dei lavori di finitura, in questi casi:</p>
+<ul>
+<li>nuove costruzioni;</li>
+<li>ricostruzioni o sopraelevazioni, totali o parziali;</li>
+<li>interventi su edifici esistenti che possono incidere su sicurezza, igiene, salubrità e risparmio energetico.</li>
+</ul>
+<p>Chi non presenta la segnalazione quando è dovuta rischia una sanzione amministrativa da 77 a 464 euro.</p>
+<h3>Le case di vecchia costruzione</h3>
+<p>Per gli edifici realizzati prima del 30 giugno 2003, data di entrata in vigore del Testo unico dell'edilizia, e non interessati da lavori successivi, il Consiglio di Stato ha affermato che il certificato di agibilità previsto da quel testo non può essere richiesto (sentenza n. 3715 del 2017). Prima di allora esisteva però già il certificato di abitabilità, previsto dal Testo unico delle leggi sanitarie del 1934. Occorre quindi verificare l'epoca di costruzione e i lavori eseguiti.</p>
+
+<h2>Locazione di un immobile senza agibilità: il contratto è valido?</h2>
+<p>Per le locazioni abitative la Corte di cassazione ha affermato più volte che la mancanza del certificato di abitabilità <strong>non rende nullo il contratto</strong>, e che l'inquilino resta tenuto a pagare il canone (tra le altre, sentenze n. 22312 del 2007 e n. 6122 del 2018). La nullità prevista per gli atti relativi a edifici abusivi riguarda infatti le vendite e gli altri atti che trasferiscono o costituiscono diritti reali (ad esempio proprietà o usufrutto), non gli affitti.</p>
+<p>La mancanza del documento può invece contare su un altro piano, quello del rispetto degli impegni assunti. Il proprietario deve consegnare la casa in buono stato, mantenerla adatta all'uso concordato e garantirne il pacifico godimento. Può quindi essere considerato inadempiente, in particolare, quando:</p>
+<ul>
+<li>si è <strong>impegnato nel contratto</strong> a ottenere o a consegnare l'agibilità e non lo ha fatto;</li>
+<li>l'agibilità manca per <strong>carenze proprie dell'immobile</strong> che ne impediscono l'uso pattuito, ad esempio impianti pericolosi o irregolarità che non si possono sanare;</li>
+<li>l'inquilino subisce un <strong>pregiudizio concreto</strong>, come un ordine del Comune che vieta di usare i locali.</li>
+</ul>
+<p>In un caso deciso nel 2023 (ordinanza n. 18483), l'inquilino chiedeva la risoluzione del contratto, cioè il suo scioglimento, perché la casa era priva del certificato che gli serviva per il ricongiungimento con i familiari. La domanda è stata respinta: nel contratto non risultava alcun impegno della proprietaria a procurarlo.</p>
+
+<h2>L'inquilino può sospendere il pagamento del canone?</h2>
+<p>Non per il solo fatto che manchi il documento. La legge consente a una parte di sospendere la propria prestazione se l'altra non adempie, ma soltanto quando il rifiuto non è contrario a buona fede. I giudici confrontano perciò la gravità dei due comportamenti: chi continua ad abitare normalmente la casa, di regola, non può smettere del tutto di pagare. Si veda la guida sull'<a href="/blog/autoriduzione-canone-locazione/">autoriduzione del canone di locazione</a>.</p>
+<p>La valutazione cambia se i difetti sono sostanziali. Se i vizi della casa espongono a serio pericolo la salute dell'inquilino o dei suoi familiari, questi può ottenere la risoluzione del contratto anche se li conosceva al momento della firma e anche se vi aveva rinunciato. La clausola «nello stato in cui si trova» non protegge quindi il proprietario in ogni situazione.</p>
+<h3>Se la contestazione emerge durante lo sfratto</h3>
+<p>Capita che l'inquilino moroso sollevi la mancanza di agibilità solo davanti al giudice. Se le sue contestazioni non sono fondate su prova scritta, il proprietario può chiedere un'<strong>ordinanza provvisoria di rilascio</strong>: il giudice la concede se non vi sono gravi motivi contrari, e la causa prosegue per decidere sulle contestazioni. È quindi utile disporre dei documenti sullo stato della casa. Si veda la guida sull'<a href="/blog/opposizione-sfratto-per-morosita/">opposizione allo sfratto per morosità</a>.</p>
+
+<h2>Negozi, uffici e altri locali non abitativi</h2>
+<p>Per gli immobili non abitativi il principio di partenza è lo stesso: il contratto resta valido e spetta all'inquilino dimostrare il danno concreto subìto, come ha ribadito la Cassazione con l'ordinanza n. 32181 del 2025. Il rischio è però più elevato, perché l'agibilità può servire per esercitare l'attività.</p>
+<p>Con l'ordinanza n. 7408 del 2024, relativa a un immobile usato come pensione, la Cassazione ha confermato la risoluzione del contratto per inadempimento del proprietario. L'agibilità mancava per difformità edilizie e carenze degli impianti che potevano compromettere la sicurezza; la sospensione del canone è stata ritenuta giustificata. Altre decisioni (tra cui l'ordinanza n. 18485 del 2024) chiedono invece all'inquilino di verificare se i locali sono adatti alla sua attività, salvo un impegno specifico e inequivoco del proprietario. È quindi opportuno che il contratto indichi con chiarezza chi deve ottenere i documenti e chi ne sostiene i costi.</p>
+
+<h2>Cosa verificare prima di affittare</h2>
+<ol>
+<li><strong>Cercare il documento</strong> tra le carte dell'acquisto.</li>
+<li><strong>Chiedere l'accesso agli atti</strong> all'ufficio tecnico del Comune.</li>
+<li><strong>Incaricare un tecnico abilitato</strong> (geometra, architetto o ingegnere) di controllare la regolarità edilizia, gli impianti e i lavori eseguiti nel tempo.</li>
+<li><strong>Regolarizzare ciò che è possibile</strong> prima di consegnare le chiavi. Per le case costruite regolarmente ma prive di agibilità, e senza lavori in corso, la legge prevede una segnalazione apposita. I requisiti devono però essere stabiliti da un decreto ministeriale che, a quanto risulta, non è ancora stato adottato: il tecnico deve quindi verificare con il Comune quali soluzioni siano percorribili.</li>
+<li><strong>Descrivere la situazione nel contratto</strong> in modo veritiero, senza dichiarare un'agibilità che non si è in grado di documentare.</li>
+<li><strong>Redigere un verbale di consegna</strong> con fotografie e certificazioni degli impianti.</li>
+</ol>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Dichiarare nel contratto che l'immobile è agibile</strong> senza averlo verificato: la dichiarazione può essere usata contro il proprietario.</li>
+<li><strong>Tacere un problema conosciuto</strong>: il patto che esclude la responsabilità per i difetti non ha effetto se il proprietario li ha taciuti in mala fede, o se rendono impossibile l'uso della casa.</li>
+<li><strong>Confondere i documenti</strong>: l'attestato di prestazione energetica (APE) e la visura catastale non sostituiscono l'agibilità.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Si può affittare una casa senza certificato di agibilità?</h3>
+<p>Il contratto è di regola valido. Se la casa non è sicura o salubre, però, l'inquilino può chiedere la risoluzione del contratto. Il proprietario può inoltre dover risarcire i danni, a meno che provi di avere ignorato i difetti senza colpa al momento della consegna.</p>
+<h3>«Senza agibilità» e «inagibile» hanno lo stesso significato?</h3>
+<p>No. Nel primo caso manca un documento, ma la casa può essere in buone condizioni. Nel secondo il Comune ha dichiarato che l'edificio, o una sua parte, non può essere usato: questo può avvenire anche se l'agibilità era stata attestata.</p>
+<h3>E se l'inquilino sapeva della mancanza?</h3>
+<p>Se sapeva che l'agibilità non si poteva ottenere e lo ha consapevolmente accettato, di regola non può farne valere la mancanza come inadempimento del proprietario. Restano salvi i casi di serio pericolo per la salute.</p>
+<h3>Chi deve richiedere l'agibilità, il proprietario o l'inquilino?</h3>
+<p>Verso il Comune, la segnalazione spetta a chi ha ottenuto il titolo edilizio o a chi gli è subentrato, quindi di regola al proprietario. Nei rapporti con l'inquilino conta anzitutto il contratto. Per i locali non abitativi le decisioni non sono uniformi, come si è visto: è opportuno regolare il punto per iscritto.</p>
+
+<h2>In conclusione</h2>
+<p>Il proprietario è più tutelato se accerta la situazione prima della firma, la descrive correttamente nel contratto e conserva le prove dello stato della casa. Se il contratto è già in corso, conviene svolgere subito le stesse verifiche.</p>
+<p>Per esaminare un contratto o rispondere a una contestazione dell'inquilino è possibile rivolgersi a Sfratto Sicuro: la pagina dedicata alla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a> illustra come si svolge l'assistenza.</p>
+
+<h3>Riferimenti normativi e giurisprudenza</h3>
+<ul>
+<li>D.P.R. 6 giugno 2001, n. 380 (Testo unico dell'edilizia): art. 24 (agibilità), art. 26 (dichiarazione di inagibilità), art. 46 (nullità degli atti giuridici relativi ad edifici la cui costruzione abusiva sia iniziata dopo il 17 marzo 1985).</li>
+<li>Legge 28 febbraio 1985, n. 47, art. 40 (mancata presentazione dell'istanza); regio decreto 27 luglio 1934, n. 1265 (Testo unico delle leggi sanitarie).</li>
+<li>Codice civile: art. 1460 (eccezione d'inadempimento), art. 1575 (obbligazioni principali del locatore), art. 1578 (vizi della cosa locata), art. 1579 (limitazioni convenzionali della responsabilità), art. 1580 (cose pericolose per la salute).</li>
+<li>Codice di procedura civile: art. 665 (opposizione, provvedimenti del giudice), art. 667 (mutamento del rito).</li>
+<li>Corte di cassazione: sentenze n. 22312/2007 e n. 6122/2018; ordinanze n. 15378/2018, n. 18483/2023, n. 7408/2024, n. 18485/2024 e n. 32181/2025.</li>
+<li>Consiglio di Stato: sentenza n. 3715/2017.</li>
+</ul>
+
+<p><em>Questo articolo ha scopo informativo e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "casa-all-asta-occupata",
     title: "Casa all'asta occupata: come liberarla dopo l'acquisto",
     description: "Casa all'asta occupata: quando l'affitto va rispettato, chi esegue l'ordine di liberazione e come usare il decreto di trasferimento per il rilascio.",
