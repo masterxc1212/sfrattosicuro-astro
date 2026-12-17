@@ -16,6 +16,99 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "come-dimostrare-danni-inquilino",
+    title: "Come dimostrare i danni dell'inquilino alla riconsegna",
+    description: "Come dimostrare i danni dell'inquilino dopo lo sfratto o la riconsegna: prove, perizia, accertamento tecnico, cauzione e somme che si possono chiedere.",
+    excerpt: "Hai ritrovato la casa danneggiata? Ecco chi deve provare cosa, come raccogliere le prove prima dei lavori e quali somme si possono chiedere all'ex inquilino.",
+    lead: "Dopo la riconsegna le prove dei danni vanno raccolte prima di iniziare i lavori. Ecco come si distinguono dall'usura, chi deve dimostrarli e quali strade ha il proprietario per chiedere il risarcimento.",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    category: "Sfratti",
+    readingTime: "8 min",
+    sourceNote: "Generato automaticamente 2026-12-17. Keyword: come dimostrare danni inquilino, vol 40, KD 0.",
+    html: `<p>Hai riavuto la casa, dopo uno sfratto o alla fine del contratto, e l'hai trovata danneggiata. Per ottenere il risarcimento devi sapere <strong>come dimostrare i danni dell'inquilino</strong>: quali prove servono, chi deve fornirle e in quali tempi conviene raccoglierle. Le prime settimane dopo la riconsegna sono le più importanti, perché i lavori di ripristino cancellano lo stato dei luoghi.</p>
+
+<h2>Danno o normale usura: la prima distinzione</h2>
+<p>L'inquilino deve restituire l'immobile nello stato in cui l'ha ricevuto. Non risponde però del deterioramento dovuto a un uso conforme al contratto, né di quello dovuto a vetustà, cioè all'età delle cose.</p>
+<ul>
+<li><strong>Di regola è usura:</strong> pareti ingiallite, segni dei quadri, pavimenti opacizzati dopo anni di utilizzo.</li>
+<li><strong>Può essere un danno risarcibile:</strong> porte sfondate, sanitari rotti o asportati, impianti manomessi, pavimenti bruciati, infissi divelti.</li>
+</ul>
+<p>L'inquilino risponde anche dei danni causati dalle persone che ha ammesso in casa, per esempio familiari e ospiti.</p>
+
+<h2>Come dimostrare i danni dell'inquilino: chi deve provare cosa</h2>
+<p>L'onere della prova, cioè il compito di dimostrare i fatti davanti al giudice, è diviso tra le parti.</p>
+<ul>
+<li><strong>Il proprietario</strong> prova che il danno esiste e che l'immobile è peggiorato tra la consegna iniziale e la riconsegna.</li>
+<li><strong>L'inquilino</strong>, una volta provato il danno, deve dimostrare che dipende dall'uso conforme al contratto, dalla vetustà o da una causa a lui non imputabile.</li>
+</ul>
+<p>Se all'inizio non è stato descritto lo stato della casa, la legge presume che l'inquilino l'abbia ricevuta <strong>in buono stato di manutenzione</strong>. È una presunzione che l'inquilino può superare, ma solo con una prova rigorosa. La Cassazione lo ha confermato anche nel 2026.</p>
+<p>Attenzione al limite: la presunzione riguarda lo stato iniziale. Non dimostra che il danno esista al momento della riconsegna. Questa prova spetta a te: la domanda può essere respinta, anche solo in parte, se le fotografie sono poco chiare o gli accertamenti arrivano troppo tardi.</p>
+
+<h2>Cosa fare alla riconsegna, passo per passo</h2>
+<h3>1. Fai mettere i danni per iscritto</h3>
+<p>Se l'inquilino riconsegna spontaneamente, compilate insieme un <a href="/blog/verbale-riconsegna-immobile/">verbale di riconsegna</a> con i danni elencati stanza per stanza. Un verbale firmato senza contestazioni rende difficile lamentare in seguito danni visibili e non annotati. Se non è possibile verificare tutto subito, scrivi che ti riservi ulteriori controlli.</p>
+<p>Se il rilascio avviene con l'ufficiale giudiziario, chiedi che nel <a href="/blog/verbale-di-rilascio-immobile/">verbale di rilascio</a> si dia atto dello stato evidente dell'immobile. Non contare solo su quel documento: serve ad attestare il rilascio, non a stimare i danni.</p>
+<h3>2. Documenta prima di toccare qualsiasi cosa</h3>
+<ul>
+<li>Fotografie e video nitidi, datati, con una vista d'insieme e il dettaglio di ogni danno.</li>
+<li>La presenza di una persona estranea alla famiglia, che possa poi testimoniare.</li>
+<li>Il contratto, l'eventuale verbale di consegna iniziale e le fotografie di allora.</li>
+<li>Una perizia di un tecnico di fiducia, redatta a ridosso della riconsegna, con preventivi distinti per voce. Il giudice può tenerne conto insieme alle altre prove, ma non è tenuto a considerarla decisiva.</li>
+</ul>
+<h3>3. Contesta i danni con una comunicazione scritta</h3>
+<p>Invia all'ex inquilino una raccomandata o una PEC (posta elettronica certificata) con l'elenco dei danni, la stima dei costi e un termine per rispondere. Invitalo a un sopralluogo prima dei lavori: se non si presenta, avrai comunque prova di averlo chiamato.</p>
+<h3>4. Valuta un accertamento tecnico tramite il tribunale</h3>
+<p>Quando i danni sono consistenti o contestati, puoi chiedere al giudice di nominare un consulente prima della causa. Gli strumenti sono due:</p>
+<ul>
+<li><strong>Accertamento tecnico preventivo:</strong> si usa quando è urgente verificare lo stato dei luoghi, per esempio perché i lavori non possono attendere.</li>
+<li><strong>Consulenza tecnica preventiva:</strong> non richiede l'urgenza. Il consulente accerta e quantifica il credito e, se possibile, tenta un accordo tra le parti.</li>
+</ul>
+<p>La relazione può essere utilizzata nella causa successiva. Le spese del consulente sono di regola anticipate da chi chiede l'accertamento e poi regolate nella causa. Aspetta il sopralluogo del consulente prima di modificare lo stato dei luoghi, ma chiedi l'accertamento subito: secondo la Cassazione, i mesi in cui la casa resta ferma per l'accertamento di regola non sono risarciti.</p>
+
+<h2>Quali somme puoi chiedere</h2>
+<ul>
+<li><strong>Il costo del ripristino</strong>, cioè quanto serve per riportare la casa allo stato iniziale, tolta la normale usura. Le migliorie restano a tuo carico: se sostituisci una cucina vecchia con una nuova di pregio, non puoi addebitare la differenza.</li>
+<li><strong>I canoni persi durante i lavori</strong>, se i danni superano la normale usura e impediscono di usare l'immobile. Non devi provare di avere rifiutato altri inquilini, ma devi dimostrare quanto tempo richiedono i lavori e, secondo una pronuncia di fine 2025, l'intenzione di affittare di nuovo. Il tempo perso per inerzia non viene risarcito.</li>
+</ul>
+<p>Serve sempre un pregiudizio economico effettivo: il risarcimento non è automatico per il solo fatto che la casa sia stata restituita in cattive condizioni.</p>
+
+<h2>Cauzione, mediazione e causa</h2>
+<p>Il deposito cauzionale può coprire i danni, ma non puoi trattenerlo con una contestazione generica. Se manca un accordo con l'inquilino, devi chiedere al giudice di attribuirtelo a copertura di danni specifici o di importi non pagati; altrimenti l'inquilino può pretenderne la restituzione.</p>
+<p>La convalida di sfratto, cioè il procedimento rapido per riavere l'immobile, non comprende i danni. In quella sede si ottiene il rilascio e, solo nello sfratto per morosità e se lo si chiede, l'ordine di pagare i canoni scaduti e quelli da scadere fino al rilascio. Per i danni serve una domanda separata. Prima della causa è obbligatorio tentare la <strong>mediazione</strong>, un incontro davanti a un organismo abilitato con l'assistenza degli avvocati. Non è invece richiesta per avviare la consulenza tecnica preventiva.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Iniziare i lavori senza prove:</strong> una volta ripristinata la casa, un consulente non può più verificare direttamente i danni.</li>
+<li><strong>Rifiutare le chiavi:</strong> è ammesso solo per danni gravi o modifiche non consentite, che richiedano opere straordinarie e molto costose. Negli altri casi conviene accettarle, contestando i danni per iscritto: se a contratto cessato l'inquilino offre seriamente la riconsegna e la rifiuti senza un valido motivo, non puoi pretendere i canoni successivi.</li>
+<li><strong>Chiedere una cifra unica:</strong> ogni danno va descritto e stimato separatamente.</li>
+<li><strong>Lasciare la casa ferma in attesa della sentenza:</strong> acquisite le prove, procedi con i lavori.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Non ho un verbale di consegna iniziale: posso chiedere i danni?</h3>
+<p>Sì. In mancanza di descrizione si presume che la casa fosse in buono stato. Devi comunque provare i danni presenti alla riconsegna.</p>
+<h3>Posso denunciare l'inquilino per i danni?</h3>
+<p>Spesso si tratta di una questione solo civile. Il danneggiamento è reato nei casi indicati dalla legge, per esempio se commesso con violenza o minaccia alla persona, oppure se riguarda immobili compresi nei centri storici. Occorre inoltre che il fatto sia volontario: l'incuria non basta.</p>
+<h3>Quanto tempo ho per chiedere il risarcimento?</h3>
+<p>Di regola dieci anni dalla riconsegna, perché si tratta della violazione di un obbligo del contratto. Attendere però indebolisce le prove, quindi è meglio agire subito. Per i canoni non pagati il termine è più breve: cinque anni dalla scadenza di ciascuno.</p>
+<h3>Conviene fare causa se l'inquilino non ha beni?</h3>
+<p>Dipende. Prima di sostenere altre spese, verifica se esistono un reddito, un garante o una polizza, e confronta il danno con i costi e i tempi del giudizio.</p>
+
+<h2>Le norme di riferimento</h2>
+<ul>
+<li><strong>Codice civile:</strong> art. 1588 (perdita e deterioramento della cosa locata), art. 1590 (restituzione della cosa locata), art. 1591 (danni per ritardata restituzione), art. 1227 (concorso del fatto colposo del creditore), art. 2946 (prescrizione ordinaria), art. 2948 (prescrizione di cinque anni).</li>
+<li><strong>Codice di procedura civile:</strong> art. 658 (intimazione di sfratto per morosità), art. 664 (pagamento dei canoni), art. 696 (accertamento tecnico e ispezione giudiziale), art. 696-bis (consulenza tecnica preventiva ai fini della composizione della lite).</li>
+<li><strong>D.Lgs. 28/2010, art. 5:</strong> mediazione come condizione per avviare la causa.</li>
+<li><strong>Codice penale:</strong> art. 635 (danneggiamento).</li>
+<li><strong>Cassazione:</strong> n. 9586/2026 (presunzione di buono stato), n. 11801/2025 (onere della prova), n. 32191/2025 e n. 34819/2025 (canoni persi durante i lavori), n. 1257/2019 (tempi dell'accertamento), n. 26543/2021 (rifiuto della riconsegna), n. 3882/2015 e n. 194/2023 (deposito cauzionale), n. 12247/2016 (prova dell'esistenza dei danni).</li>
+</ul>
+
+<h2>In conclusione</h2>
+<p>Documenta, contesta per iscritto, fai accertare i danni e solo dopo ripristina: è l'ordine che tutela meglio la tua richiesta. Se hai ritrovato l'immobile danneggiato e vuoi capire quali passi sono opportuni nel tuo caso, puoi contattare Sfratto Sicuro dalla pagina sulle <a href="/servizi/controversie-locazione/">controversie di locazione</a>.</p>
+<p><em>Questo contenuto ha finalità informativa e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "locazione-immobile-senza-agibilita",
     title: "Locazione di un immobile senza agibilità: conseguenze per il proprietario",
     description: "Locazione di un immobile senza agibilità: quando il contratto è valido, se l'inquilino può sospendere il canone e cosa verificare prima di affittare.",
