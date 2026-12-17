@@ -5,7 +5,7 @@
   "scripts": {
     "predev": "node scripts/generate-provvedimenti-mock.mjs && node scripts/generate-llms-txt.mjs",
     "dev": "astro dev",
-    "prebuild": "node scripts/generate-provvedimenti-mock.mjs && node scripts/generate-llms-txt.mjs",
+    "prebuild": "node scripts/check-text-encoding.mjs --fix && node scripts/generate-provvedimenti-mock.mjs && node scripts/generate-llms-txt.mjs",
     "build": "astro build",
     "postbuild": "node scripts/generate-sitemaps.mjs",
     "prepreview": "node scripts/generate-provvedimenti-mock.mjs && node scripts/generate-llms-txt.mjs",
