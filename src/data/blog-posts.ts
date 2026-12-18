@@ -16,6 +16,97 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "redditi-da-locazione-730-proprietario",
+    title: "Redditi da locazione: come il proprietario dichiara l'affitto nel 730",
+    description: "Redditi da locazione: chi li dichiara, come si calcolano tra IRPEF e cedolare secca, dove vanno nel 730 e cosa fare se l'inquilino non paga.",
+    excerpt: "Chi deve dichiarare l'affitto, come si calcola il reddito tra regime ordinario e cedolare secca, dove si indica nel 730 e quando i canoni non pagati non si dichiarano: la guida per il proprietario.",
+    lead: "L'affitto si dichiara ogni anno da parte di chi è titolare dell'immobile, per la sua quota. Ecco come si calcola il reddito, quale regime scegliere e cosa cambia se l'inquilino non paga.",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-18. Keyword: redditi da locazione, vol 90, KD 0 (DataForSEO). Secondarie: affitto 730 (vol 320), percentuale di cointestazione affitto 730 (vol 170), affitto nel 730 (vol 110).",
+    html: `<p>Chi affitta un immobile deve indicare ogni anno nella dichiarazione i <strong>redditi da locazione</strong>, cioè i canoni previsti dal contratto. Conoscerne le regole evita errori che costano: dichiarare la persona sbagliata, scegliere un regime poco conveniente, pagare imposte su affitti mai incassati. Questa guida spiega, dalla parte del proprietario, chi deve dichiarare l'affitto, come si calcola il reddito, dove si indica nel modello 730 e cosa fare quando l'inquilino non paga.</p>
+
+<h2>Chi deve dichiarare i redditi da locazione</h2>
+<p>Il reddito di un immobile affittato non segue chi ha firmato il contratto o chi riceve il bonifico, ma chi ha un <strong>diritto reale</strong> sull'immobile. Il Testo unico delle imposte sui redditi (TUIR) imputa i redditi dei fabbricati a chi possiede l'immobile a titolo di proprietà, usufrutto o altro diritto reale, per il periodo in cui lo ha posseduto.</p>
+<p>Da questa regola discendono tre conseguenze pratiche:</p>
+<ul>
+<li><strong>Immobile in comproprietà</strong>: ciascun comproprietario dichiara il reddito per la parte corrispondente alla propria quota, anche se il contratto lo ha firmato uno solo e i canoni arrivano sul conto di uno solo. I rapporti interni tra comproprietari sono un'altra questione (ne parliamo nella guida su come <a href="/blog/affittare-casa-in-comproprieta/">affittare una casa in comproprietà</a>).</li>
+<li><strong>Immobile in usufrutto</strong>: dichiara l'usufruttuario, non il nudo proprietario.</li>
+<li><strong>Immobile acquistato o venduto in corso d'anno</strong>: ciascuno dichiara il reddito in proporzione alla durata del proprio possesso.</li>
+</ul>
+
+<h2>Come si calcola il reddito: regime ordinario o cedolare secca</h2>
+<p>Il proprietario persona fisica che affitta un'abitazione, fuori dall'esercizio di un'impresa o di una professione, può scegliere tra due regimi. La scelta cambia il modo in cui si calcola il reddito e l'imposta.</p>
+
+<h3>Regime ordinario (IRPEF)</h3>
+<p>Nel regime ordinario il canone si somma agli altri redditi e sconta l'IRPEF (imposta sul reddito delle persone fisiche) con le relative addizionali regionale e comunale, alle aliquote progressive del contribuente. Il reddito dell'immobile affittato è il <strong>maggiore</strong> tra due valori:</p>
+<ul>
+<li>la <strong>rendita catastale</strong>, rivalutata del 5% come prevede la legge;</li>
+<li>il <strong>canone annuo previsto dal contratto, ridotto forfetariamente del 5%</strong> (la riduzione sale al 25% per i fabbricati di Venezia centro e delle isole della Giudecca, di Murano e di Burano, e al 35% per gli immobili riconosciuti di interesse storico o artistico).</li>
+</ul>
+<p>Per i contratti a <strong>canone concordato</strong> stipulati secondo gli accordi territoriali, per immobili situati nei comuni ad alta tensione abitativa individuati dalla legge, il reddito così determinato è <strong>ulteriormente ridotto del 30%</strong>. Questa agevolazione, di regola, non si applica ai contratti transitori, salvo eccezioni previste dalla legge come i contratti per studenti universitari.</p>
+
+<h3>Cedolare secca</h3>
+<p>La <a href="/blog/cedolare-secca-affitto/">cedolare secca</a> è un'imposta sostitutiva: si applica al canone annuo pattuito, senza la riduzione del 5%, con aliquota del <strong>21%</strong>, ridotta al <strong>10%</strong> per i contratti a canone concordato nei comuni ad alta tensione abitativa. Sostituisce IRPEF, addizionali e imposte di registro e di bollo sul contratto. Due condizioni da non trascurare: il reddito assoggettato a cedolare non può comunque essere inferiore alla rendita catastale rivalutata, e l'opzione <strong>non ha effetto</strong> se il proprietario non ha comunicato prima all'inquilino, con lettera raccomandata, la rinuncia ad aggiornare il canone per tutta la durata dell'opzione.</p>
+
+<h3>Un esempio per orientarsi</h3>
+<p>Canone di 800 euro al mese, 9.600 euro l'anno, rendita catastale più bassa. In regime ordinario il reddito da dichiarare è 9.120 euro (9.600 meno il 5%), da sommare agli altri redditi. Se il contratto è a canone concordato in un comune ad alta tensione abitativa, il reddito scende a 6.384 euro (9.120 meno il 30%). Con la cedolare secca al 21% l'imposta è 2.016 euro; al 10%, per il concordato nei comuni previsti, è 960 euro. Quale regime convenga dipende dagli altri redditi e dalle detrazioni del proprietario: il confronto va fatto caso per caso.</p>
+
+<h2>Dove si indicano i redditi da locazione nel 730</h2>
+<p>Nel modello 730 gli immobili si dichiarano nel <strong>quadro B</strong> (Redditi dei fabbricati e altri dati); chi presenta il modello Redditi Persone Fisiche usa invece il <strong>quadro RB</strong>. Per ogni immobile si indicano, tra l'altro, la rendita, il tipo di utilizzo, i giorni e la percentuale di possesso, il canone di locazione e l'eventuale opzione per la cedolare secca.</p>
+<p>Anche quando si usa il 730 precompilato, i dati sugli immobili vanno <strong>controllati</strong> e, se serve, corretti: la responsabilità di quanto dichiarato resta del contribuente.</p>
+
+<h2>Checklist del proprietario prima della dichiarazione</h2>
+<ul>
+<li><strong>Contratto e ricevuta di registrazione</strong>: verifica canone annuo, decorrenza e regime scelto al momento della registrazione (sul punto, la guida al <a href="/blog/modello-rli/">modello RLI</a>).</li>
+<li><strong>Visura catastale</strong>: serve la rendita aggiornata dell'immobile e delle eventuali pertinenze.</li>
+<li><strong>Quota e giorni di possesso</strong>: tienine conto in caso di comproprietà, acquisto, vendita o successione nel corso dell'anno.</li>
+<li><strong>Periodo di locazione</strong>: se il contratto è iniziato o cessato durante l'anno, indica il canone relativo ai soli mesi di locazione.</li>
+<li><strong>Raccomandata di rinuncia all'aggiornamento</strong>: se hai optato per la cedolare secca, conservane copia e prova di invio.</li>
+<li><strong>Canoni non pagati</strong>: se l'inquilino è moroso, verifica se hai già avviato l'intimazione di sfratto o un decreto ingiuntivo (vedi il paragrafo seguente).</li>
+</ul>
+
+<h2>Se l'inquilino non paga: quando l'affitto non si dichiara</h2>
+<p>La regola generale è che i redditi degli immobili si dichiarano <strong>anche se non incassati</strong>. Per le locazioni a <strong>uso abitativo</strong> la legge prevede però un'eccezione: i canoni non percepiti non concorrono al reddito, purché la mancata percezione sia comprovata dall'<strong>intimazione di sfratto per morosità</strong> o dall'<strong>ingiunzione di pagamento</strong>. La regola vale per i canoni non percepiti dal 1° gennaio 2020 in poi, anche se il contratto è stato stipulato prima. Se i canoni vengono poi incassati negli anni successivi, sono tassati separatamente nell'anno in cui si riscuotono. Per le imposte già pagate su canoni poi accertati come non percepiti nella convalida di sfratto per morosità spetta un credito d'imposta di pari importo.</p>
+<p>Per gli immobili a <strong>uso diverso dall'abitativo</strong>, come negozi e uffici, la regola è più severa: secondo la Corte di Cassazione i canoni restano tassabili, anche se non percepiti, finché il contratto è in vita, cioè fino alla sua risoluzione o alla convalida dello sfratto. Approfondiamo il tema nell'articolo sugli <a href="/blog/affitti-non-percepiti-tasse/">affitti non percepiti e le tasse</a>.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Far dichiarare tutto a chi incassa</strong>: con più comproprietari ciascuno dichiara la propria quota.</li>
+<li><strong>Indicare solo la rendita catastale</strong>: se il canone ridotto del 5% supera la rendita rivalutata, il reddito è il canone ridotto.</li>
+<li><strong>Dare per scontata la cedolare secca</strong>: senza la raccomandata preventiva di rinuncia all'aggiornamento del canone l'opzione non ha effetto.</li>
+<li><strong>Affittare senza registrare</strong>: in caso di omessa registrazione il fisco presume, salvo prova contraria documentata, che la locazione esistesse anche nei quattro periodi d'imposta precedenti a quello dell'accertamento.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Con la cedolare secca devo comunque dichiarare l'affitto?</h3>
+<p>Sì. La cedolare secca sostituisce l'IRPEF, ma il canone va comunque indicato nella dichiarazione, nel quadro B del 730 o nel quadro RB del modello Redditi, segnalando l'opzione per la cedolare.</p>
+<h3>Il contratto l'ha firmato mio fratello e incassa lui: io devo dichiarare qualcosa?</h3>
+<p>Sì, se sei comproprietario. Il reddito si imputa a ciascun titolare per la sua quota, indipendentemente da chi ha firmato e da chi riceve i pagamenti.</p>
+<h3>Ho affittato l'appartamento solo da settembre: cosa dichiaro?</h3>
+<p>Il canone relativo ai mesi di locazione. Per il periodo in cui l'immobile non era affittato valgono le regole sugli immobili non locati, che le istruzioni del modello indicano in base all'utilizzo.</p>
+<h3>L'inquilino non paga da mesi: devo pagare le tasse su quei canoni?</h3>
+<p>Per un'abitazione, dal 2020 in poi no, se hai notificato l'intimazione di sfratto per morosità o ottenuto un'ingiunzione di pagamento. Per un locale commerciale, i canoni restano tassabili finché il contratto non è risolto o lo sfratto non è convalidato.</p>
+
+<h2>In sintesi</h2>
+<p>I redditi da locazione si dichiarano ogni anno da parte di chi è titolare dell'immobile, per la sua quota, scegliendo tra regime ordinario e cedolare secca con un confronto concreto dei numeri. Se l'inquilino di un'abitazione non paga, avviare per tempo l'intimazione di sfratto può evitare di pagare imposte su somme mai ricevute. Per la compilazione puoi rivolgerti a un CAF (centro di assistenza fiscale) o al commercialista; per la parte legale, dalla stesura del contratto alla gestione della morosità, il team di Sfratto Sicuro può affiancarti con il servizio di <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<h2>Riferimenti normativi</h2>
+<ul>
+<li>Art. 26 TUIR (d.P.R. 917/1986), «Imputazione dei redditi fondiari».</li>
+<li>Art. 37 TUIR, «Determinazione del reddito dei fabbricati», comma 4-bis.</li>
+<li>Art. 3, comma 48, L. 662/1996 (rivalutazione del 5% delle rendite catastali).</li>
+<li>Art. 6-septies D.L. 41/2021 (decorrenza per i canoni non percepiti dal 1° gennaio 2020).</li>
+<li>Art. 8 L. 431/1998, «Agevolazioni fiscali».</li>
+<li>Art. 3 D.Lgs. 23/2011, «Cedolare secca sugli affitti».</li>
+<li>Art. 41-ter d.P.R. 600/1973, «Accertamento dei redditi di fabbricati».</li>
+<li>Cass. civ., sez. trib., sent. 9 maggio 2019, n. 12332; ord. 14 gennaio 2025, n. 919 (canoni non percepiti negli immobili a uso diverso dall'abitativo).</li>
+</ul>
+<p><em>Questo contenuto ha finalità informative e non sostituisce una consulenza legale o fiscale sul caso specifico.</em></p>`,
+  },
+  {
     slug: "come-dimostrare-danni-inquilino",
     title: "Come dimostrare i danni dell'inquilino alla riconsegna",
     description: "Come dimostrare i danni dell'inquilino dopo lo sfratto o la riconsegna: prove, perizia, accertamento tecnico, cauzione e somme che si possono chiedere.",
