@@ -16,6 +16,91 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "quando-lo-sfratto-non-puo-essere-eseguito",
+    title: "Quando lo sfratto non può essere eseguito: i controlli del proprietario",
+    description: "Quando lo sfratto non può essere eseguito: titolo, precetto, data fissata dal giudice e preavviso. I controlli del proprietario prima dell'accesso.",
+    excerpt: "Titolo esecutivo, precetto, data di esecuzione, preavviso e sospensioni: i cinque casi in cui lo sfratto non può ancora essere eseguito e come verificarli.",
+    lead: "Avere in mano la convalida non basta: prima dell'accesso dell'ufficiale giudiziario titolo, precetto, data fissata dal giudice e preavviso devono essere in regola. Ecco i cinque casi in cui lo sfratto si ferma e come prevenirli.",
+    publishedAt: "2026-12-19",
+    updatedAt: "2026-12-19",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-19. Keyword: quando lo sfratto non può essere eseguito, vol 390, KD 0 (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `<p>Ottenere la convalida non significa poter rientrare in casa il giorno dopo. Ci sono momenti e condizioni in cui <strong>lo sfratto non può essere eseguito</strong>: perché manca un atto, perché non è ancora arrivata la data fissata dal giudice, perché un termine è scaduto o perché l'inquilino ha ottenuto una sospensione. Questa guida spiega al proprietario quali controlli fare per evitare che l'esecuzione si fermi per un difetto evitabile.</p>
+
+<h2>Quando lo sfratto non può essere eseguito: i cinque casi</h2>
+<p>L'esecuzione è una sequenza di atti: titolo esecutivo, notifica del titolo e del precetto, preavviso dell'ufficiale giudiziario, accesso all'immobile. Ogni passaggio ha requisiti e termini propri, e gli ostacoli si riconducono a cinque situazioni.</p>
+
+<h2>1. Manca un titolo esecutivo valido per il rilascio</h2>
+<p>Il primo requisito è il <strong>titolo esecutivo</strong>, cioè l'atto che autorizza l'esecuzione forzata. Nello sfratto di solito è l'ordinanza di convalida, che il codice di procedura civile definisce espressamente esecutiva; in alternativa può essere l'ordinanza di rilascio emessa quando l'inquilino si oppone, oppure la sentenza che chiude il giudizio.</p>
+<p>Due aspetti meritano attenzione:</p>
+<ul>
+<li><strong>Non ogni accordo scritto basta.</strong> Per il rilascio di un immobile il codice ammette soltanto i provvedimenti giudiziari (e gli altri atti a cui la legge attribuisce espressamente efficacia esecutiva) e gli atti ricevuti da un notaio o da altro pubblico ufficiale autorizzato. Una scrittura privata con cui l'inquilino si impegna a lasciare la casa, anche se autenticata, non consente il rilascio forzato.</li>
+<li><strong>Non serve più la formula esecutiva.</strong> Con la riforma Cartabia, per i titoli messi in esecuzione dopo il 28 febbraio 2023, il provvedimento va notificato in copia attestata conforme all'originale o in duplicato informatico. Una copia semplice espone a contestazioni: il Tribunale di Agrigento (sentenza n. 1419 del 29 dicembre 2025) ha dichiarato nullo il precetto notificato con una copia del titolo priva dell'attestazione di conformità.</li>
+</ul>
+
+<h2>2. Titolo e precetto non sono stati notificati correttamente</h2>
+<p>Prima dell'esecuzione l'inquilino deve ricevere personalmente la notifica del titolo e dell'<strong>atto di precetto</strong>, cioè l'intimazione a lasciare l'immobile entro un termine non inferiore a dieci giorni, con l'avvertimento che in mancanza si procederà con l'esecuzione forzata. Il precetto per rilascio deve contenere anche una descrizione sommaria dell'immobile. Se il titolo stabilisce un termine per il rilascio, l'intimazione va fatta con riferimento a quel termine.</p>
+<p>Finché il termine del precetto non è decorso, l'esecuzione non può cominciare. C'è però anche un limite opposto: <strong>il precetto perde efficacia se entro novanta giorni dalla notifica l'esecuzione non è iniziata</strong>. Nel rilascio, l'esecuzione inizia con la notifica del preavviso dell'ufficiale giudiziario. Se i novanta giorni passano senza che il preavviso sia stato notificato, occorre un nuovo precetto. Se l'inquilino propone opposizione al precetto, il termine dei novanta giorni resta sospeso.</p>
+<p>Per contenuto e notifica dell'atto vedi la guida al <a href="/blog/precetto-per-rilascio-immobile/">precetto per rilascio dell'immobile</a>.</p>
+
+<h2>3. Non è ancora arrivata la data fissata dal giudice</h2>
+<p>Quando dispone il rilascio di un immobile locato, il giudice fissa la <strong>data dell'esecuzione</strong>, tenendo conto delle condizioni del conduttore comparate a quelle del locatore, delle ragioni del rilascio e, nella finita locazione, del tempo trascorso dalla disdetta. Di regola la data va fissata entro sei mesi dal provvedimento; entro dodici mesi solo in casi eccezionali. Se all'inquilino moroso è stato concesso il <a href="/blog/sfratto-termine-di-grazia/">termine di grazia</a> e non ha pagato, la data non può essere fissata oltre sessanta giorni dalla scadenza del termine concesso per il pagamento.</p>
+<p>La legge prevede che il locatore promuova l'esecuzione quando la data fissata è trascorsa inutilmente. Prima di quel giorno, quindi, lo sfratto non può essere eseguito.</p>
+<p>Locatore e conduttore possono inoltre proporre opposizione al tribunale, in qualsiasi momento, limitatamente alla data fissata per l'esecuzione. Nei soli casi di <strong>finita locazione</strong> di immobili a uso abitativo, il conduttore può anche chiedere, una sola volta, che il giorno dell'esecuzione sia fissato di nuovo: il nuovo termine non supera di regola sei mesi e può arrivare a diciotto mesi in situazioni previste dalla legge, ad esempio quando il conduttore ha compiuto 65 anni, ha cinque o più figli a carico, oppure quando lui o un familiare convivente da almeno sei mesi è portatore di handicap o malato terminale. Questo differimento non riguarda lo sfratto per morosità.</p>
+
+<h2>4. Il preavviso di rilascio manca o è irregolare</h2>
+<p>L'esecuzione per rilascio comincia con la notifica del <strong>preavviso</strong>: l'ufficiale giudiziario comunica all'inquilino, almeno dieci giorni prima, il giorno e l'ora in cui si recherà nell'immobile. Senza questo avviso, o con un avviso notificato con meno di dieci giorni di anticipo, l'accesso non può svolgersi regolarmente.</p>
+<p>Conta anche il contenuto. Il Tribunale di Torino, con la sentenza n. 2585 del 26 maggio 2025, ha dichiarato nullo un preavviso che indicava il giorno ma, al posto dell'orario, la formula generica «ore di rito», ritenendo che la legge richieda l'indicazione sia del giorno sia dell'ora. È una decisione di merito, ma suggerisce di controllare il preavviso con cura. Per i dettagli vedi la guida al <a href="/blog/preavviso-di-rilascio-immobile/">preavviso di rilascio dell'immobile</a>.</p>
+
+<h2>5. L'esecuzione è stata sospesa dal giudice</h2>
+<p>L'inquilino può contestare il diritto del proprietario di procedere. Se l'esecuzione non è ancora iniziata propone <strong>opposizione al precetto</strong>; se è già iniziata, si rivolge al giudice dell'esecuzione. In entrambi i casi l'opposizione, da sola, non ferma lo sfratto: il giudice sospende l'efficacia del titolo o il processo esecutivo solo su istanza di parte e se ricorrono <strong>gravi motivi</strong>. Finché la sospensione resta in vigore, lo sfratto non può essere eseguito.</p>
+<p>Per il quadro dei rinvii possibili vedi la guida sulla <a href="/blog/sospensione-esecuzione-sfratto/">sospensione dell'esecuzione dello sfratto</a>.</p>
+
+<h2>Checklist: cosa controllare prima dell'accesso</h2>
+<ul>
+<li>Il titolo è un provvedimento del giudice o un atto pubblico, in copia attestata conforme o in duplicato informatico.</li>
+<li>Titolo e precetto sono stati notificati all'inquilino; il precetto descrive sommariamente l'immobile.</li>
+<li>Il termine indicato nel precetto, non inferiore a dieci giorni, è decorso.</li>
+<li>La data dell'esecuzione fissata dal giudice è trascorsa.</li>
+<li>Il preavviso è stato notificato almeno dieci giorni prima e indica giorno e ora.</li>
+<li>Non sono passati novanta giorni dalla notifica del precetto senza che l'esecuzione sia iniziata.</li>
+<li>Non risultano provvedimenti di sospensione né una nuova fissazione della data.</li>
+</ul>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Agire da soli.</strong> Cambiare la serratura o interrompere le utenze, anche con un'ordinanza in mano, espone il proprietario a responsabilità, anche di natura penale. Il rilascio forzato passa sempre dall'ufficiale giudiziario.</li>
+<li><strong>Lasciar scadere il precetto.</strong> Se il preavviso non viene notificato entro novanta giorni dal precetto, bisogna notificarne uno nuovo.</li>
+<li><strong>Ignorare la data fissata.</strong> Procedere senza tenerne conto espone a contestazioni.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>L'inquilino che si oppone blocca automaticamente lo sfratto?</h3>
+<p>No. L'opposizione apre una contestazione, ma l'esecuzione si ferma solo se il giudice, su istanza dell'inquilino, ritiene che ci siano gravi motivi e dispone la sospensione.</p>
+<h3>Se il precetto ha perso efficacia devo rifare la causa?</h3>
+<p>No. I novanta giorni riguardano il precetto, non il titolo: il provvedimento di rilascio resta valido e si notifica un nuovo precetto.</p>
+<h3>In quale giorno e a che ora avviene l'accesso?</h3>
+<p>Nel giorno e nell'ora che l'ufficiale giudiziario indica nel preavviso. Il limite delle ore 7-21 previsto per le notificazioni riguarda la consegna del preavviso, non l'orario dell'accesso.</p>
+<h3>Il differimento della data vale anche per lo sfratto per morosità?</h3>
+<p>No. La nuova fissazione della data su richiesta del conduttore riguarda i rilasci per finita locazione. Nella morosità conta la data fissata dal giudice, con il limite dei sessanta giorni se era stato concesso il termine di grazia.</p>
+
+<h2>Riferimenti normativi</h2>
+<ul>
+<li>Artt. 663 (Mancata comparizione o mancata opposizione dell'intimato) e 665 c.p.c. (Opposizione, provvedimenti del giudice).</li>
+<li>Artt. 474 (Titolo esecutivo), 475 (Forma del titolo esecutivo giudiziale e del titolo ricevuto da notaio o da altro pubblico ufficiale) e 479 c.p.c. (Notificazione del titolo esecutivo e del precetto), nel testo modificato dal D.Lgs. 149/2022 (riforma Cartabia), applicabile ai titoli messi in esecuzione dopo il 28 febbraio 2023 (art. 7 D.Lgs. 164/2024, correttivo).</li>
+<li>Artt. 480 (Forma del precetto), 481 (Cessazione dell'efficacia del precetto) e 605 c.p.c. (Precetto per consegna o rilascio).</li>
+<li>Art. 608 c.p.c. (Modo del rilascio) e art. 147 c.p.c. (Tempo delle notificazioni).</li>
+<li>Artt. 615 (Forma dell'opposizione) e 624 c.p.c. (Sospensione per opposizione all'esecuzione).</li>
+<li>Artt. 55 (Termine per il pagamento dei canoni scaduti) e 56 L. 392/1978 (Modalità per il rilascio); art. 6 L. 431/1998 (Rilascio degli immobili).</li>
+</ul>
+
+<h2>In sintesi</h2>
+<p>Lo sfratto non può essere eseguito senza un titolo valido in copia conforme, senza la notifica di titolo e precetto, prima della data fissata dal giudice, senza un preavviso regolare o mentre è in vigore una sospensione.</p>
+<p>Se hai ottenuto la convalida e vuoi verificare che titolo, precetto e preavviso siano in regola prima dell'accesso, puoi rivolgerti a Sfratto Sicuro, che segue la procedura dalla convalida fino alla riconsegna delle chiavi. Trovi le informazioni nella pagina dedicata allo <a href="/servizi/sfratto-per-morosita/">sfratto per morosità</a>.</p>
+<p><em>Questo articolo ha finalità esclusivamente informative e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "redditi-da-locazione-730-proprietario",
     title: "Redditi da locazione: come il proprietario dichiara l'affitto nel 730",
     description: "Redditi da locazione: chi li dichiara, come si calcolano tra IRPEF e cedolare secca, dove vanno nel 730 e cosa fare se l'inquilino non paga.",
