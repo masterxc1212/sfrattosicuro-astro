@@ -16,6 +16,90 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "tipi-di-contratto-di-affitto",
+    title: "Tipi di contratto di affitto: quale scegliere come proprietario",
+    description: "Tipi di contratto di affitto: 4+4, 3+2, transitorio, studenti e commerciale a confronto. Durate, requisiti ed errori da evitare per il proprietario.",
+    excerpt: "Canone libero, concordato, transitorio, per studenti e commerciale: durate, requisiti e criteri per scegliere il contratto giusto prima di firmare.",
+    lead: "La scelta del contratto decide durata, canone, possibilità di riavere l'immobile e fiscalità. Ecco i tipi di contratto di affitto previsti dalla legge, quando usarli e gli errori che il proprietario deve evitare.",
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    category: "Locazioni",
+    readingTime: "8 min",
+    sourceNote: "Generato automaticamente 2026-12-20. Keyword: tipi di contratto di affitto, vol 880, KD 0 (DataForSEO). Fonti verificate su Simpliciter e Gazzetta Ufficiale (D.M. 16/01/2017).",
+    html: `<p>Chi decide di affittare un immobile si trova davanti a una scelta che condiziona tutto il resto: durata, canone, possibilità di riavere la casa e regime fiscale. Esistono diversi <strong>tipi di contratto di affitto</strong> e ciascuno risponde a un'esigenza precisa. </p>
+
+<p>In sintesi: per l'abitazione si sceglie tra canone libero (4+4) e canone concordato (3+2); transitorio e contratto per studenti richiedono requisiti precisi; per negozi, uffici e studi si applica una disciplina diversa, con durate più lunghe.</p>
+
+<h2>I tipi di contratto di affitto per uso abitativo</h2>
+
+<p>Per le case date in affitto come abitazione la legge di riferimento è la legge 9 dicembre 1998, n. 431, che prevede quattro modelli. Una regola vale per tutti: il contratto deve essere fatto <strong>per iscritto</strong>, altrimenti non è valido.</p>
+
+<h3>1. Contratto a canone libero (4+4)</h3>
+<p>Il proprietario e l'inquilino fissano liberamente il canone. La durata minima è di quattro anni e, alla prima scadenza, il contratto si rinnova automaticamente per altri quattro anni.</p>
+<p>Il punto che il proprietario deve conoscere è questo: alla prima scadenza può negare il rinnovo <strong>solo per i motivi indicati dalla legge</strong>, ad esempio se intende destinare l'immobile ad abitazione propria, del coniuge, dei genitori, dei figli o dei parenti entro il secondo grado, oppure se l'immobile deve essere integralmente ristrutturato o demolito, o se vuole vendere e non possiede altre abitazioni oltre a quella in cui vive. La comunicazione va inviata con almeno sei mesi di preavviso e deve indicare il motivo, a pena di nullità. Alla seconda scadenza, invece, ciascuna parte può chiedere il rinnovo a nuove condizioni oppure rinunciare al rinnovo, con raccomandata inviata almeno sei mesi prima.</p>
+<p><strong>Quando conviene:</strong> quando si vuole libertà sul canone e non si prevede di aver bisogno della casa per almeno otto anni.</p>
+
+<h3>2. Contratto a canone concordato (3+2)</h3>
+<p>Il canone non è libero: deve stare all'interno dei valori minimi e massimi fissati dall'accordo territoriale del Comune in cui si trova l'immobile. La durata minima è di tre anni; alla prima scadenza, se le parti non si accordano sul rinnovo, il contratto è prorogato di diritto per due anni, salvo la disdetta del proprietario per gli stessi motivi previsti per il 4+4.</p>
+<p>In cambio di un canone in genere più contenuto, il proprietario può accedere a benefici fiscali. Il principale riguarda la cedolare secca (imposta sostitutiva calcolata sul canone): per questi contratti l'aliquota scende al <strong>10%</strong>, ma solo per gli immobili situati nei Comuni ad alta tensione abitativa o negli altri Comuni indicati dalla legge. Fuori da questi casi resta l'aliquota ordinaria del 21%.</p>
+<p><strong>Quando conviene:</strong> quando il canone di mercato della zona non è molto lontano dai valori dell'accordo territoriale e l'immobile si trova in un Comune che dà diritto alle agevolazioni. Abbiamo approfondito i conti nella guida su <a href="/blog/canone-concordato/">quando conviene il canone concordato</a>.</p>
+
+<h3>3. Contratto transitorio</h3>
+<p>Serve a coprire un'esigenza temporanea del proprietario o dell'inquilino, tra quelle previste dall'accordo territoriale del Comune (ad esempio un trasferimento di lavoro o un periodo di formazione). Secondo il decreto ministeriale 16 gennaio 2017 la durata <strong>non può superare diciotto mesi</strong>.</p>
+<p>È il contratto più esposto a contestazioni. Deve contenere una dichiarazione specifica che individui l'esigenza transitoria e, per durate superiori a trenta giorni, l'esigenza va documentata con atti da allegare al contratto. Se questi requisiti mancano, il contratto viene ricondotto alla durata ordinaria di quattro anni più quattro. La Corte di Cassazione (sentenza n. 1053 del 21 gennaio 2016, resa sul precedente decreto del 2002) ha precisato che non basta dichiarare la transitorietà: l'esigenza deve esistere davvero; se manca in concreto, la clausola sulla durata breve è inefficace e si applica la durata quadriennale.</p>
+<p><strong>Quando conviene:</strong> solo se l'esigenza temporanea è reale e documentabile. Usarlo per "provare" un inquilino o per riavere la casa prima espone al rischio che il contratto sia ricondotto alla durata 4+4. Approfondimento: <a href="/blog/contratto-transitorio-affitto-convenienza/">contratto transitorio di affitto</a>.</p>
+
+<h3>4. Contratto per studenti universitari</h3>
+<p>È riservato a chi è iscritto a un corso di laurea o di formazione post laurea in un Comune diverso da quello di residenza. La durata va da <strong>sei mesi a tre anni</strong>, rinnovabile alla prima scadenza, e il canone è definito dagli accordi locali. Il contratto può essere firmato dal singolo studente, da un gruppo di studenti o dalle aziende per il diritto allo studio. Lo studente può recedere con un preavviso compreso tra uno e tre mesi.</p>
+<p><strong>Quando conviene:</strong> nelle città sede di università, per rapporti di durata medio-breve.</p>
+
+<h2>Gli immobili esclusi dalla legge 431/1998</h2>
+<p>Alcune locazioni non seguono le regole di durata appena viste. Tra queste:</p>
+<ul>
+<li>gli alloggi affittati <strong>esclusivamente per finalità turistiche</strong>;</li>
+<li>gli immobili vincolati come beni culturali e quelli di categoria catastale A/1, A/8 e A/9, che seguono il codice civile, salvo che le parti scelgano il canone concordato;</li>
+<li>gli alloggi di edilizia residenziale pubblica, che hanno una disciplina propria.</li>
+</ul>
+<p>Da tenere distinte sono le <strong>locazioni brevi</strong>, cioè gli affitti di abitazioni fino a trenta giorni stipulati da persone fisiche fuori dall'attività d'impresa: è soprattutto una categoria fiscale, con adempimenti propri.</p>
+
+<h2>Il contratto per negozi, uffici e studi professionali</h2>
+<p>Se l'immobile non è un'abitazione ma è destinato ad attività commerciali, artigianali, industriali o professionali, si applica la legge 27 luglio 1978, n. 392. La durata minima è di <strong>sei anni</strong>, che diventano <strong>nove</strong> per alberghi e attività teatrali; se nel contratto è indicata una durata inferiore, vale comunque quella di legge. Il contratto si rinnova tacitamente di sei in sei anni (o di nove in nove), salvo disdetta inviata con raccomandata almeno dodici mesi prima della scadenza (diciotto per gli alberghi).</p>
+<p>Alla prima scadenza il proprietario può negare il rinnovo solo per i motivi tassativi indicati dalla legge, ad esempio per adibire l'immobile ad abitazione propria, del coniuge o dei parenti entro il secondo grado in linea retta, o per demolirlo o ristrutturarlo integralmente con i titoli edilizi necessari. Una durata più breve è ammessa solo se l'attività esercitata ha, per sua natura, carattere transitorio.</p>
+
+<h2>Come scegliere: la checklist del proprietario</h2>
+<ul>
+<li><strong>Per quanto tempo posso fare a meno dell'immobile?</strong> Se pensa di riaverlo entro pochi anni, il 4+4 non è adatto: liberarlo alla prima scadenza è possibile solo per i motivi di legge.</li>
+<li><strong>L'esigenza temporanea è documentabile?</strong> Se non lo è, il contratto transitorio non va usato.</li>
+<li><strong>Il Comune ha un accordo territoriale?</strong> Verifichi i valori del canone concordato e se il Comune rientra tra quelli ad alta tensione abitativa.</li>
+<li><strong>Quale regime fiscale intende adottare?</strong> La cedolare secca è un'opzione per le abitazioni; per il canone concordato l'aliquota ridotta vale solo nei Comuni indicati dalla legge.</li>
+<li><strong>Il contratto sarà registrato nei termini?</strong> La registrazione spetta al proprietario, entro trenta giorni.</li>
+</ul>
+
+<h2>Gli errori più comuni</h2>
+<ul>
+<li><strong>Scegliere il transitorio per comodità</strong>, senza un'esigenza reale e documentata: il contratto può essere ricondotto alla durata quadriennale.</li>
+<li><strong>Accordarsi su una durata inferiore al minimo di legge</strong> in un 4+4 o in un 3+2: la clausola è nulla e si applica la durata legale.</li>
+<li><strong>Usare un canone concordato oltre i valori dell'accordo territoriale</strong>: la pattuizione eccedente è nulla e l'inquilino può chiedere la restituzione di quanto pagato in più, con azione proponibile fino a sei mesi dalla riconsegna dell'immobile.</li>
+<li><strong>Affittare un locale commerciale con un modello abitativo</strong>: la disciplina dipende dall'uso convenuto tra le parti, non dal modello di contratto utilizzato.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Qual è il contratto di affitto più sicuro per il proprietario?</h3>
+<p>Non esiste un contratto più sicuro in assoluto, ma quello adatto alla situazione. Il rischio maggiore è usarne uno senza averne i requisiti.</p>
+<h3>Posso trasformare un 4+4 in un 3+2 durante il contratto?</h3>
+<p>Solo con il consenso dell'inquilino: le parti possono risolvere d'accordo il contratto in corso e stipularne uno nuovo a canone concordato, nel rispetto dell'accordo territoriale.</p>
+<h3>Cosa succede se il contratto transitorio non ha i requisiti?</h3>
+<p>Il contratto non diventa nullo, ma viene ricondotto alla durata prevista per il 4+4. Il proprietario perde quindi la possibilità di riavere l'immobile alla scadenza breve concordata.</p>
+
+<h2>Conclusione</h2>
+<p>La scelta tra i tipi di contratto di affitto va fatta prima di firmare, valutando per quanto tempo si può rinunciare all'immobile, chi sarà l'inquilino e quali agevolazioni sono disponibili nel proprio Comune. Un contratto adatto riduce il rischio di contestazioni.</p>
+<p>Se sta per affittare e vuole un contratto impostato correttamente sin dall'inizio, può rivolgersi a Sfratto Sicuro per la <a href="/servizi/contratti-di-locazione/">redazione o la revisione del contratto di locazione</a>.</p>
+
+<p><em>Fonti normative: legge 9 dicembre 1998, n. 431, artt. 1 (Ambito di applicazione), 2 (Modalità di stipula e di rinnovo dei contratti di locazione), 3 (Disdetta del contratto da parte del locatore), 5 (Contratti di locazione di natura transitoria) e 13 (Patti contrari alla legge); D.M. infrastrutture e trasporti 16 gennaio 2017, artt. 2 e 3; legge 27 luglio 1978, n. 392, artt. 27 (Durata della locazione), 28 (Rinnovazione del contratto) e 29 (Diniego di rinnovazione del contratto alla prima scadenza); D.Lgs. 14 marzo 2011, n. 23, art. 3 (Cedolare secca sugli affitti); D.L. 24 aprile 2017, n. 50, art. 4 (Regime fiscale delle locazioni brevi); Cass. civ., sez. III, sent. n. 1053 del 21 gennaio 2016.</em></p>
+
+<p><em>Questo articolo ha finalità esclusivamente informative e non sostituisce una consulenza legale sul singolo caso.</em></p>`,
+  },
+  {
     slug: "quando-lo-sfratto-non-puo-essere-eseguito",
     title: "Quando lo sfratto non può essere eseguito: i controlli del proprietario",
     description: "Quando lo sfratto non può essere eseguito: titolo, precetto, data fissata dal giudice e preavviso. I controlli del proprietario prima dell'accesso.",
