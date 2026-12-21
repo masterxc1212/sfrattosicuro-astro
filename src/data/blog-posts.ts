@@ -16,6 +16,94 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "inquilino-molesto-cosa-fare",
+    title: "Inquilino molesto: cosa fare se disturba i vicini",
+    description: "Inquilino molesto: cosa fare quando disturba i vicini, quali prove servono, quando si può sciogliere il contratto e se il proprietario è responsabile.",
+    excerpt: "Le molestie ai vicini possono portare allo scioglimento del contratto anche se l'affitto è pagato. Prove, diffida, causa e responsabilità del proprietario.",
+    lead: "Rumori, liti e disturbi ai vicini possono costituire una violazione del contratto di affitto. Ecco quando il proprietario può chiederne lo scioglimento, come documentare i fatti e quando rischia di doverne rispondere.",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-21. Keyword: inquilino molesto cosa fare, vol 20, KD n.d.; correlata: inquilino rumoroso proprietario responsabile, vol 20, KD 8 (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `<p>Il canone arriva puntuale, ma i vicini protestano: musica a notte fonda, urla, liti sulle scale. Con un <strong>inquilino molesto, cosa fare</strong> va deciso prima che il contrasto finisca in tribunale. Questa guida spiega quando il disturbo consente di chiedere lo scioglimento del contratto, quali prove servono e in quali casi il proprietario può essere chiamato a risponderne.</p>
+
+<p>In sintesi: le molestie ai vicini possono costituire un inadempimento del contratto anche se l'affitto è pagato regolarmente. Non si usa però lo sfratto per morosità: serve una causa di risoluzione, cioè di scioglimento del contratto, e il suo esito dipende dalla gravità dei fatti e dalle prove raccolte.</p>
+
+<h2>Perché le molestie ai vicini riguardano anche il proprietario</h2>
+<p>L'inquilino non ha solo l'obbligo di pagare. Deve anche usare la casa con la «diligenza del buon padre di famiglia», cioè con la cura e la correttezza di una persona responsabile. La Corte di Cassazione ha confermato che le molestie agli altri abitanti dello stabile violano questo obbligo e ha osservato che, nei casi più seri, <strong>può bastare un solo episodio</strong>, se il giudice lo ritiene abbastanza grave (ordinanza n. 22860 del 2020).</p>
+<p>L'obbligo riguarda anche il comportamento di chi vive con l'inquilino: il Tribunale di Bergamo (sentenza n. 812 del 2025) ha sciolto un contratto per le molestie commesse dall'inquilina e dalle persone che vivevano con lei.</p>
+
+<h2>Quando il disturbo è abbastanza grave</h2>
+<p>Non ogni rumore giustifica la fine del contratto. La legge esclude lo scioglimento quando l'inadempimento ha «scarsa importanza», tenuto conto dell'interesse del proprietario. La valutazione spetta al giudice, caso per caso. Dalle decisioni dei tribunali emergono alcuni elementi ricorrenti:</p>
+<ul>
+<li><strong>durata e frequenza</strong> dei comportamenti;</li>
+<li><strong>numero delle persone disturbate</strong>: più famiglie pesano più di un contrasto personale tra due vicini;</li>
+<li><strong>natura dei fatti</strong>: minacce, danneggiamenti e schiamazzi notturni sono diversi dai normali rumori domestici;</li>
+<li><strong>reazione ai richiami</strong>: proseguire nonostante i richiami scritti aggrava la posizione dell'inquilino, mentre un miglioramento la alleggerisce.</li>
+</ul>
+<p>Due esempi mostrano la differenza. Il Tribunale di Padova (sentenza n. 1558 del 2024) ha sciolto il contratto di un inquilino che pagava regolarmente, ma che per oltre due anni aveva disturbato il condominio nonostante richiami, sanzioni e interventi delle forze dell'ordine. Il Tribunale di Rovereto (sentenza n. 151 del 2024) ha invece respinto la domanda del proprietario: il disturbo esisteva, ma la situazione era migliorata e le segnalazioni più gravi venivano da una sola famiglia.</p>
+
+<h2>Inquilino molesto: cosa fare, passo per passo</h2>
+
+<h3>1. Raccogliere segnalazioni scritte</h3>
+<p>Le lamentele a voce servono a poco. È opportuno chiedere ai vicini e all'amministratore di condominio segnalazioni scritte, con date, orari e descrizione dei fatti. In caso di minacce o pericolo, chi è presente dovrebbe chiamare le forze dell'ordine: gli eventuali verbali possono servire anche in causa. Nel processo <strong>è di regola il proprietario a dover provare le molestie</strong>, di solito con testimoni e documenti.</p>
+
+<h3>2. Controllare il contratto e il regolamento condominiale</h3>
+<p>Va verificato se il contratto vieta espressamente i comportamenti molesti e se richiama il regolamento di condominio. Queste clausole rendono più semplice contestare la violazione, anche se l'obbligo di diligenza deriva già dalla legge.</p>
+
+<h3>3. Inviare una diffida scritta</h3>
+<p>La diffida è una lettera formale, da spedire con raccomandata con avviso di ricevimento o, se l'inquilino ne ha una, alla sua PEC (posta elettronica certificata). Dovrebbe contenere:</p>
+<ul>
+<li>i dati del contratto e dell'immobile;</li>
+<li>i fatti contestati, con date e orari;</li>
+<li>gli obblighi violati;</li>
+<li>l'invito a cessare subito i comportamenti;</li>
+<li>l'avviso che, in caso contrario, il proprietario potrà chiedere lo scioglimento del contratto e il risarcimento dei danni.</li>
+</ul>
+<p>È bene riportare solo fatti documentati.</p>
+
+<h3>4. Valutare un accordo di uscita</h3>
+<p>Se il rapporto è compromesso, una <a href="/blog/risoluzione-consensuale-contratto-locazione/">risoluzione consensuale del contratto</a>, con una data certa di riconsegna, può evitare la causa. Richiede però il consenso dell'inquilino.</p>
+
+<h3>5. Avviare la mediazione e poi la causa</h3>
+<p>Se le molestie continuano, si chiede al tribunale di sciogliere il contratto e di ordinare il rilascio della casa. Prima della causa è obbligatorio tentare la <strong>mediazione</strong>, un incontro davanti a un organismo abilitato per cercare un accordo. Se il primo incontro si chiude senza accordo, la causa può essere avviata.</p>
+
+<h2>Perché non si può usare lo sfratto per morosità</h2>
+<p>Lo sfratto con convalida, cioè confermato dal giudice con una procedura semplificata, serve essenzialmente in due situazioni: il mancato pagamento del canone e la fine della locazione per scadenza. Le molestie non rientrano in nessuna delle due. Serve quindi una causa con le regole processuali previste per le locazioni, nella quale il giudice esamina documenti e testimoni. I tempi sono in genere più lunghi di quelli di una convalida e variano da tribunale a tribunale.</p>
+<p>Se l'inquilino è anche moroso, si può valutare lo sfratto per morosità, che non richiede di dimostrare le molestie.</p>
+<p>Quando il giudice ordina il rilascio, fissa anche la data a partire dalla quale si può procedere con l'esecuzione forzata, cioè con l'ufficiale giudiziario: entro sei mesi dal provvedimento o, in casi eccezionali, entro dodici. La sentenza di condanna di primo grado può essere eseguita anche se viene impugnata, salvo che il giudice d'appello la sospenda perché può derivarne un danno gravissimo.</p>
+
+<h2>Inquilino rumoroso: il proprietario è responsabile verso i vicini?</h2>
+<p>Non in modo automatico: dipende dalla regola violata. Per il <strong>risarcimento dei danni da rumori intollerabili</strong> la Cassazione richiede che il proprietario abbia contribuito al fatto: non basta che sapesse dei rumori o che non abbia inviato una diffida (sentenze n. 11125 del 2015 e n. 15767 del 2018). Può invece rispondere se, al momento della firma, avrebbe potuto prevedere con l'ordinaria diligenza che l'inquilino avrebbe certamente danneggiato i vicini (ordinanza n. 4908 del 2018).</p>
+<p><strong>Diverso è il caso del regolamento di condominio.</strong> Se l'inquilino lo viola ripetutamente, il proprietario può risponderne verso gli altri condomini, a meno che dimostri di avere adottato misure idonee a far cessare gli abusi, fino a chiedere, se necessario, lo scioglimento del contratto (Cassazione, sentenza n. 11383 del 2006).</p>
+<p>Un caso particolare riguarda gli impianti. Se il rumore proviene da un condizionatore installato dal proprietario e l'inquilino lo usa normalmente, il giudice deve verificare se quel disturbo era prevedibile quando la casa è stata affittata (Cassazione, sentenza n. 30542 del 2026).</p>
+<p>Alcune sentenze recenti di tribunale richiamano ancora una decisione della Cassazione del 1987 (n. 6751), secondo cui il proprietario che tollera le molestie ne risponde verso gli altri inquilini. I vicini, inoltre, possono coinvolgerlo nella causa per far cessare i rumori intollerabili, soprattutto quando servono interventi sull'immobile. Per questo conviene intervenire per tempo e per iscritto.</p>
+
+<h2>Gli errori da evitare</h2>
+<ul>
+<li><strong>Cambiare la serratura o staccare le utenze.</strong> Sono iniziative illegittime, che possono avere conseguenze anche penali.</li>
+<li><strong>Agire sulla base di voci.</strong> Senza date, testimoni e documenti la domanda rischia di essere respinta.</li>
+<li><strong>Attendere anni senza contestare.</strong> Il silenzio indebolisce la posizione del proprietario.</li>
+<li><strong>Affidarsi a clausole generiche.</strong> Una <a href="/blog/clausola-risolutiva-espressa-locazione/">clausola risolutiva espressa</a>, che scioglie il contratto quando il proprietario dichiara di volersene avvalere, deve indicare obblighi precisi. Se richiama qualsiasi violazione, rischia di non avere effetto.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Si può mandare via un inquilino molesto che paga regolarmente?</h3>
+<p>È possibile, se le molestie sono gravi e provate, con una decisione del giudice o un accordo. Le altre strade sono descritte nella guida su come <a href="/blog/mandare-via-inquilino-prima-della-scadenza/">mandare via l'inquilino prima della scadenza</a>.</p>
+<h3>Durante la causa l'inquilino deve continuare a pagare?</h3>
+<p>Sì. Finché occupa la casa deve versare quanto previsto dal contratto; dopo lo scioglimento, l'importo resta dovuto fino alla riconsegna, oltre all'eventuale danno ulteriore che il proprietario dimostri.</p>
+<h3>Si può attendere la scadenza del contratto?</h3>
+<p>È un'alternativa, se la scadenza è vicina. Alla prima scadenza dei contratti abitativi 4+4 e 3+2 la disdetta del proprietario è però ammessa solo per i motivi previsti dalla legge, tra i quali non rientrano le molestie, e con almeno sei mesi di preavviso. Il motivo va indicato nella lettera, a pena di nullità.</p>
+
+<h2>In conclusione</h2>
+<p>Con un inquilino molesto l'esito dipende dalla gravità dei fatti e dalle prove raccolte prima della causa: segnalazioni scritte, diffida puntuale, testimoni disponibili. Chi vuole capire se gli elementi raccolti sono sufficienti può rivolgersi a Sfratto Sicuro attraverso la pagina dedicata alla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<p><strong>Riferimenti normativi:</strong> art. 1587 del codice civile (obbligazioni principali del conduttore); artt. 1453, 1455 e 1456 del codice civile (risolubilità del contratto per inadempimento, importanza dell'inadempimento, clausola risolutiva espressa); art. 1591 del codice civile (danni per ritardata restituzione); art. 844 del codice civile (immissioni); artt. 657 e 658 del codice di procedura civile (intimazione di licenza e di sfratto per finita locazione; intimazione di sfratto per morosità); art. 447-bis del codice di procedura civile (norme applicabili alle controversie in materia di locazione, di comodato e di affitto); art. 5 del D.Lgs. 28/2010 (condizione di procedibilità e rapporti con il processo); art. 56 della legge 392/1978 (modalità per il rilascio); art. 3 della legge 431/1998 (disdetta del contratto da parte del locatore).</p>
+
+<p><em>Questo contenuto ha finalità informativa e non sostituisce una consulenza legale sul caso concreto.</em></p>`,
+  },
+  {
     slug: "tipi-di-contratto-di-affitto",
     title: "Tipi di contratto di affitto: quale scegliere come proprietario",
     description: "Tipi di contratto di affitto: 4+4, 3+2, transitorio, studenti e commerciale a confronto. Durate, requisiti ed errori da evitare per il proprietario.",
