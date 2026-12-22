@@ -16,6 +16,84 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "revoca-cedolare-secca",
+    title: "Revoca della cedolare secca: come tornare al regime ordinario",
+    description: "Revoca della cedolare secca: quando il locatore può tornare al regime ordinario, entro che termine, con il modello RLI e cosa cambia per registro e ISTAT.",
+    excerpt: "La cedolare secca si può revocare, ma solo all'inizio di un'annualità contrattuale ed entro trenta giorni. Ecco i passi, i costi e gli effetti sull'aggiornamento ISTAT.",
+    lead: "Uscire dalla cedolare secca è possibile, ma richiede tempi precisi: la revoca si comunica con il modello RLI entro il termine di pagamento dell'imposta di registro dell'annualità e riapre la questione dell'aggiornamento del canone.",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-22. Keyword: revoca cedolare secca, vol 70, KD 0.",
+    html: `<p>La cedolare secca è un regime fiscale facoltativo: il proprietario lo sceglie e, se le sue condizioni cambiano, può anche abbandonarlo. La <strong>revoca della cedolare secca</strong> permette di tornare alla tassazione ordinaria del canone, ma solo in momenti precisi e con alcune conseguenze da mettere in conto: l'imposta di registro torna dovuta e cambiano le regole sull'aggiornamento del canone. Questa guida spiega al locatore quando e come farlo.</p>
+
+<h2>Cos'è la cedolare secca, in breve</h2>
+<p>La cedolare secca è un'imposta sostitutiva sui canoni delle abitazioni locate a uso abitativo: al posto dell'IRPEF (l'imposta sul reddito delle persone fisiche) e delle addizionali, il proprietario paga un'aliquota fissa, il 21% o il 10% per i contratti a canone concordato nei Comuni indicati dalla legge, e non paga imposta di registro né di bollo sul contratto, sulle proroghe e sulla risoluzione. Può sceglierla il proprietario o il titolare di un diritto reale di godimento, non chi affitta nell'esercizio di un'impresa o di una professione. Aliquote e convenienza sono spiegate nella guida sulla <a href="/blog/cedolare-secca-affitto/">cedolare secca sull'affitto</a>; qui ci concentriamo sul percorso inverso.</p>
+
+<h2>Revoca della cedolare secca: quando si può fare</h2>
+<p>La revoca non si può esercitare in qualsiasi giorno dell'anno. Secondo le istruzioni ufficiali del modello RLI (Registrazione Locazioni Immobili) dell'Agenzia delle Entrate valgono tre regole.</p>
+<ul>
+<li><strong>Si revoca per annualità contrattuale.</strong> L'annualità è l'anno che decorre dalla data di inizio del contratto, non l'anno solare. In un contratto iniziato il 1° maggio, ogni annualità va dal 1° maggio al 30 aprile successivo.</li>
+<li><strong>Si revoca a partire dall'annualità successiva a quella in cui si è scelta la cedolare.</strong> Non è possibile optare e revocare nella stessa annualità.</li>
+<li><strong>C'è un termine preciso:</strong> la revoca va comunicata entro il termine previsto per pagare l'imposta di registro relativa all'annualità da cui si vuole tornare al regime ordinario, cioè <strong>entro trenta giorni dall'inizio di quella annualità</strong> (in altre parole, dalla scadenza della precedente).</li>
+</ul>
+<p>Esempio: contratto 4+4 anni iniziato il 1° maggio 2024 in cedolare secca. Per tornare al regime ordinario dall'annualità che parte il 1° maggio 2027, revoca e pagamento dell'imposta di registro vanno fatti entro il 31 maggio 2027; fino al 30 aprile 2027 resta la cedolare.</p>
+<p>Se il termine è scaduto, secondo le istruzioni del modello RLI il pagamento tardivo dell'annualità con cambio di regime non si può fare online: occorre rivolgersi all'ufficio dell'Agenzia presso cui il contratto è registrato.</p>
+
+<h2>Come si revoca: i passi da seguire</h2>
+<h3>1. Verifica gli estremi del contratto</h3>
+<p>Servono il codice identificativo o gli estremi di registrazione del contratto (ufficio, serie, numero, data): la guida su <a href="/blog/codice-ufficio-contratto-locazione/">codice ufficio ed estremi del contratto</a> spiega dove trovarli.</p>
+<h3>2. Presenta il modello RLI come adempimento successivo</h3>
+<p>Lo strumento è lo stesso usato per registrare il contratto: il <a href="/blog/modello-rli/">modello RLI</a>. Nella sezione dedicata agli adempimenti successivi si indica la modifica del regime della cedolare secca e nel quadro del regime di tassazione si barra "NO" per il locatore che revoca, che firma la propria dichiarazione.</p>
+<h3>3. Paga l'imposta di registro dell'annualità</h3>
+<p>La revoca comporta il pagamento dell'imposta di registro per l'annualità di riferimento e per le successive, finché il contratto resta in regime ordinario. Le istruzioni dell'Agenzia prevedono che il locatore informi il conduttore della revoca, perché l'imposta di registro è dovuta da entrambe le parti; nei rapporti interni, la legge sull'equo canone pone le spese di registrazione a carico di locatore e conduttore in parti uguali. Per il calcolo dell'importo puoi consultare la guida sull'<a href="/blog/imposta-di-registro-locazione/">imposta di registro sul contratto di locazione</a>.</p>
+<h3>4. Comunica la revoca all'inquilino per iscritto</h3>
+<p>Usa PEC (posta elettronica certificata) o raccomandata con ricevuta di ritorno e conserva la prova di invio. La comunicazione serve a chiedere la quota di imposta di registro e, come visto più avanti, senza la prova di averla fatta il locatore rischia di non poter pretendere l'aggiornamento ISTAT.</p>
+<h3>5. Dichiara correttamente i redditi</h3>
+<p>Dall'annualità revocata il canone torna soggetto a IRPEF e addizionali. Poiché le annualità contrattuali raramente coincidono con l'anno solare, nello stesso anno d'imposta possono convivere canoni in cedolare e canoni in regime ordinario: verificalo con chi prepara la tua dichiarazione.</p>
+
+<h2>Cosa succede all'aggiornamento ISTAT</h2>
+<p>Quando si sceglie la cedolare secca, la legge sospende la facoltà del locatore di chiedere l'aggiornamento del canone, compreso l'adeguamento all'indice ISTAT dei prezzi al consumo, <strong>per un periodo corrispondente alla durata dell'opzione</strong>, anche se il contratto lo prevede. Con la revoca questo periodo si chiude.</p>
+<p>In pratica, se il contratto contiene una clausola di aggiornamento, il proprietario può tornare a chiedere l'adeguamento solo per il periodo successivo alla revoca, mai per gli anni trascorsi in cedolare. Anche con la clausola, l'aggiornamento va chiesto espressamente all'inquilino: secondo il Tribunale di Palermo (sentenza n. 301 del 19 gennaio 2024) servono sia la clausola sia la richiesta del locatore, e il canone aggiornato è dovuto solo dal momento della richiesta, senza arretrati. Il Tribunale di Bari (sentenza n. 457 del 7 febbraio 2025) ha inoltre escluso gli adeguamenti ISTAT quando il locatore non prova di aver esercitato espressamente l'opzione per il regime ordinario e di averla comunicata al conduttore, precisando che tale opzione produce effetti solo dal «nuovo anno fiscale successivo». Per i dettagli sul calcolo trovi la guida sull'<a href="/blog/adeguamento-istat-canone-locazione/">adeguamento ISTAT del canone</a>.</p>
+
+<h2>Quando può avere senso valutare la revoca</h2>
+<p>La scelta dipende dal reddito del proprietario e dal contratto. La revoca viene valutata più spesso quando:</p>
+<ul>
+<li>il reddito complessivo si è ridotto e l'aliquota IRPEF sui canoni sarebbe vicina o inferiore a quella della cedolare;</li>
+<li>ci sono detrazioni rilevanti (per esempio per lavori edilizi) che, senza IRPEF sufficiente, andrebbero in parte perse;</li>
+<li>il contratto prevede l'aggiornamento del canone e l'adeguamento ISTAT ha un peso economico significativo.</li>
+</ul>
+<p>La revoca, invece, non migliora l'ISEE (l'indicatore della situazione economica equivalente) né l'accesso ai benefici legati al reddito: per legge il reddito in cedolare secca vi è comunque conteggiato. Prima di decidere, fai calcolare l'imposta complessiva nei due regimi, registro compreso.</p>
+
+<h2>Più proprietari, una sola locazione</h2>
+<p>Se più comproprietari figurano come locatori, ciascuno sceglie o revoca la cedolare per conto proprio, con effetti solo per sé. Se anche uno solo revoca, è tenuto solidalmente al versamento dell'imposta di registro per la parte a lui imputata in base alla quota di possesso. Meglio accordarsi prima della scadenza dell'annualità.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Revocare "a metà anno".</strong> La revoca vale solo dall'inizio di un'annualità contrattuale.</li>
+<li><strong>Lasciar passare i trenta giorni.</strong> Oltre il termine il cambio di regime non si può più comunicare online: bisogna rivolgersi all'ufficio dove il contratto è registrato.</li>
+<li><strong>Applicare l'aumento ISTAT in modo automatico.</strong> Senza clausola contrattuale o senza richiesta espressa l'aggiornamento non è dovuto, e quello degli anni in cedolare non è recuperabile.</li>
+<li><strong>Confondere la revoca con la mancata comunicazione della proroga.</strong> Alla scadenza del contratto la cedolare va confermata con il modello RLI; tuttavia, secondo l'art. 3, comma 3, del D.Lgs. 23/2011, la sola mancata comunicazione della proroga non comporta la revoca se il proprietario ha continuato a versare la cedolare e a dichiararla nel relativo quadro della dichiarazione dei redditi. La revoca, quindi, va sempre espressa.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Dopo aver revocato la cedolare secca, posso sceglierla di nuovo?</h3>
+<p>Sì. Le istruzioni dell'Agenzia delle Entrate consentono di esercitare l'opzione anche in un'annualità successiva o in sede di proroga, entro il termine di pagamento dell'imposta di registro. Prima di farlo va di nuovo inviata all'inquilino la raccomandata con cui si rinuncia all'aggiornamento del canone, salvo che il contratto contenga già questa rinuncia.</p>
+<h3>Serve il consenso dell'inquilino per revocare?</h3>
+<p>No, la scelta spetta al locatore; l'inquilino va però informato, perché partecipa all'imposta di registro.</p>
+<h3>La revoca cambia la durata o il canone del contratto?</h3>
+<p>No. La cedolare secca ha effetti solo fiscali: durata, scadenze e canone restano quelli pattuiti; cambia solo la possibilità di chiedere l'aggiornamento, se previsto.</p>
+<h3>Le imposte di registro pagate prima di scegliere la cedolare mi vengono rimborsate?</h3>
+<p>No. La legge esclude il rimborso delle imposte di registro e di bollo già versate.</p>
+
+<h2>In sintesi: cosa fare</h2>
+<p>Individua l'inizio della prossima annualità, fai confrontare il carico fiscale nei due regimi, presenta il modello RLI e paga l'imposta di registro entro trenta giorni da quella data, poi informa l'inquilino per iscritto. L'eventuale aggiornamento del canone va chiesto a parte, solo per il periodo successivo alla revoca.</p>
+<p><strong>Riferimenti normativi:</strong> art. 3, commi 1, 2, 3, 4, 6, 7 e 11, del D.Lgs. n. 23/2011 (Cedolare secca sugli affitti); art. 17 del D.P.R. n. 131/1986 (Cessioni, risoluzioni e proroghe anche tacite dei contratti di locazione e di affitto di beni immobili), abrogato dal 1° gennaio 2027 e ripreso, con lo stesso termine di trenta giorni, dall'art. 21 del D.Lgs. n. 123/2025 (Testo unico delle disposizioni legislative in materia di imposta di registro e di altri tributi indiretti); art. 8 della L. n. 392/1978 (Spese di registrazione); istruzioni al modello RLI dell'Agenzia delle Entrate.</p>
+<p>Sfratto Sicuro assiste i proprietari nella gestione dei contratti di locazione e dei rapporti con l'inquilino. Per un dubbio sul tuo contratto puoi richiedere una prima valutazione dalla pagina sulla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+<p><em>Questo contenuto ha finalità informative e non sostituisce una consulenza legale o fiscale sul caso specifico.</em></p>`,
+  },
+  {
     slug: "inquilino-molesto-cosa-fare",
     title: "Inquilino molesto: cosa fare se disturba i vicini",
     description: "Inquilino molesto: cosa fare quando disturba i vicini, quali prove servono, quando si può sciogliere il contratto e se il proprietario è responsabile.",
