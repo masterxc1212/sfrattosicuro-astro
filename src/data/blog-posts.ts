@@ -16,6 +16,80 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "opposizione-tardiva-convalida-sfratto",
+    title: "Opposizione tardiva alla convalida di sfratto: cosa rischia il proprietario",
+    description: "Opposizione tardiva alla convalida di sfratto (art. 668 c.p.c.): quando è ammessa, il termine di dieci giorni e come il proprietario può prevenirla.",
+    excerpt: "Lo sfratto è stato convalidato senza l'inquilino e lui sostiene di non averne mai saputo nulla. Ecco quando l'opposizione tardiva è ammessa, entro quale termine, se blocca il rilascio e come prevenirla con una notifica ben documentata.",
+    lead: "L'opposizione tardiva consente all'inquilino assente all'udienza di contestare la convalida, ma solo in casi precisi e con un termine breve. Ecco cosa deve sapere il proprietario e come impostare la procedura per renderla stabile.",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    category: "Sfratti",
+    readingTime: "8 min",
+    sourceNote: "Generato automaticamente 2026-12-23. Keyword: opposizione tardiva convalida sfratto, vol 10 (long-tail; cluster ~40 con varianti), KD n.d. (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `
+<p>Hai ottenuto la convalida dello sfratto senza che l'inquilino si presentasse in udienza e stai avviando il rilascio. A quel punto può arrivare un atto inatteso: l'<strong>opposizione tardiva alla convalida di sfratto</strong>, con cui l'inquilino sostiene di non aver mai saputo del procedimento e chiede di rimettere tutto in discussione. Questa guida spiega al proprietario quando questa opposizione è possibile, entro quali termini, se blocca lo sfratto e, soprattutto, come prevenirla impostando bene la procedura fin dall'inizio.</p>
+
+<h2>Che cos'è l'opposizione tardiva alla convalida di sfratto</h2>
+<p>Di regola l'inquilino che vuole contestare lo sfratto deve farlo all'udienza di convalida: se non si presenta, o si presenta senza opporsi, il giudice convalida lo sfratto con un'ordinanza che vale come titolo esecutivo (lo spieghiamo nella guida alla <a href="/blog/convalida-di-sfratto/">convalida di sfratto</a>). Se invece compare e si oppone, si apre la fase descritta nell'articolo sull'<a href="/blog/opposizione-sfratto-per-morosita/">opposizione allo sfratto per morosità</a>.</p>
+<p>L'opposizione tardiva, prevista dall'articolo 668 del codice di procedura civile (c.p.c.), è un rimedio diverso e di carattere eccezionale. Serve all'inquilino che <strong>non era presente</strong> quando lo sfratto è stato convalidato e che afferma di non aver potuto difendersi senza propria colpa. Non è una seconda occasione aperta a tutti: la legge la ammette solo in casi precisi e con un termine molto breve.</p>
+
+<h2>Quando l'inquilino può proporla: le condizioni</h2>
+<p>Perché l'opposizione tardiva sia ammissibile devono ricorrere insieme tre condizioni:</p>
+<ul>
+<li><strong>La convalida è avvenuta in assenza dell'inquilino.</strong> Se l'inquilino era in udienza e non si è opposto, l'opposizione tardiva non è disponibile.</li>
+<li><strong>Una causa precisa:</strong> un'irregolarità della notificazione dell'intimazione, oppure un caso fortuito o una forza maggiore, cioè un evento imprevedibile e non imputabile a lui.</li>
+<li><strong>Un collegamento tra quella causa e la mancata conoscenza tempestiva</strong> dell'intimazione: non basta un vizio qualsiasi, occorre che sia stato proprio quel vizio o quell'evento a impedirgli di sapere in tempo del procedimento.</li>
+</ul>
+<p>La prova spetta all'inquilino che si oppone, non al proprietario. La Corte di Cassazione ha chiarito che tra le irregolarità rilevanti rientra anche la notifica del tutto mancante o inesistente, e che quando l'atto è stato consegnato in un luogo diverso da quello in cui il destinatario notoriamente si trova il collegamento con la mancata conoscenza si considera già dimostrato. Al contrario, se l'inquilino era comunque venuto a conoscenza dell'intimazione, per sottrarsi alla convalida deve proporre l'opposizione entro il termine previsto dalla legge, di cui parliamo più avanti.</p>
+<p>Alcuni esempi dalla giurisprudenza:</p>
+<ul>
+<li>la notifica con deposito presso la casa comunale, affissione dell'avviso e raccomandata informativa (articolo 140 c.p.c.), se tutti i passaggi sono stati eseguiti, si perfeziona, come chiarito dalla Corte costituzionale nel 2010, al più tardi dopo dieci giorni dalla spedizione della raccomandata anche se l'inquilino non la ritira: il solo mancato ritiro non apre la strada all'opposizione tardiva;</li>
+<li>per una società conduttrice, la consegna dell'atto al portiere è valida e il fatto che il portiere non l'abbia poi consegnato non è automaticamente un caso fortuito: va provato;</li>
+<li>la semplice affermazione che più avvisi siano andati «smarriti» non basta, se non si prova una causa non imputabile al destinatario.</li>
+</ul>
+
+<h2>Il termine: dieci giorni dall'inizio dell'esecuzione</h2>
+<p>L'articolo 668 stabilisce che, decorsi dieci giorni dall'esecuzione, l'opposizione non è più ammessa. Con un'ordinanza del 2025 la Cassazione ha precisato che questo termine decorre dalla <strong>notifica del preavviso di rilascio</strong>, l'avviso con cui l'ufficiale giudiziario comunica almeno dieci giorni prima giorno e ora dell'accesso: dalla riforma del 2005 (D.L. 35/2005, convertito nella L. 80/2005, in vigore dal 1° marzo 2006), infatti, è con quell'avviso che l'esecuzione per rilascio comincia (articolo 608 c.p.c.).</p>
+<p>Per il proprietario la conseguenza pratica è rilevante: una volta notificato il preavviso di rilascio e trascorsi dieci giorni, l'opposizione tardiva diventa improponibile, anche se l'inquilino sostiene che l'ordinanza di convalida sia illegittima. Secondo la Cassazione (in un caso di sfratto per morosità), l'opposizione va proposta con ricorso al tribunale, e ai fini del termine conta la data di deposito del ricorso. Scaduto il termine, nello sfratto per morosità si libera anche l'eventuale cauzione che il giudice avesse chiesto al proprietario al momento della convalida.</p>
+
+<h2>L'opposizione tardiva blocca lo sfratto?</h2>
+<p>Non automaticamente. La legge dice che l'opposizione <strong>non sospende</strong> l'esecuzione già avviata. Il giudice può però sospenderla per gravi motivi, con un'ordinanza non impugnabile, e nel sospenderla può imporre all'inquilino che si oppone una cauzione. Contano la serietà delle ragioni presentate e le prove di notifica che il proprietario può produrre.</p>
+<p>Se il giudice ritiene l'opposizione ammissibile, il giudizio prosegue sulla domanda contenuta nell'intimazione originaria: l'inquilino può far valere tutte le difese che avrebbe potuto svolgere all'udienza di convalida (per esempio contestare l'importo della morosità). Se invece la ritiene inammissibile, perché la notifica era regolare o perché il termine è scaduto, l'ordinanza di convalida resta ferma e il merito non viene nemmeno esaminato. Chi propone opposizioni prive di fondamento rischia la condanna alle spese e, nei casi più gravi, anche al pagamento di un'ulteriore somma per abuso dello strumento processuale (articolo 96, terzo comma, c.p.c.).</p>
+
+<h2>Come prevenirla: la checklist del proprietario</h2>
+<p>Il modo più efficace di neutralizzare l'opposizione tardiva è togliere spazio al suo presupposto principale, cioè una notifica contestabile. In pratica:</p>
+<ul>
+<li><strong>Indirizzo giusto.</strong> Verifica residenza e domicilio effettivo dell'inquilino prima della notifica: l'intimazione va notificata secondo le regole ordinarie (articoli 137 e seguenti c.p.c.) e non è ammessa la notifica al domicilio eletto. Per le società, controlla la sede risultante dal registro delle imprese.</li>
+<li><strong>Termini liberi.</strong> Tra la notifica e l'udienza devono intercorrere almeno venti giorni liberi, cioè senza contare né il giorno della notifica né quello dell'udienza (il giudice può ridurli fino alla metà solo nelle cause che richiedono pronta spedizione, con decreto motivato). Una notifica perfezionata troppo a ridosso dell'udienza è uno dei casi che la giurisprudenza riconduce alla mancata conoscenza tempestiva.</li>
+<li><strong>Raccomandata informativa.</strong> Se l'atto non è consegnato a mani dell'inquilino, l'ufficiale giudiziario deve inviargli un avviso con raccomandata e allegarne la ricevuta: conserva tutta la documentazione, inclusi avvisi di ricevimento e attestazioni di compiuta giacenza.</li>
+<li><strong>Attenzione alle anomalie in udienza.</strong> Se dagli atti emerge che l'inquilino potrebbe non aver saputo della citazione, il giudice ordina di rinnovarla (articolo 663 c.p.c.). Il rinnovo può richiedere alcune settimane, ma produce una convalida molto più solida.</li>
+<li><strong>Attestazione della morosità.</strong> Nello sfratto per morosità la convalida richiede che il locatore o il suo avvocato attestino in udienza che la morosità persiste: un conteggio aggiornato evita contestazioni successive.</li>
+<li><strong>Recapito per le notifiche.</strong> Nell'intimazione il locatore può indicare un indirizzo di posta elettronica certificata (PEC) risultante da pubblici elenchi o un domicilio digitale speciale; in mancanza, l'eventuale opposizione tardiva gli viene notificata presso l'avvocato costituito.</li>
+</ul>
+<p>Approfondisci nella guida su <a href="/blog/notifica-sfratto-come-funziona/">come funziona la notifica dello sfratto</a>.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Considerare la convalida «intoccabile» sempre e comunque.</strong> Lo è quasi sempre, ma finché non sono decorsi i dieci giorni dall'inizio dell'esecuzione un'opposizione fondata su un vero vizio di notifica resta possibile.</li>
+<li><strong>Trascurare la conservazione delle prove di notifica.</strong> Relate, avvisi di ricevimento e attestazioni dell'ufficiale postale sono ciò che, in un'eventuale opposizione, dimostra la regolarità del procedimento.</li>
+<li><strong>Reagire con iniziative personali.</strong> Anche di fronte a un'opposizione pretestuosa, il rilascio prosegue solo attraverso l'ufficiale giudiziario: cambiare la serratura o entrare nell'immobile da soli espone il proprietario a responsabilità.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>L'ordinanza di convalida si può impugnare con l'appello?</h3>
+<p>Di norma no: contro l'ordinanza di convalida il rimedio previsto è l'opposizione tardiva dell'articolo 668, alle condizioni viste sopra. Secondo la Cassazione l'appello è ammesso solo quando la convalida è stata pronunciata al di fuori delle condizioni previste dalla legge.</p>
+<h3>Se l'inquilino non ha ritirato la raccomandata, può fare opposizione tardiva?</h3>
+<p>Non per questo solo motivo. Se la notifica è stata eseguita correttamente, il mancato ritiro non dimostra di per sé la mancanza di conoscenza tempestiva: l'inquilino deve provare un vizio della notifica o un caso fortuito o di forza maggiore.</p>
+<h3>Quanto costa un'opposizione respinta all'inquilino?</h3>
+<p>Le spese seguono di regola la soccombenza. La Cassazione ha precisato che, in questi giudizi, il valore della causa ai fini delle spese si calcola sui canoni scaduti e da scadere per la durata residua della locazione, non sulla sola morosità intimata.</p>
+
+<h2>In conclusione</h2>
+<p>L'opposizione tardiva è un rimedio stretto: richiede una convalida pronunciata in assenza dell'inquilino, un vizio di notifica o un evento non imputabile che gli abbia impedito di saperlo in tempo, e va proposta entro dieci giorni dalla notifica del preavviso di rilascio. Per il proprietario la migliore difesa è preventiva: una notifica corretta e ben documentata rende la convalida stabile e il rilascio più prevedibile. Se stai affrontando uno sfratto o hai ricevuto un'opposizione dopo la convalida, puoi rivolgerti a Sfratto Sicuro attraverso la pagina dedicata alla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a> per una valutazione del tuo caso.</p>
+<p><em>Riferimenti normativi: artt. 140 (irreperibilità o rifiuto di ricevere la copia), 608 (modo del rilascio), 660 (forma dell'intimazione), 663 (mancata comparizione o mancata opposizione dell'intimato) e 668 (opposizione dopo la convalida) del codice di procedura civile; Corte Cost. n. 3/2010; Cass. civ., sez. III, n. 9375/1995, n. 20805/2010, n. 122/2016, n. 942/2017, ord. n. 13879/2023 e ord. n. 27852/2025.</em></p>
+<p><em>Questo contenuto ha finalità esclusivamente informative e non sostituisce una consulenza legale sul caso concreto.</em></p>
+`,
+  },
+  {
     slug: "revoca-cedolare-secca",
     title: "Revoca della cedolare secca: come tornare al regime ordinario",
     description: "Revoca della cedolare secca: quando il locatore può tornare al regime ordinario, entro che termine, con il modello RLI e cosa cambia per registro e ISTAT.",
