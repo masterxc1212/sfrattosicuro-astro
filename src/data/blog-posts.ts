@@ -16,6 +16,84 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "provvigione-agenzia-immobiliare-affitto",
+    title: "Provvigione dell'agenzia immobiliare per l'affitto: cosa deve sapere il proprietario",
+    description: "Provvigione dell'agenzia immobiliare per l'affitto: quando è dovuta, chi la paga, quanto costa e quali clausole dell'incarico controllare.",
+    excerpt: "Affidate a un'agenzia la ricerca dell'inquilino? Ecco quando la provvigione è dovuta, come si determina l'importo, perché verificare l'iscrizione dell'agenzia e quali clausole dell'incarico leggere prima di firmare.",
+    lead: "La provvigione spetta all'agenzia solo se il contratto di locazione si conclude grazie al suo intervento e se il mediatore è regolarmente iscritto. Ecco le regole e i controlli utili al proprietario.",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-24. Keyword: provvigione agenzia immobiliare affitto, vol 210, KD 0 (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `
+<p>Molti proprietari affidano a un'agenzia la ricerca dell'inquilino. Al momento di firmare l'incarico, o di ricevere la fattura, si chiedono quando la <strong>provvigione dell'agenzia immobiliare per l'affitto</strong> è davvero dovuta, quanto può costare e quali clausole conviene leggere con attenzione. Questa guida spiega al locatore le regole di legge, i controlli da fare prima di firmare e i casi in cui il compenso non spetta.</p>
+
+<h2>Che cos'è la provvigione e chi la paga</h2>
+<p>La provvigione è il compenso del <strong>mediatore</strong>, cioè di chi mette in relazione due o più parti per la conclusione di un affare senza essere legato a nessuna di esse da rapporti di collaborazione, dipendenza o rappresentanza (art. 1754 del Codice civile). Nell'affitto le parti sono il proprietario (locatore) e l'inquilino (conduttore).</p>
+<p>La regola di partenza è che il mediatore ha diritto alla provvigione <strong>da ciascuna delle parti</strong>, se l'affare si conclude per effetto del suo intervento (art. 1755 c.c.). Di norma, quindi, pagano sia il proprietario sia l'inquilino, salvo un accordo diverso: ad esempio un incarico in cui il compenso è posto a carico di una sola parte.</p>
+<p>Se l'incarico è conferito dal solo proprietario, la provvigione verso l'inquilino è dovuta quando l'agenzia ha svolto attività utile anche per lui e questi l'ha accettata con piena consapevolezza (Cassazione civile, Sez. II, ordinanza n. 9433 del 10 aprile 2025).</p>
+
+<h2>Quanto costa la provvigione dell'agenzia immobiliare per l'affitto</h2>
+<p>La legge non fissa una tariffa. La misura della provvigione e la sua ripartizione tra proprietario e inquilino dipendono innanzitutto dall'<strong>accordo scritto</strong> con l'agenzia. Solo se manca un patto si applicano i criteri stabiliti dalle Camere di commercio tenendo conto degli usi locali (art. 6 della legge 39/1989) e, in ultima istanza, la determinazione del giudice secondo equità (art. 1755 c.c.).</p>
+<p>Gli importi variano da città a città. Il consiglio è uno solo: <strong>fate scrivere nell'incarico l'importo o il criterio di calcolo</strong>, se l'IVA è inclusa o esclusa e il momento in cui il compenso diventa esigibile.</p>
+<p>Salvo patti o usi contrari, il mediatore ha diritto al rimborso delle spese sostenute per conto di chi gli ha dato l'incarico anche se l'affare non si conclude (art. 1756 c.c.): se volete evitarlo, escludetelo espressamente.</p>
+
+<h2>Quando la provvigione è dovuta: l'affare deve essere concluso</h2>
+<p>Il compenso non matura con le visite o con gli annunci: matura quando l'affare è <strong>concluso</strong>, cioè quando tra proprietario e inquilino si forma un vincolo giuridico, e quando questa conclusione è conseguenza dell'attività dell'agenzia.</p>
+<p>La Cassazione richiede un nesso di <strong>causalità adeguata</strong>: non basta che l'agenzia abbia fatto conoscere le parti o organizzato una visita; occorre che il contratto possa considerarsi effetto adeguato della sua opera (Cass. civ., Sez. II, ord. n. 9414 del 10 aprile 2025). Al tempo stesso, non è necessario che l'agenzia segua tutte le trattative fino alla firma.</p>
+<p>Due conseguenze pratiche per il proprietario:</p>
+<ul>
+<li>se l'agenzia vi presenta un candidato e, poco dopo, firmate direttamente con lui alle stesse condizioni, la provvigione è di regola dovuta, anche se nel frattempo avete revocato l'incarico (Cass. civ., Sez. II, ord. n. 9433/2025);</li>
+<li>se invece la trattativa avviata dall'agenzia si è chiusa senza esito e, a distanza di tempo apprezzabile e per iniziative nuove e autonome, concludete con la stessa persona a condizioni diverse, il nesso può ritenersi interrotto e il compenso non spettare (Cass. civ., Sez. II, ord. n. 24552/2023). Spetta all'agenzia provare il nesso causale (Cass. civ., Sez. II, ord. n. 34633/2024).</li>
+</ul>
+<p>Se il contratto è sottoposto a una <strong>condizione sospensiva</strong> (ad esempio l'efficacia subordinata a un evento futuro), il diritto alla provvigione sorge solo quando la condizione si verifica (art. 1757 c.c.).</p>
+
+<h2>Controllate che l'agenzia sia abilitata</h2>
+<p>Hanno diritto alla provvigione soltanto i mediatori iscritti (art. 6 della legge 39/1989). Il vecchio ruolo degli agenti d'affari in mediazione (art. 2 della stessa legge) è stato soppresso dall'art. 73 del D.Lgs. 59/2010 e oggi il riferimento è all'iscrizione nel registro delle imprese o nel REA (Repertorio delle notizie economiche e amministrative) della Camera di commercio.</p>
+<p>La Cassazione conferma che, anche dopo la riforma del 2010, il mediatore non iscritto non ha diritto al compenso e il rapporto è nullo, con obbligo di restituire quanto eventualmente incassato (Cass. civ., Sez. III, ord. n. 6283/2025). La regola vale anche per chi lavora su incarico di una sola parte quando l'affare riguarda immobili (Cass. civ., Sez. II, ord. n. 22119/2026). Prima di firmare, verificatela con una visura camerale.</p>
+
+<h2>Le clausole dell'incarico da leggere con attenzione</h2>
+<p>L'incarico di mediazione è spesso un modulo predisposto dall'agenzia. Se affittate come privato, fuori da un'attività imprenditoriale o professionale, siete di regola un <strong>consumatore</strong> (art. 3 del Codice del consumo, D.Lgs. 206/2005) e godete di una tutela specifica contro le clausole che creano un significativo squilibrio a vostro danno (art. 33). Queste clausole sono nulle, mentre il resto del contratto resta valido (art. 36), salvo che siano state oggetto di trattativa individuale, che nei moduli predisposti spetta all'agenzia provare (art. 34). Se non siete consumatori, ad esempio perché affittate tramite una società, le clausole onerose dei moduli non hanno effetto se non approvate specificamente per iscritto (art. 1341 c.c.).</p>
+<p>Le clausole su cui la giurisprudenza si è soffermata sono soprattutto tre:</p>
+<ul>
+<li><strong>Compenso anche dopo la scadenza dell'incarico</strong> se il contratto viene firmato da un familiare o da una persona collegata al cliente, senza limiti di tempo: in un caso proprio di locazione la Cassazione l'ha ritenuta vessatoria (Cass. civ., Sez. II, sent. n. 785 del 9 gennaio 2024).</li>
+<li><strong>Penale o provvigione piena</strong> se rinunciate ad affittare o recedete dall'incarico, indipendentemente dall'attività svolta: è vessatoria se il compenso non è graduato sul lavoro effettivamente fatto (Cass. civ., Sez. II, ord. n. 27505/2022; per il recesso, sent. n. 19565/2020).</li>
+<li><strong>Provvigione maturata prima della conclusione dell'affare</strong>, ad esempio alla sola accettazione di una proposta: è stata considerata vessatoria perché sposta il compenso in una fase in cui il contratto non è ancora vincolante (Cass. civ., Sez. II, sent. n. 26061 del 4 ottobre 2024, in tema di compravendita).</li>
+</ul>
+<p>Merita una verifica anche l'<strong>esclusiva</strong>, con la sua durata: se affidate l'immobile in esclusiva, verificate per quanto tempo, cosa accade se trovate l'inquilino da soli e se l'incarico si rinnova tacitamente.</p>
+
+<h2>Checklist per il proprietario prima di firmare</h2>
+<ul>
+<li>Verificate l'iscrizione dell'agenzia alla Camera di commercio.</li>
+<li>Fate indicare per iscritto importo o criterio di calcolo, IVA e momento del pagamento.</li>
+<li>Chiarite chi paga: solo voi, solo l'inquilino o entrambi.</li>
+<li>Controllate durata, esclusiva, rinnovo tacito, rimborso spese e penali.</li>
+<li>Chiedete all'agenzia tutte le informazioni che conosce sul candidato: il mediatore deve comunicare alle parti le circostanze a lui note sulla valutazione e sulla sicurezza dell'affare (art. 1759 c.c.).</li>
+</ul>
+
+<h2>Errori comuni</h2>
+<ul>
+<li>Firmare il modulo dell'agenzia senza leggere le clausole su penali ed esclusiva.</li>
+<li>Pensare che la provvigione non sia dovuta perché il contratto è stato firmato "senza agenzia", quando l'inquilino era stato presentato proprio dall'agenzia.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Se l'inquilino trovato dall'agenzia non paga, devo comunque la provvigione?</h3>
+<p>In linea generale sì: la provvigione è legata alla conclusione del contratto, non al suo buon andamento successivo (art. 1755 c.c.). Resta fermo il dovere dell'agenzia di comunicarvi le circostanze a lei note sulla sicurezza dell'affare (art. 1759 c.c.).</p>
+<h3>Entro quanto tempo l'agenzia può chiedere il pagamento?</h3>
+<p>Il diritto del mediatore al pagamento della provvigione si prescrive in un anno (art. 2950 c.c.).</p>
+<h3>Devo pagare se affitto a un inquilino trovato da me durante l'incarico?</h3>
+<p>Per legge la provvigione spetta solo se il contratto è concluso grazie all'agenzia. Bisogna però leggere l'incarico: un'esclusiva può prevedere obblighi o penali, che per il proprietario consumatore restano soggetti al controllo sulle clausole vessatorie.</p>
+
+<h2>In sintesi</h2>
+<p>La provvigione dell'agenzia per l'affitto è dovuta quando il contratto di locazione si conclude grazie al suo intervento, a favore di un mediatore regolarmente iscritto e nella misura concordata o, in mancanza, determinata secondo legge. Il proprietario si tutela soprattutto prima di firmare l'incarico: verificando l'agenzia, chiarendo importi e tempi e diffidando delle clausole che legano il compenso a eventi diversi dalla conclusione dell'affare. Possono esservi utili anche le guide su <a href="/blog/annuncio-per-affittare-casa/">come scrivere l'annuncio per affittare casa</a> e sui <a href="/blog/tipi-di-contratto-di-affitto/">tipi di contratto di affitto</a>.</p>
+<p>Se state valutando un incarico di mediazione o dovete predisporre il contratto con il nuovo inquilino, lo Studio dell'Avv. Danilo Ansalone può esaminare la documentazione con voi: trovate i dettagli nella pagina dedicata ai <a href="/servizi/contratti-di-locazione/">contratti di locazione</a>.</p>
+<p><em>Contenuto a carattere informativo aggiornato a dicembre 2026: non sostituisce una consulenza legale sul caso specifico.</em></p>
+<p><em>Riferimenti normativi: artt. 1754 (Mediatore), 1755 (Provvigione), 1756 (Rimborso delle spese), 1757 (Provvigione nei contratti condizionali o invalidi), 1759 (Responsabilità del mediatore), 2950 (Prescrizione del diritto del mediatore) e 1341 (Condizioni generali di contratto) del Codice civile; artt. 2 e 6 della legge n. 39/1989; art. 73 del D.Lgs. n. 59/2010 (Attività di intermediazione commerciale e di affari); artt. 3 (Definizioni), 33 (Clausole vessatorie nel contratto tra professionista e consumatore), 34 (Accertamento della vessatorietà delle clausole) e 36 (Nullità di protezione) del D.Lgs. n. 206/2005 (Codice del consumo).</em></p>
+`,
+  },
+  {
     slug: "opposizione-tardiva-convalida-sfratto",
     title: "Opposizione tardiva alla convalida di sfratto: cosa rischia il proprietario",
     description: "Opposizione tardiva alla convalida di sfratto (art. 668 c.p.c.): quando è ammessa, il termine di dieci giorni e come il proprietario può prevenirla.",
