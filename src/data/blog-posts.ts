@@ -16,6 +16,78 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "aumento-canone-locazione-commerciale",
+    title: "Aumento del canone di locazione commerciale: quando è valido e come provarlo",
+    description: "Aumento del canone di locazione commerciale: quando è valido, canone a scaletta, limiti ISTAT e cosa deve provare il proprietario secondo la Cassazione.",
+    excerpt: "Canone a scaletta deciso alla firma o aumento concordato dopo: quando l'aumento del canone di un negozio o di un ufficio regge, quali prove conservare e quali errori evitare.",
+    lead: "Nelle locazioni commerciali il canone può crescere nel tempo, ma deve restare distinto dall'aggiornamento ISTAT. Una recente ordinanza della Cassazione chiarisce chi deve provare che cosa, a seconda che l'aumento sia stato deciso alla firma o durante il contratto.",
+    publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-28. Keyword: aumento canone locazione commerciale, vol 50, KD 0 (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `
+<p>Ha dato in affitto un negozio, un ufficio o un locale per un'attività e vuole chiedere al conduttore un canone più alto? Oppure ha già concordato un aumento e si domanda se reggerà davanti a un giudice? Questa guida spiega quando l'<strong>aumento del canone di locazione commerciale</strong> è valido, che cosa distingue un aumento legittimo da un aggiornamento ISTAT oltre i limiti di legge e quali prove conviene conservare. Il punto di partenza è una recente ordinanza della Cassazione sull'onere della prova.</p>
+
+<h2>Aumento e aggiornamento ISTAT: due cose diverse</h2>
+<p>Nelle locazioni a uso diverso dall'abitazione (negozi, uffici, laboratori, studi professionali) il canone iniziale è liberamente concordato tra le parti. Una volta firmato il contratto, però, la legge sull'equo canone (legge 392/1978) pone un limite preciso all'<strong>aggiornamento</strong>, cioè all'adeguamento del canone all'inflazione.</p>
+<p>L'articolo 32 consente di pattuire che il canone sia aggiornato ogni anno, su richiesta del locatore, in base alle variazioni del potere d'acquisto della moneta. Per i contratti di durata non superiore a quella minima di legge (sei anni; nove per attività alberghiere, imprese assimilate e attività teatrali), l'aumento per aggiornamento non può superare il <strong>75% della variazione dell'indice ISTAT</strong> (Istituto nazionale di statistica) dei prezzi al consumo per le famiglie di operai e impiegati. Se il contratto ha una durata superiore al minimo, quel tetto del 75% non opera. L'articolo 79 rende nullo ogni patto che attribuisca al locatore un canone maggiore di quello consentito.</p>
+<p>Diverso è l'<strong>aumento in senso proprio</strong>: un incremento reale del corrispettivo, legato a una ragione economica del rapporto e non alla semplice compensazione dell'inflazione. La giurisprudenza lo ammette, a condizione che non sia un modo per aggirare il limite dell'articolo 32. Per il calcolo dell'aggiornamento annuale può leggere la guida sull'<a href="/blog/adeguamento-istat-canone-locazione/">adeguamento ISTAT del canone di locazione</a>.</p>
+
+<h2>Il canone a scaletta deciso alla firma</h2>
+<p>Il caso più tutelante per il proprietario è il <strong>canone a scaletta</strong> fissato fin dall'inizio: il contratto prevede importi crescenti per periodi successivi (ad esempio un importo per il primo anno, uno maggiore per il secondo, un altro dal terzo in poi). La Cassazione lo considera legittimo, purché la crescita sia predeterminata secondo criteri obiettivi e non serva solo a neutralizzare la svalutazione monetaria oltre i limiti dell'articolo 32.</p>
+<p>In questo caso la clausola si presume valida: se il conduttore sostiene che è nulla, <strong>tocca a lui allegare e provare</strong> gli elementi da cui risulterebbe l'intento di eludere la legge. Come ha ricordato la Cassazione già nel 2023 (ordinanza n. 4445), scrivere nel contratto il motivo della progressione (ad esempio un canone ridotto nei primi anni per favorire l'avvio dell'attività, oppure lavori programmati) non è una condizione di validità, ma aiuta la clausola a resistere a una contestazione.</p>
+
+<h2>L'aumento concordato durante il contratto</h2>
+<p>Più delicato è l'aumento deciso <strong>a contratto già in corso</strong>. In passato una parte della giurisprudenza lo considerava nullo. L'orientamento oggi prevalente della Cassazione ammette invece anche il patto successivo, con lo stesso limite: non deve servire ad aggirare il tetto dell'aggiornamento ISTAT.</p>
+<p>Con l'ordinanza n. 33203 del 23 dicembre 2026 (Cassazione civile, sezione III) la Corte ha precisato come si distribuiscono le prove in questo caso:</p>
+<ul>
+<li>se il canone crescente è stato stabilito <strong>alla firma</strong>, è chi ne afferma la nullità (di regola il conduttore) a dover dimostrare la finalità elusiva;</li>
+<li>se l'aumento è stato concordato <strong>dopo</strong>, il fatto che il locatore non indichi ragioni oggettive sopravvenute che giustifichino il nuovo equilibrio del contratto può essere un indizio di elusione, da valutare insieme alle altre circostanze del caso;</li>
+<li>come esempi di ragioni oggettive la Corte cita opere di ristrutturazione, ampliamento della superficie o mutamenti dell'assetto economico del rapporto;</li>
+<li>non basta che il conduttore abbia pagato per anni il canone più alto: la protratta accettazione non prova da sola né l'esistenza di un valido accordo né l'assenza di intento elusivo;</li>
+<li>non basta nemmeno confrontare l'aumento con l'indice ISTAT: il giudice deve prima accertare la funzione concreta della variazione.</li>
+</ul>
+<p>Nel caso deciso, il proprietario aveva intimato lo sfratto per morosità dopo che il canone di un locale di ristorazione era passato da circa 360 a 500 euro al mese. La Corte ha stabilito che la validità dell'aumento va verificata prima di decidere sulla morosità e sulla sua gravità, e ha rinviato la causa alla Corte d'appello.</p>
+
+<h2>Aumento del canone di locazione commerciale: cosa fare prima di chiederlo</h2>
+<p>Se intende proporre al conduttore un canone più alto durante il contratto, conviene seguire alcuni passi:</p>
+<ul>
+<li><strong>Individui la ragione oggettiva</strong>: lavori eseguiti a sue spese che migliorano il locale, concessione di spazi aggiuntivi (un magazzino, un posto auto, un'area esterna), nuove prestazioni a suo carico. Senza una ragione di questo tipo l'aumento è più esposto a contestazione.</li>
+<li><strong>Metta l'accordo per iscritto</strong>, firmato da entrambe le parti, indicando il nuovo importo, la decorrenza e il motivo dell'aumento.</li>
+<li><strong>Tenga separato l'aggiornamento ISTAT</strong>: se il contratto lo prevede, l'aggiornamento annuale va chiesto e calcolato a parte, entro i limiti dell'articolo 32, e non confuso con l'aumento.</li>
+<li><strong>Conservi i documenti</strong> che provano la ragione dell'aumento: fatture dei lavori, planimetrie, verbali di consegna degli spazi aggiuntivi.</li>
+<li><strong>Comunichi l'aumento all'Agenzia delle Entrate</strong>: un aumento del canone di un contratto già registrato comporta una maggiore imposta di registro e va denunciato all'ufficio che ha registrato il contratto entro trenta giorni, pagando la maggiore imposta. Le modalità operative vanno verificate con il proprio consulente fiscale.</li>
+</ul>
+<p>Prima di avviare uno sfratto basato su un canone ritoccato in corso di rapporto, è prudente verificare se l'accordo esiste davvero e quale motivo lo sorregge. Se l'aumento fosse dichiarato nullo, la morosità andrebbe ricalcolata sul canone originario e il conduttore potrebbe chiedere la restituzione delle somme pagate in più: l'articolo 79 gli consente di agire fino a sei mesi dopo la riconsegna dell'immobile. Sullo sfratto di negozi e uffici può leggere la guida sullo <a href="/blog/sfratto-morosita-locale-commerciale/">sfratto per morosità di un locale commerciale</a>.</p>
+
+<h2>Errori comuni da evitare</h2>
+<ul>
+<li><strong>Accordi solo verbali</strong>: un aumento non scritto è difficile da provare e il solo fatto che il conduttore abbia pagato di più non basta.</li>
+<li><strong>Aumenti "a percentuale fissa" ogni anno</strong> che replicano di fatto l'inflazione: sono i più esposti all'accusa di aggiramento del limite ISTAT.</li>
+<li><strong>Somme pagate fuori dal contratto registrato</strong>: un canone effettivo più alto di quello dichiarato espone a conseguenze fiscali e, se il patto serve a nascondere il reale canone, anche alla nullità dell'accordo.</li>
+<li><strong>Usare l'aumento per spingere il conduttore ad andarsene</strong>: la Cassazione indica come illegittimo anche l'aumento con effetto espulsivo, cioè pensato per indurre in via opportunistica l'uscita anticipata del conduttore.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Il limite del 75% dell'ISTAT vale sempre?</h3>
+<p>No. Vale per l'aggiornamento annuale nei contratti di durata non superiore al minimo di legge. Non vale per l'aumento reale del canone, che però non deve mascherare un aggiornamento oltre il limite. Inoltre, per le locazioni non abitative con canone annuo superiore a 250.000 euro (e non riferite a locali qualificati di interesse storico con provvedimento regionale o comunale) le parti possono derogare alla legge 392/1978, purché il contratto sia provato per iscritto.</p>
+<h3>Se il conduttore ha sempre pagato il canone aumentato, può ancora contestarlo?</h3>
+<p>Sì. Secondo la Cassazione la protratta accettazione del canone maggiorato non dimostra di per sé che esista un valido accordo né che l'aumento non sia elusivo.</p>
+<h3>Posso inserire un canone a scaletta in un nuovo contratto commerciale?</h3>
+<p>Sì, è lo strumento più solido: gli importi crescenti vanno fissati alla firma, per periodi predeterminati. È utile indicare il motivo della progressione, anche se non è obbligatorio.</p>
+<h3>Che cosa rischio se l'aumento viene dichiarato nullo?</h3>
+<p>Il canone dovuto torna quello originario, eventualmente aggiornato nei limiti dell'articolo 32 se il contratto lo prevede e il locatore lo ha richiesto, e il conduttore può chiedere la restituzione di quanto pagato in più, con azione proponibile fino a sei mesi dopo la riconsegna dell'immobile.</p>
+
+<h2>In sintesi</h2>
+<p>Nella locazione commerciale il canone può crescere nel tempo, ma il modo in cui cresce fa la differenza. Il canone a scaletta deciso alla firma è presunto valido; l'aumento concordato dopo è più difendibile se è scritto e sorretto da una ragione oggettiva documentabile. In entrambi i casi l'aggiornamento ISTAT resta una voce distinta, con i suoi limiti. Per approfondire il quadro generale può consultare la <a href="/blog/contratto-locazione-commerciale/">guida al contratto di locazione commerciale</a>.</p>
+<p>Se deve impostare un aumento del canone o valutare la validità di un accordo già firmato prima di agire contro un conduttore moroso, Sfratto Sicuro può esaminare il suo contratto: trova le informazioni nella pagina dedicata alla <a href="/servizi/tutela-proprietario/">tutela del proprietario</a>.</p>
+
+<p><em>Riferimenti normativi e giurisprudenziali: legge 27 luglio 1978 n. 392, art. 27 (Durata della locazione), art. 32 (Aggiornamento del canone) e art. 79 (Patti contrari alla legge); Cass. civ., sez. III, ord. 23 dicembre 2026 n. 33203; Cass. civ., sez. III, ord. 14 febbraio 2023 n. 4445.</em></p>
+<p><em>Questo contenuto ha finalità informative e non sostituisce una consulenza legale sul caso concreto.</em></p>
+`,
+  },
+  {
     slug: "sfratto-inquilino-trasferito-all-estero",
     title: "Notifica all'estero dello sfratto: cosa fare se l'inquilino si è trasferito",
     description: "Notifica all'estero dello sfratto: cosa fare se l'inquilino si è trasferito fuori dall'Italia. Residenza, regole UE, irreperibilità ed errori da evitare.",
