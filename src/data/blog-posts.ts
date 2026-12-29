@@ -16,6 +16,79 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "mediazione-obbligatoria-sfratto-opposizione",
+    title: "Mediazione obbligatoria in locazione: cosa fare se l'inquilino si oppone allo sfratto",
+    description: "Mediazione obbligatoria in locazione: quando scatta nello sfratto se l'inquilino si oppone, chi deve avviarla e quali errori evitare.",
+    excerpt: "Lo sfratto parte senza mediazione, ma se l'inquilino si oppone la situazione cambia: quando la mediazione diventa obbligatoria, chi deve avviarla e come impostare la domanda.",
+    lead: "La convalida di sfratto non richiede una mediazione preventiva. Dopo l'opposizione dell'inquilino e il mutamento del rito, però, la mediazione diventa condizione di procedibilità e, secondo l'orientamento prevalente dei tribunali, tocca al proprietario avviarla.",
+    publishedAt: "2026-12-29",
+    updatedAt: "2026-12-29",
+    category: "Sfratti",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2026-12-29. Keyword: mediazione obbligatoria locazione, vol 140, KD 0 (DataForSEO). Fonti verificate su Simpliciter.",
+    html: `
+<p>Quando un proprietario avvia lo sfratto per morosità o per finita locazione, il procedimento parte senza passaggi preliminari. Se però l'inquilino si presenta all'udienza e si oppone, entra in gioco la <strong>mediazione obbligatoria in locazione</strong>: un incontro davanti a un organismo di conciliazione che, dal mutamento del rito successivo all'opposizione, diventa condizione perché il giudice possa decidere. Questa guida spiega quando scatta, chi deve avviarla, cosa succede se nessuno se ne occupa e come impostarla.</p>
+
+<h2>Che cos'è la mediazione obbligatoria in locazione</h2>
+<p>La mediazione civile è un procedimento davanti a un mediatore di un organismo autorizzato, che aiuta le parti a cercare un accordo. Se l'accordo non c'è, decide il giudice.</p>
+<p>Per alcune materie la legge rende la mediazione obbligatoria, e tra queste c'è la locazione: chi vuole fare causa su un contratto di affitto deve prima tentarla. Se non lo fa, la domanda è <strong>improcedibile</strong>, cioè il giudice non può esaminarla nel merito. Il mancato tentativo deve essere eccepito dall'altra parte, a pena di decadenza, o rilevato dal giudice non oltre la prima udienza; in quel caso il giudice rinvia la causa per consentire la mediazione e, alla nuova udienza, verifica se è stata svolta.</p>
+
+<h2>Lo sfratto parte senza mediazione</h2>
+<p>Il decreto legislativo (D.Lgs.) 28/2010, che disciplina la mediazione, esclude espressamente l'obbligo nei procedimenti per convalida di licenza o di sfratto, ma solo <strong>fino al mutamento del rito</strong>. In pratica:</p>
+<ul>
+<li>il proprietario può notificare l'intimazione e chiedere la convalida senza una mediazione preventiva;</li>
+<li>se l'inquilino non compare, o compare e non si oppone, il giudice convalida (nello sfratto per morosità, se il locatore attesta che la morosità persiste) e la mediazione non serve;</li>
+<li>se l'inquilino si oppone, il giudice decide prima sull'eventuale ordinanza provvisoria di rilascio o sull'ordine di pagare la somma non contestata, e poi dispone il «mutamento del rito»: la causa prosegue con il rito speciale delle locazioni e, da quel momento, la mediazione diventa condizione di procedibilità.</li>
+</ul>
+<p>La convalida è una procedura rapida, pensata per dare in tempi brevi un titolo per il rilascio. Quando nasce una vera contestazione, la causa diventa un giudizio di merito a cognizione piena, nel quale si applicano le regole sulla mediazione. Su cosa accade all'udienza quando l'inquilino contesta, rimandiamo alla guida sull'<a href="/blog/opposizione-sfratto-per-morosita/">opposizione allo sfratto per morosità</a>.</p>
+
+<h2>Chi deve avviare la mediazione dopo l'opposizione</h2>
+<p>Per lo sfratto la legge non lo dice in modo espresso. Non risulta ancora una pronuncia della Cassazione specifica sullo sfratto, ma i tribunali, con un orientamento prevalente, pongono l'onere sul <strong>proprietario che ha intimato lo sfratto</strong>, perché è lui ad aver chiesto la risoluzione del contratto e il rilascio. Il ragionamento si richiama alla sentenza delle Sezioni Unite della Cassazione n. 19596/2020, che nell'opposizione a decreto ingiuntivo ha posto l'onere a carico del creditore; per il decreto ingiuntivo, dal 30 giugno 2023, la stessa regola è scritta nella legge (art. 5-bis del D.Lgs. 28/2010).</p>
+<p>In questo senso, tra le pronunce più recenti, il Tribunale di Civitavecchia (sentenza n. 1176/2026) e il Tribunale di Ivrea (sentenza n. 171/2026): il locatore che non avvia la mediazione vede dichiarare improcedibile la domanda e può essere condannato alle spese. Se l'inquilino ha proposto domande proprie (una domanda riconvenzionale, ad esempio di risarcimento), anche lui ha interesse ad attivarla per quelle domande (così il Tribunale di Rieti, sentenza n. 78/2026); ma il proprietario non deve contare su questo.</p>
+
+<h2>Cosa succede se la mediazione non si fa</h2>
+<p>La conseguenza è l'improcedibilità delle domande del proprietario: il giudice non decide sulla risoluzione del contratto né sui canoni, e nelle pronunce citate il locatore è stato condannato alle spese.</p>
+<p>Diverso è il destino dell'<strong>ordinanza di rilascio</strong> eventualmente già ottenuta. Se all'udienza l'inquilino si è opposto con eccezioni non fondate su prova scritta, il giudice, su istanza del locatore e se non ci sono gravi motivi contrari, potrebbe aver già emesso l'ordinanza provvisoria di rilascio, immediatamente esecutiva (art. 665 del codice di procedura civile, c.p.c.). Diversi tribunali (Trani, sentenza n. 184/2026; Brescia, sentenza n. 2962/2026; Oristano, sentenza n. 145/2026) hanno ritenuto che l'improcedibilità, pronuncia solo processuale, non faccia venire meno quell'ordinanza, che resta efficace finché una sentenza di merito non la rimuova. È però un orientamento dei giudici di merito, non consolidato in Cassazione: non va considerato una garanzia. Le domande di pagamento e le altre richieste del giudizio restano comunque senza decisione. Sulla differenza tra i due provvedimenti si veda la guida su <a href="/blog/differenza-convalida-sfratto-ordinanza-rilascio/">convalida e ordinanza di rilascio</a>.</p>
+
+<h2>Come si svolge, passo per passo</h2>
+<h3>1. Leggere l'ordinanza di mutamento del rito</h3>
+<p>Con l'ordinanza che dispone il mutamento del rito il giudice fissa la nuova udienza e il termine per le memorie integrative (gli scritti con cui le parti completano le proprie difese), e di solito richiama l'obbligo di mediazione. </p>
+<h3>2. Depositare la domanda presso l'organismo competente</h3>
+<p>La domanda si deposita presso un organismo di mediazione che si trovi nel luogo del giudice territorialmente competente. Deve indicare l'organismo, le parti, l'oggetto e le ragioni della pretesa.</p>
+<h3>3. Scrivere la domanda con lo stesso contenuto della causa</h3>
+<p>È il punto più delicato. La Cassazione (sezione I, ordinanza n. 28807/2026) ha ribadito che mediazione e giudizio devono avere lo stesso oggetto e, per i crediti, lo stesso fatto da cui il credito nasce: un credito non indicato in mediazione e poi chiesto in causa può essere dichiarato improcedibile. Il caso riguardava un contratto diverso dalla locazione, ma il principio suggerisce prudenza: nella domanda conviene indicare tutto ciò che si chiederà al giudice, cioè risoluzione del contratto, rilascio, canoni scaduti con il periodo di riferimento, canoni che matureranno fino alla riconsegna e oneri accessori.</p>
+<h3>4. Partecipare al primo incontro</h3>
+<p>Il primo incontro si tiene, salvo diversa intesa tra le parti, non prima di venti e non oltre quaranta giorni dal deposito. Il proprietario deve partecipare personalmente, assistito dal suo avvocato; può delegare un rappresentante informato dei fatti e con i poteri per conciliare solo se ha giustificati motivi, con delega scritta. Se il primo incontro si chiude senza accordo, la condizione di procedibilità è soddisfatta.</p>
+<h3>5. Muoversi per tempo</h3>
+<p>Alcuni tribunali (ad esempio Brescia, sentenza n. 2962/2026) hanno ritenuto che non basti depositare la domanda: il primo incontro deve essersi svolto prima dell'udienza fissata dal giudice. Conviene quindi depositare subito dopo l'ordinanza, senza attendere la scadenza delle memorie.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Aspettare che sia l'inquilino ad attivarsi.</strong> Se nessuno avvia la mediazione, di regola è la domanda del proprietario a essere dichiarata improcedibile.</li>
+<li><strong>Una domanda di mediazione generica o parziale.</strong> Indicare solo alcune mensilità e chiederne altre in causa espone a contestazioni.</li>
+<li><strong>Non presentarsi al primo incontro.</strong> Dall'assenza senza giustificato motivo il giudice può trarre argomenti di prova; quando la mediazione è condizione di procedibilità, condanna la parte costituita assente a versare allo Stato una somma pari al doppio del contributo unificato (la tassa dovuta per iscrivere la causa).</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Devo fare la mediazione prima di notificare lo sfratto?</h3>
+<p>No. Per la convalida di sfratto o di licenza la mediazione non è richiesta prima di iniziare; diventa obbligatoria solo se, dopo l'opposizione dell'inquilino, il giudice dispone il mutamento del rito.</p>
+<h3>Vale anche per lo sfratto per finita locazione?</h3>
+<p>Sì. La regola riguarda la convalida di sfratto, per morosità o per finita locazione, e la convalida di licenza: in tutti i casi l'obbligo scatta con il mutamento del rito.</p>
+<h3>Quanto dura la mediazione?</h3>
+<p>Quando è il giudice a rinviare la causa per la mediazione, la legge prevede una durata di sei mesi, prorogabile una sola volta di altri tre mesi; la proroga deve risultare da un accordo scritto delle parti. Per soddisfare la condizione, però, basta che il primo incontro si chiuda senza accordo.</p>
+<h3>Se ho già l'ordinanza di rilascio, posso non fare la mediazione?</h3>
+<p>Non è prudente. Anche se diversi tribunali ritengono che l'ordinanza resti efficace, senza mediazione le domande di risoluzione e di pagamento non vengono decise e si rischia la condanna alle spese.</p>
+<h3>Serve un avvocato in mediazione?</h3>
+<p>Sì. Quando la mediazione è condizione di procedibilità, come nella locazione, le parti devono essere assistite dai rispettivi avvocati.</p>
+
+<h2>In sintesi</h2>
+<p>Lo sfratto parte senza mediazione. Se l'inquilino si oppone, secondo l'orientamento prevalente è il proprietario a doverla avviare subito dopo il mutamento del rito, con una domanda che rispecchi tutto ciò che chiederà in causa, facendo in modo che il primo incontro si tenga prima dell'udienza.</p>
+<p>Se ha ricevuto un'opposizione allo sfratto e deve impostare la fase successiva, può rivolgersi a Sfratto Sicuro: lo Studio dell'Avv. Danilo Ansalone assiste i proprietari nella <a href="/servizi/sfratto-per-morosita/">procedura di sfratto per morosità</a> e nelle <a href="/servizi/controversie-locazione/">controversie di locazione</a>.</p>
+<p><strong>Riferimenti normativi:</strong> D.Lgs. 28/2010, nel testo vigente dopo la riforma Cartabia (D.Lgs. 149/2022) e il D.Lgs. 216/2024: artt. 4 (Accesso alla mediazione), 5 (Condizione di procedibilità e rapporti con il processo), 5-bis (Procedimento di opposizione a decreto ingiuntivo), 6 (Durata), 8 (Procedimento) e 12-bis (Conseguenze processuali della mancata partecipazione al procedimento di mediazione); artt. 663 (Mancata comparizione o mancata opposizione dell'intimato), 665 (Opposizione, provvedimenti del giudice), 666 (Contestazione sull'ammontare dei canoni) e 667 (Mutamento del rito) c.p.c.</p>
+<p><em>Questo articolo ha contenuto informativo e non sostituisce una consulenza legale sul singolo caso.</em></p>
+`,
+  },
+  {
     slug: "aumento-canone-locazione-commerciale",
     title: "Aumento del canone di locazione commerciale: quando è valido e come provarlo",
     description: "Aumento del canone di locazione commerciale: quando è valido, canone a scaletta, limiti ISTAT e cosa deve provare il proprietario secondo la Cassazione.",
