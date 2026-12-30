@@ -2,6 +2,7 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import HeaderIsland from '../../components/HeaderIsland.astro';
 import Footer from '../../components/Footer.astro';
+import RisorsaForm from '../../components/RisorsaForm.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import site from '../../data/site.json';
 import { pubblicazioni, type Pubblicazione } from '../../data/pubblicazioni';
@@ -51,11 +52,11 @@ const graph = {
       image: `${siteUrl}${coverUrl}`,
       author: { '@type': 'Person', '@id': 'https://www.daniloansalone.it/#person', name: 'Danilo Ansalone', jobTitle: 'Avvocato' },
       publisher: { '@id': `${siteUrl}/#organization` },
-      encoding: {
+      ...(p.modulo ? {} : { encoding: {
         '@type': 'MediaObject',
         contentUrl: `${siteUrl}${pdfUrl}`,
         encodingFormat: 'application/pdf'
-      }
+      } })
     },
     {
       '@type': 'BreadcrumbList',
@@ -93,15 +94,16 @@ const graph = {
           <div><dt>Aggiornato al</dt><dd>{fmtDate(p.updated)}</dd></div>
           <div><dt>Autore</dt><dd>Avv. Danilo Ansalone</dd></div>
         </dl>
-        <div class="pub-actions">
+        {p.modulo && <div id="scarica"><RisorsaForm slug={p.slug} titolo={p.title} file={pdfUrl} /></div>}
+        {!p.modulo && <div class="pub-actions">
           <a class="pub-btn" href={pdfUrl} download data-pub-download={p.slug}>
             Scarica il PDF
             <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"></path><path d="m7 10 5 5 5-5"></path><path d="M5 20h14"></path></svg>
           </a>
           <a class="pub-btn pub-btn--ghost" href={pdfUrl} target="_blank" rel="noopener">Leggi online</a>
-        </div>
+        </div>}
       </div>
-      <a class="pub-hero__cover" href={pdfUrl} target="_blank" rel="noopener" aria-label={`Apri il PDF: ${p.title}`}>
+      <a class="pub-hero__cover" href={p.modulo ? '#scarica' : pdfUrl} target={p.modulo ? undefined : '_blank'} rel="noopener" aria-label={p.modulo ? `Scarica: ${p.title}` : `Apri il PDF: ${p.title}`}>
         <img src={coverUrl} alt={`Copertina: ${p.title}`} width="600" height="848" loading="eager" decoding="async" />
       </a>
     </section>
@@ -188,6 +190,7 @@ const graph = {
   .pub-meta div { display: flex; flex-direction: column; gap: 2px; }
   .pub-meta dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
   .pub-meta dd { margin: 0; font-weight: 600; color: var(--text-strong); }
+  #scarica { scroll-margin-top: 130px; }
   .pub-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .pub-btn {
     display: inline-flex; align-items: center; gap: 10px;

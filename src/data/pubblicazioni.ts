@@ -17,7 +17,23 @@ export interface Pubblicazione {
   published: string; // ISO
   updated: string; // ISO
   audience: string;
+  /** true = si scarica lasciando nome ed email (white paper dal 2027). Lo slug va anche nel catalogo BRANDS.sfs della dashboard. */
+  modulo?: boolean;
 }
+
+/** Pillole operative: scheda breve, download diretto. PDF in public/pubblicazioni/. La sezione compare con la prima voce. */
+export interface Pillola {
+  slug: string;
+  title: string;
+  subtitle: string;
+  fonte: string;
+  lede: string;
+  pages: number;
+  published: string; // ISO
+  file: string; // /pubblicazioni/pillola-<slug>.pdf
+}
+
+export const pillole: Pillola[] = [];
 
 export const pubblicazioni: Pubblicazione[] = [
   {

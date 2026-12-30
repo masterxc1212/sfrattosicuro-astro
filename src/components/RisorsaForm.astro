@@ -1,0 +1,83 @@
+---
+/**
+ * RisorsaForm.astro — modulo per scaricare un white paper lasciando nome ed email.
+ * Stesso funzionamento di daniloansalone.it/risorse/: il contatto va all'endpoint PUBBLICO della
+ * dashboard (source "sfs"), che lo registra nel CRM; poi parte il download, sulla stessa pagina.
+ * Lo slug deve essere nel catalogo BRANDS.sfs di dashboard-integrata
+ * (frontend/app/api/lead/resource-download/route.ts), altrimenti il contatto va perso.
+ * Privacy obbligatoria, consenso marketing facoltativo.
+ */
+interface Props { slug: string; titolo: string; file: string; fileEpub?: string }
+const { slug, titolo, file, fileEpub } = Astro.props;
+---
+<form class="rf" data-risorsa-form data-file={file} aria-label={`Scarica: ${titolo}`}>
+  <input type="hidden" name="risorsa" value={slug} />
+  <input type="text" name="website" value="" tabindex="-1" autocomplete="off" class="rf__hp" aria-hidden="true" />
+  <fieldset class="rf__profilo">
+    <legend>Cosa La descrive meglio? *</legend>
+    {['Privato', 'Professionista', 'Imprenditore'].map((v) => (
+      <label><input type="radio" name="profilo" value={v} required /> {v}</label>
+    ))}
+  </fieldset>
+  <div class="rf__row">
+    <label>Nome e cognome *<input type="text" name="nome" required autocomplete="name" /></label>
+    <label>Email *<input type="email" name="email" required autocomplete="email" /></label>
+  </div>
+  <label class="rf__check"><input type="checkbox" name="privacy" required /><span>Ho letto la <a href="/privacy-policy/">privacy policy</a> e autorizzo il trattamento dei dati per ricevere la risorsa. *</span></label>
+  <label class="rf__check"><input type="checkbox" name="marketing" /><span>Acconsento a ricevere aggiornamenti e nuove guide dello Studio Ansalone (facoltativo).</span></label>
+  <button type="submit" class="rf__btn">Scarica il PDF</button>
+  <p class="rf__ok" data-ok hidden role="status">Il download sta partendo. Se non parte, <a href={file} download>scarichi il PDF da qui</a>{fileEpub && <Fragment> oppure la <a href={fileEpub} download>versione EPUB</a></Fragment>}.</p>
+  <noscript><p>Per scaricare il documento serve JavaScript attivo. In alternativa può richiederlo a <a href="mailto:consulenza@sfrattosicuro.it">consulenza@sfrattosicuro.it</a>.</p></noscript>
+</form>
+
+<script>
+  const EP = 'https://dashboard-integrata.vercel.app/api/lead/resource-download';
+  const q = new URLSearchParams(window.location.search);
+  document.querySelectorAll<HTMLFormElement>('[data-risorsa-form]').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (btn) btn.disabled = true;
+      try {
+        await fetch(EP, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(12000),
+          body: JSON.stringify({
+            source: 'sfs',
+            risorsa: fd.get('risorsa'), nome: fd.get('nome'), email: fd.get('email'), profilo: fd.get('profilo') || '',
+            privacyAccettata: !!fd.get('privacy'), consensoMarketing: !!fd.get('marketing'),
+            utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '',
+            website: fd.get('website') || '',
+          }),
+        });
+      } catch { /* il documento si consegna comunque */ }
+      const a = document.createElement('a');
+      a.href = form.dataset.file || ''; a.download = '';
+      document.body.appendChild(a); a.click(); a.remove();
+      const ok = form.querySelector<HTMLElement>('[data-ok]');
+      if (ok) ok.hidden = false;
+      if (btn) btn.disabled = false;
+    });
+  });
+</script>
+
+<style>
+  .rf { display: grid; gap: .9rem; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid var(--border-medium); max-width: 40rem; }
+  .rf__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .rf__profilo { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+  .rf__profilo legend { padding: 0; margin-bottom: .4rem; font-weight: 700; font-size: .9rem; }
+  .rf__profilo label { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; }
+  .rf__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: .9rem; }
+  .rf__row label { display: grid; gap: .3rem; font-weight: 700; font-size: .9rem; min-width: 0; }
+  .rf__row input { width: 100%; box-sizing: border-box; min-height: 48px; padding: .6rem .8rem; font: inherit; font-weight: 400; font-size: 1rem; border: 1px solid var(--border-medium); border-radius: 10px; background: #fff; }
+  .rf__check { display: flex; gap: .6rem; align-items: flex-start; font-size: .86rem; line-height: 1.5; }
+  .rf input[type='checkbox'], .rf input[type='radio'] { width: 18px; height: 18px; min-height: 0; padding: 0; margin: 0; flex: none; box-shadow: none; }
+  .rf input[type='checkbox'] { margin-top: .2rem; }
+  .rf__check { font-weight: 400; }
+  .rf__check span { flex: 1; min-width: 0; }
+  .rf__btn { justify-self: start; background: var(--green-security-deep); color: #fff; border: 0; cursor: pointer; font: inherit; font-weight: 700; padding: 13px 24px; min-height: 48px; border-radius: var(--radius-pill); }
+  .rf__btn:hover { background: var(--blue-navy); }
+  .rf__ok { margin: 0; font-weight: 600; }
+</style>

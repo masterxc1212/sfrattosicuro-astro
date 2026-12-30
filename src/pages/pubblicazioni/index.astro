@@ -4,7 +4,7 @@ import HeaderIsland from '../../components/HeaderIsland.astro';
 import Footer from '../../components/Footer.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import site from '../../data/site.json';
-import { pubblicazioni } from '../../data/pubblicazioni';
+import { pubblicazioni, pillole } from '../../data/pubblicazioni';
 
 const siteUrl = site.siteUrl.replace(/\/$/, '');
 const title = 'Pubblicazioni e white paper su sfratti e locazioni | Sfratto Sicuro';
@@ -75,7 +75,7 @@ const year = (iso: string) => iso.slice(0, 4);
               {p.topics.map((t) => <li>{t}</li>)}
             </ul>
             <div class="pubs-cta">
-              <a class="pubs-btn" href={`/pubblicazioni/${p.slug}.pdf`} download data-pub-download={p.slug}>
+              <a class="pubs-btn" href={p.modulo ? `/pubblicazioni/${p.slug}/#scarica` : `/pubblicazioni/${p.slug}.pdf`} download={p.modulo ? undefined : true} data-pub-download={p.slug}>
                 Scarica il PDF
                 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"></path><path d="m7 10 5 5 5-5"></path><path d="M5 20h14"></path></svg>
               </a>
@@ -85,6 +85,25 @@ const year = (iso: string) => iso.slice(0, 4);
         </li>
       ))}
     </ol>
+
+    {pillole.length > 0 && (
+      <section class="pubs-pillole" aria-labelledby="pillole-title">
+        <h2 id="pillole-title" class="pubs-name">Pillole operative</h2>
+        <p class="pubs-lede">Schede brevi: che cosa fare, passo per passo, dopo una sentenza o su un tema specifico. Download immediato.</p>
+        <ul>
+          {pillole.map((p) => (
+            <li id={p.slug}>
+              <p class="pubs-kind">Pillola · {year(p.published)} · {p.pages} pagine</p>
+              <h3>{p.title}</h3>
+              <p class="pubs-sub">{p.subtitle}</p>
+              <p class="pubs-lede">{p.lede}</p>
+              <p class="pubs-fonte">{p.fonte}</p>
+              <a class="pubs-btn" href={p.file} download data-pub-download={p.slug}>Scarica il PDF</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     <aside class="pubs-note">
       <p>
@@ -187,6 +206,12 @@ const year = (iso: string) => iso.slice(0, 4);
   .pubs-btn:hover { background: var(--blue-navy); color: #fff; }
   .pubs-link { font-weight: 600; color: var(--link-blue); text-decoration: none; }
   .pubs-link:hover { color: var(--link-blue-hover); }
+  .pubs-pillole { padding-top: clamp(32px, 5vw, 56px); }
+  .pubs-pillole ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 20px; }
+  .pubs-pillole li { scroll-margin-top: 130px; }
+  .pubs-pillole li { padding: 24px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--surface-soft); }
+  .pubs-pillole h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.4rem; line-height: 1.15; margin: 0 0 6px; color: var(--text-strong); }
+  .pubs-fonte { font-size: var(--text-small); color: var(--text-muted); margin: 0 0 16px; }
   .pubs-note { margin-top: var(--space-xl); color: var(--text-muted); font-size: var(--text-small); max-width: 80ch; }
   .pubs-note a { color: var(--link-blue); }
   @media (max-width: 760px) {
