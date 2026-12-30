@@ -1950,7 +1950,7 @@ const posts: BlogPost[] = [
 <p>Le strade per liberare la casa in anticipo sono essenzialmente quattro. Le prime tre si basano su un comportamento scorretto dell'inquilino, la quarta su un accordo.</p>
 
 <h3>1. L'inquilino non paga: lo sfratto per morosità</h3>
-<p>È il caso più frequente. Per le abitazioni, la legge considera un inadempimento sufficiente il mancato pagamento anche di <strong>un solo canone</strong>, trascorsi venti giorni dalla scadenza, oppure il mancato pagamento degli oneri accessori (per esempio la quota di spese condominiali a carico dell'inquilino) per un importo superiore a due mensilità del canone. In questi casi puoi avviare lo <strong>sfratto per morosità</strong>, un procedimento rapido davanti al tribunale che porta alla convalida e, se l'inquilino non se ne va, all'esecuzione con l'ufficiale giudiziario.</p>
+<p>È il caso più frequente. Per le abitazioni, la legge considera un inadempimento sufficiente il mancato pagamento anche di <strong>un solo canone</strong>, trascorsi venti giorni dalla scadenza, oppure il mancato pagamento degli oneri accessori (per esempio la quota di <a href="/blog/spese-condominiali-inquilino/">spese condominiali a carico dell'inquilino</a>) per un importo superiore a due mensilità del canone. In questi casi puoi avviare lo <strong>sfratto per morosità</strong>, un procedimento rapido davanti al tribunale che porta alla convalida e, se l'inquilino non se ne va, all'esecuzione con l'ufficiale giudiziario.</p>
 <p>Tieni presente che, per gli immobili ad uso abitativo, alla prima udienza l'inquilino può chiedere un <strong>termine di grazia</strong> per saldare il debito: se paga tutto, comprese spese e interessi, entro il termine fissato dal giudice, il contratto prosegue.</p>
 
 <h3>2. Altri inadempimenti gravi: la causa di risoluzione</h3>
@@ -2436,7 +2436,7 @@ const posts: BlogPost[] = [
 
 <h2>Domande frequenti</h2>
 <h3>Devo indicare il prezzo nell'annuncio per affittare casa?</h3>
-<p>Non c'è un obbligo di legge, ma è fortemente consigliato. Un canone chiaro filtra i contatti e ti fa risparmiare visite inutili. Indica anche le spese condominiali a carico dell'inquilino.</p>
+<p>Non c'è un obbligo di legge, ma è fortemente consigliato. Un canone chiaro filtra i contatti e ti fa risparmiare visite inutili. Indica anche le <a href="/blog/spese-condominiali-inquilino/">spese condominiali a carico dell'inquilino</a>.</p>
 <h3>Se non ho ancora l'APE posso pubblicare l'annuncio?</h3>
 <p>No. L'annuncio deve riportare la classe energetica e gli indici di prestazione energetica: senza APE non puoi indicarli e rischi la sanzione. Fai redigere l'attestato da un tecnico abilitato prima di pubblicare.</p>
 <h3>Posso scrivere che non accetto animali o fumatori?</h3>
@@ -7955,7 +7955,7 @@ const posts: BlogPost[] = [
 <ul>
 <li><strong>Incassa, ma senza formule liberatorie.</strong> Non rilasciare quietanze "a saldo e stralcio" o "a definizione di ogni pendenza": una causale sbagliata può essere usata contro di te in udienza. Se serve, fai mettere per iscritto dal tuo avvocato una riserva espressa.</li>
 <li><strong>Niente accordi verbali o via messaggio</strong> del tipo "ok, allora lasciamo perdere lo sfratto": rischi di rinunciare alla causa senza rendertene conto.</li>
-<li><strong>Metti insieme i documenti</strong>: contratto, registrazione, estratto conto dei canoni, spese condominiali a carico dell'inquilino, data esatta della notifica.</li>
+<li><strong>Metti insieme i documenti</strong>: contratto, registrazione, estratto conto dei canoni, <a href="/blog/spese-condominiali-inquilino/">spese condominiali a carico dell'inquilino</a>, data esatta della notifica.</li>
 <li><strong>Fai preparare il conteggio aggiornato al giorno dell'udienza</strong>, canoni maturati dopo la notifica compresi, con gli interessi legali già calcolati.</li>
 <li><strong>Vai all'udienza</strong>, o fatti rappresentare: è lì che si decide tutto.</li>
 </ul>
@@ -9575,7 +9575,7 @@ const posts: BlogPost[] = [
   <p>Il rilascio forzato non avviene da un giorno all'altro: segue una catena di atti, ognuno con la sua funzione. Ecco la sequenza tipica.</p>
 
   <h3>1. L'atto di precetto per il rilascio dell'immobile</h3>
-  <p>Il primo passo è notificare all'inquilino un <strong>atto di precetto per il rilascio dell'immobile</strong>. È un'intimazione formale, basata sull'ordinanza di convalida, con cui si ordina al conduttore di liberare la casa entro un termine (di regola non inferiore a dieci giorni). Il precetto è l'atto che "apre" l'esecuzione vera e propria: senza precetto notificato non si può procedere con l'ufficiale giudiziario.</p>
+  <p>Il primo passo è notificare all'inquilino un <strong>atto di <a href="/blog/precetto-per-rilascio-immobile/">precetto per il rilascio dell'immobile</a></strong>. È un'intimazione formale, basata sull'ordinanza di convalida, con cui si ordina al conduttore di liberare la casa entro un termine (di regola non inferiore a dieci giorni). Il precetto è l'atto che "apre" l'esecuzione vera e propria: senza precetto notificato non si può procedere con l'ufficiale giudiziario.</p>
 
   <h3>2. La richiesta all'ufficiale giudiziario</h3>
   <p>Se, scaduto anche il termine del precetto, l'inquilino resta nell'immobile, si presenta la richiesta di esecuzione all'<strong>ufficiale giudiziario</strong> (l'ufficio competente è l'UNEP, cioè l'Ufficio Notificazioni, Esecuzioni e Protesti, presso il Tribunale). Da qui in poi è l'ufficiale giudiziario a gestire materialmente il rilascio.</p>
