@@ -33,7 +33,19 @@ export interface Pillola {
   file: string; // /pubblicazioni/pillola-<slug>.pdf
 }
 
-export const pillole: Pillola[] = [];
+export const pillole: Pillola[] = [
+  {
+    slug: 'rifiutare-le-chiavi',
+    title: 'Rifiutare le chiavi può costarti i canoni',
+    subtitle: "Quando il proprietario può dire di no all'inquilino che restituisce l'immobile",
+    fonte: 'Cass. ord. n. 33014 e n. 33534 del 2026',
+    lede:
+      "Il contratto è finito e l'inquilino offre le chiavi, ma l'immobile non è in ordine. Quando il rifiuto è legittimo e che cosa fare negli altri casi per conservare il diritto ai danni.",
+    pages: 2,
+    published: '2026-12-31',
+    file: '/pubblicazioni/pillola-rifiutare-le-chiavi.pdf'
+  }
+];
 
 export const pubblicazioni: Pubblicazione[] = [
   {
