@@ -16,6 +16,239 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "sfratti-in-italia-dati-per-provincia",
+    title: "Sfratti in Italia nel 2025: i dati provincia per provincia",
+    description: "Quanti sfratti nel 2025? I dati ufficiali del Ministero dell'Interno per regione e provincia: provvedimenti, richieste, sfratti eseguiti.",
+    excerpt: "I dati ufficiali del Ministero dell'Interno sugli sfratti del 2025, per regione e per provincia, con il confronto sul 2024 e la nota sul dato anomalo di Milano.",
+    lead: "Provvedimenti, richieste di esecuzione e sfratti eseguiti in 106 province, dai dati ufficiali del Ministero dell'Interno. Con una cautela che cambia la lettura del totale nazionale: il dato di Milano.",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    category: "Sfratti",
+    readingTime: "8 min",
+    sourceNote: "Dati: Ministero dell'Interno, Ufficio Centrale di Statistica, INT 00004, ed. 2026 (dati 2025, file di ottobre 2026) e ed. 2025 (dati 2024). Calcoli verificati: somme per regione e totale Italia.",
+    html: `
+<p>Nel 2025 in Italia sono stati emessi <strong>37.122 provvedimenti esecutivi di sfratto</strong> da abitazioni, il 7,6% in meno rispetto al 2024. Le richieste di esecuzione presentate all'ufficiale giudiziario sono state 61.856 e gli sfratti eseguiti con il suo intervento 18.292. Sono i dati ufficiali del Ministero dell'Interno: qui sotto li trova <strong>regione per regione e provincia per provincia</strong>, con il confronto sull'anno precedente.</p>
+
+<h2>I numeri principali del 2025</h2>
+<ul>
+<li><strong>Provvedimenti emessi:</strong> 37.122 (−7,6% sul 2024).</li>
+<li><strong>Per morosità e altre cause:</strong> 26.632, pari al 71,7% del totale. Il Ministero conta le due voci insieme.</li>
+<li><strong>Per finita locazione:</strong> 8.415. <strong>Per necessità del locatore:</strong> 2.075.</li>
+<li><strong>Richieste di esecuzione:</strong> 61.856 (−23,7%).</li>
+<li><strong>Sfratti eseguiti con l'ufficiale giudiziario:</strong> 18.292 (−14,3%).</li>
+</ul>
+<p>Le prime dieci province per provvedimenti emessi sono Roma (4.793), Napoli (2.376), Torino (2.086), Milano (1.834), Bari (1.144), Palermo (992), Imperia (900), Brescia (778), Genova (770) e Avellino (684).</p>
+
+<h2>Attenzione al dato di Milano</h2>
+<p>Il calo nazionale delle richieste di esecuzione e degli sfratti eseguiti va letto con prudenza. Nella provincia di Milano le richieste risultano 189, contro 14.084 nel 2024, e gli sfratti eseguiti 111, contro 1.597. Tra il 2024 e il 2025 i provvedimenti emessi a Milano sono invece aumentati, da 1.726 a 1.834. Il dato era molto basso anche nel 2023: 402 richieste e 133 sfratti eseguiti. Oscillazioni così ampie fanno pensare a dati trasmessi in modo discontinuo, più che a un vero crollo; il Ministero, nella nota che accompagna i dati, non le spiega.</p>
+<p>Il peso sul totale è notevole. <strong>Senza la provincia di Milano</strong>, le richieste di esecuzione in Italia calano del 7,9% invece che del 23,7%, e gli sfratti eseguiti del 7,9% invece che del 14,3%. È un nostro calcolo sui dati del Ministero.</p>
+
+<h2>Sfratti 2025 per regione</h2>
+<p>Le regioni sono in ordine di provvedimenti emessi. «Var.» è la variazione rispetto al 2024.</p>
+<div style="overflow-x:auto;width:0;min-width:100%"><table style="min-width:760px">
+<thead><tr><th>Regione</th><th>Provvedimenti</th><th>Var.</th><th>di cui morosità e altre cause</th><th>Richieste di esecuzione</th><th>Var.</th><th>Sfratti eseguiti</th><th>Var.</th></tr></thead>
+<tbody>
+<tr><td>Lombardia</td><td>6.128</td><td>−6,8%</td><td>4.755</td><td>9.968</td><td>−60,1%</td><td>3.085</td><td>−35,8%</td></tr>
+<tr><td>Lazio</td><td>5.693</td><td>−6,7%</td><td>3.735</td><td>4.611</td><td>−13,8%</td><td>1.952</td><td>−11,4%</td></tr>
+<tr><td>Campania</td><td>3.649</td><td>−20,6%</td><td>2.370</td><td>4.007</td><td>−10,7%</td><td>1.543</td><td>+0,4%</td></tr>
+<tr><td>Piemonte</td><td>3.574</td><td>−11,9%</td><td>3.067</td><td>7.340</td><td>−9,1%</td><td>2.103</td><td>−12,8%</td></tr>
+<tr><td>Emilia-Romagna</td><td>2.748</td><td>−1,9%</td><td>1.911</td><td>8.656</td><td>+0,2%</td><td>1.768</td><td>−1,7%</td></tr>
+<tr><td>Puglia</td><td>2.660</td><td>−0,4%</td><td>2.097</td><td>4.845</td><td>−0,3%</td><td>758</td><td>−3,9%</td></tr>
+<tr><td>Toscana</td><td>2.427</td><td>−1,1%</td><td>1.765</td><td>5.723</td><td>−8,3%</td><td>1.348</td><td>−20,9%</td></tr>
+<tr><td>Liguria</td><td>2.115</td><td>−0,3%</td><td>1.560</td><td>2.950</td><td>−6,2%</td><td>943</td><td>−2,4%</td></tr>
+<tr><td>Veneto</td><td>2.091</td><td>+0,5%</td><td>1.521</td><td>3.851</td><td>−7,2%</td><td>1.335</td><td>−19,6%</td></tr>
+<tr><td>Sicilia</td><td>1.735</td><td>−11,3%</td><td>682</td><td>3.518</td><td>−9,5%</td><td>661</td><td>−11,7%</td></tr>
+<tr><td>Friuli-Venezia Giulia</td><td>942</td><td>+37,9%</td><td>624</td><td>1.191</td><td>+7,0%</td><td>359</td><td>+15,1%</td></tr>
+<tr><td>Abruzzo</td><td>833</td><td>−37,1%</td><td>730</td><td>1.052</td><td>−18,4%</td><td>497</td><td>+13,0%</td></tr>
+<tr><td>Marche</td><td>815</td><td>−11,5%</td><td>628</td><td>1.289</td><td>−17,7%</td><td>659</td><td>+66,0%</td></tr>
+<tr><td>Umbria</td><td>466</td><td>−15,3%</td><td>390</td><td>292</td><td>−12,8%</td><td>226</td><td>−11,7%</td></tr>
+<tr><td>Trentino-Alto Adige</td><td>432</td><td>+5,4%</td><td>252</td><td>435</td><td>−2,5%</td><td>248</td><td>−15,6%</td></tr>
+<tr><td>Sardegna</td><td>350</td><td>−15,5%</td><td>131</td><td>606</td><td>−32,1%</td><td>237</td><td>−16,5%</td></tr>
+<tr><td>Calabria</td><td>181</td><td>+5,2%</td><td>155</td><td>519</td><td>+11,9%</td><td>214</td><td>−34,8%</td></tr>
+<tr><td>Molise</td><td>114</td><td>+10,7%</td><td>112</td><td>478</td><td>−16,7%</td><td>255</td><td>−11,8%</td></tr>
+<tr><td>Basilicata</td><td>105</td><td>+29,6%</td><td>93</td><td>348</td><td>−7,0%</td><td>82</td><td>0,0%</td></tr>
+<tr><td>Valle d'Aosta</td><td>64</td><td>−24,7%</td><td>54</td><td>177</td><td>−14,1%</td><td>19</td><td>−36,7%</td></tr>
+<tr><td><strong>Italia</strong></td><td><strong>37.122</strong></td><td><strong>−7,6%</strong></td><td><strong>26.632</strong></td><td><strong>61.856</strong></td><td><strong>−23,7%</strong></td><td><strong>18.292</strong></td><td><strong>−14,3%</strong></td></tr>
+</tbody></table></div>
+
+<h2>Sfratti 2025 per provincia</h2>
+<p>Le province sono raggruppate per regione e sono le 106 riportate dal Ministero (il Sud Sardegna non compare separatamente). Il trattino indica che nel 2024 il valore era zero e la variazione non si può calcolare.</p>
+<div style="overflow-x:auto;width:0;min-width:100%"><table style="min-width:760px">
+<thead><tr><th>Provincia</th><th>Provvedimenti</th><th>Var.</th><th>di cui morosità e altre cause</th><th>Richieste di esecuzione</th><th>Var.</th><th>Sfratti eseguiti</th><th>Var.</th></tr></thead>
+<tbody>
+<tr><td><strong>Abruzzo</strong></td><td><strong>833</strong></td><td><strong>−37,1%</strong></td><td><strong>730</strong></td><td><strong>1.052</strong></td><td><strong>−18,4%</strong></td><td><strong>497</strong></td><td><strong>+13,0%</strong></td></tr>
+<tr><td>Chieti</td><td>138</td><td>−8,6%</td><td>111</td><td>144</td><td>+29,7%</td><td>60</td><td>+30,4%</td></tr>
+<tr><td>L'Aquila</td><td>79</td><td>−14,1%</td><td>79</td><td>97</td><td>−7,6%</td><td>80</td><td>+66,7%</td></tr>
+<tr><td>Pescara</td><td>497</td><td>−47,8%</td><td>448</td><td>525</td><td>−33,7%</td><td>281</td><td>+16,1%</td></tr>
+<tr><td>Teramo</td><td>119</td><td>−7,8%</td><td>92</td><td>286</td><td>+1,8%</td><td>76</td><td>−26,9%</td></tr>
+<tr><td><strong>Basilicata</strong></td><td><strong>105</strong></td><td><strong>+29,6%</strong></td><td><strong>93</strong></td><td><strong>348</strong></td><td><strong>−7,0%</strong></td><td><strong>82</strong></td><td><strong>0,0%</strong></td></tr>
+<tr><td>Matera</td><td>105</td><td>+59,1%</td><td>93</td><td>216</td><td>−1,4%</td><td>45</td><td>+21,6%</td></tr>
+<tr><td>Potenza</td><td>0</td><td>−100,0%</td><td>0</td><td>132</td><td>−14,8%</td><td>37</td><td>−17,8%</td></tr>
+<tr><td><strong>Calabria</strong></td><td><strong>181</strong></td><td><strong>+5,2%</strong></td><td><strong>155</strong></td><td><strong>519</strong></td><td><strong>+11,9%</strong></td><td><strong>214</strong></td><td><strong>−34,8%</strong></td></tr>
+<tr><td>Catanzaro</td><td>51</td><td>+82,1%</td><td>44</td><td>230</td><td>+3,1%</td><td>82</td><td>−11,8%</td></tr>
+<tr><td>Cosenza</td><td>112</td><td>−3,4%</td><td>98</td><td>266</td><td>+11,3%</td><td>79</td><td>−54,9%</td></tr>
+<tr><td>Crotone</td><td>17</td><td>−37,0%</td><td>12</td><td>23</td><td>+1.050,0%</td><td>7</td><td>−61,1%</td></tr>
+<tr><td>Reggio Calabria</td><td>0</td><td>—</td><td>0</td><td>0</td><td>—</td><td>40</td><td>+5,3%</td></tr>
+<tr><td>Vibo Valentia</td><td>1</td><td>0,0%</td><td>1</td><td>0</td><td>—</td><td>6</td><td>+50,0%</td></tr>
+<tr><td><strong>Campania</strong></td><td><strong>3.649</strong></td><td><strong>−20,6%</strong></td><td><strong>2.370</strong></td><td><strong>4.007</strong></td><td><strong>−10,7%</strong></td><td><strong>1.543</strong></td><td><strong>+0,4%</strong></td></tr>
+<tr><td>Avellino</td><td>684</td><td>+2,1%</td><td>312</td><td>195</td><td>−1,5%</td><td>136</td><td>+13,3%</td></tr>
+<tr><td>Benevento</td><td>49</td><td>−24,6%</td><td>24</td><td>204</td><td>−20,6%</td><td>60</td><td>−31,0%</td></tr>
+<tr><td>Caserta</td><td>306</td><td>−38,3%</td><td>251</td><td>268</td><td>−14,6%</td><td>181</td><td>+3,4%</td></tr>
+<tr><td>Napoli</td><td>2.376</td><td>−24,8%</td><td>1.604</td><td>3.106</td><td>−11,6%</td><td>1.111</td><td>−0,4%</td></tr>
+<tr><td>Salerno</td><td>234</td><td>+14,1%</td><td>179</td><td>234</td><td>+14,1%</td><td>55</td><td>+37,5%</td></tr>
+<tr><td><strong>Emilia-Romagna</strong></td><td><strong>2.748</strong></td><td><strong>−1,9%</strong></td><td><strong>1.911</strong></td><td><strong>8.656</strong></td><td><strong>+0,2%</strong></td><td><strong>1.768</strong></td><td><strong>−1,7%</strong></td></tr>
+<tr><td>Bologna</td><td>680</td><td>+7,1%</td><td>380</td><td>3.008</td><td>+6,4%</td><td>435</td><td>+4,6%</td></tr>
+<tr><td>Ferrara</td><td>194</td><td>+18,3%</td><td>144</td><td>167</td><td>+5,0%</td><td>136</td><td>+14,3%</td></tr>
+<tr><td>Forlì-Cesena</td><td>239</td><td>+3,5%</td><td>139</td><td>292</td><td>−5,5%</td><td>71</td><td>−14,5%</td></tr>
+<tr><td>Modena</td><td>396</td><td>−13,5%</td><td>289</td><td>1.156</td><td>−17,1%</td><td>336</td><td>+1,8%</td></tr>
+<tr><td>Parma</td><td>336</td><td>−16,2%</td><td>237</td><td>999</td><td>+3,8%</td><td>226</td><td>−9,2%</td></tr>
+<tr><td>Piacenza</td><td>197</td><td>+3,1%</td><td>168</td><td>762</td><td>+15,6%</td><td>124</td><td>+9,7%</td></tr>
+<tr><td>Ravenna</td><td>181</td><td>−23,6%</td><td>135</td><td>531</td><td>+11,3%</td><td>160</td><td>−14,9%</td></tr>
+<tr><td>Reggio Emilia</td><td>286</td><td>+15,3%</td><td>286</td><td>927</td><td>+5,9%</td><td>174</td><td>−2,8%</td></tr>
+<tr><td>Rimini</td><td>239</td><td>+1,3%</td><td>133</td><td>814</td><td>−16,9%</td><td>106</td><td>−13,1%</td></tr>
+<tr><td><strong>Friuli-Venezia Giulia</strong></td><td><strong>942</strong></td><td><strong>+37,9%</strong></td><td><strong>624</strong></td><td><strong>1.191</strong></td><td><strong>+7,0%</strong></td><td><strong>359</strong></td><td><strong>+15,1%</strong></td></tr>
+<tr><td>Gorizia</td><td>45</td><td>−30,8%</td><td>34</td><td>119</td><td>+4,4%</td><td>32</td><td>+6,7%</td></tr>
+<tr><td>Pordenone</td><td>420</td><td>+202,2%</td><td>269</td><td>285</td><td>+33,2%</td><td>57</td><td>−9,5%</td></tr>
+<tr><td>Trieste</td><td>277</td><td>+9,1%</td><td>161</td><td>501</td><td>−1,6%</td><td>154</td><td>+16,7%</td></tr>
+<tr><td>Udine</td><td>200</td><td>−11,1%</td><td>160</td><td>286</td><td>+3,6%</td><td>116</td><td>+33,3%</td></tr>
+<tr><td><strong>Lazio</strong></td><td><strong>5.693</strong></td><td><strong>−6,7%</strong></td><td><strong>3.735</strong></td><td><strong>4.611</strong></td><td><strong>−13,8%</strong></td><td><strong>1.952</strong></td><td><strong>−11,4%</strong></td></tr>
+<tr><td>Frosinone</td><td>260</td><td>+176,6%</td><td>255</td><td>303</td><td>+17,4%</td><td>79</td><td>+8,2%</td></tr>
+<tr><td>Latina</td><td>309</td><td>−8,8%</td><td>227</td><td>293</td><td>−12,8%</td><td>222</td><td>−18,1%</td></tr>
+<tr><td>Rieti</td><td>87</td><td>+14,5%</td><td>85</td><td>45</td><td>−68,5%</td><td>29</td><td>−3,3%</td></tr>
+<tr><td>Roma</td><td>4.793</td><td>−9,3%</td><td>2.955</td><td>3.371</td><td>−16,6%</td><td>1.516</td><td>−12,1%</td></tr>
+<tr><td>Viterbo</td><td>244</td><td>−20,3%</td><td>213</td><td>599</td><td>+4,9%</td><td>106</td><td>0,0%</td></tr>
+<tr><td><strong>Liguria</strong></td><td><strong>2.115</strong></td><td><strong>−0,3%</strong></td><td><strong>1.560</strong></td><td><strong>2.950</strong></td><td><strong>−6,2%</strong></td><td><strong>943</strong></td><td><strong>−2,4%</strong></td></tr>
+<tr><td>Genova</td><td>770</td><td>−17,2%</td><td>632</td><td>1.527</td><td>−7,6%</td><td>483</td><td>−8,0%</td></tr>
+<tr><td>Imperia</td><td>900</td><td>+24,3%</td><td>574</td><td>707</td><td>+2,6%</td><td>254</td><td>+2,0%</td></tr>
+<tr><td>La Spezia</td><td>160</td><td>−7,5%</td><td>128</td><td>215</td><td>−13,0%</td><td>112</td><td>+30,2%</td></tr>
+<tr><td>Savona</td><td>285</td><td>−3,4%</td><td>226</td><td>501</td><td>−9,9%</td><td>94</td><td>−11,3%</td></tr>
+<tr><td><strong>Lombardia</strong></td><td><strong>6.128</strong></td><td><strong>−6,8%</strong></td><td><strong>4.755</strong></td><td><strong>9.968</strong></td><td><strong>−60,1%</strong></td><td><strong>3.085</strong></td><td><strong>−35,8%</strong></td></tr>
+<tr><td>Bergamo</td><td>486</td><td>−38,9%</td><td>384</td><td>1.842</td><td>−2,5%</td><td>360</td><td>+3,7%</td></tr>
+<tr><td>Brescia</td><td>778</td><td>+0,8%</td><td>535</td><td>2.039</td><td>−3,5%</td><td>530</td><td>−2,4%</td></tr>
+<tr><td>Como</td><td>308</td><td>−21,6%</td><td>242</td><td>239</td><td>−24,1%</td><td>198</td><td>−16,8%</td></tr>
+<tr><td>Cremona</td><td>231</td><td>+6,9%</td><td>191</td><td>176</td><td>−10,7%</td><td>113</td><td>−14,4%</td></tr>
+<tr><td>Lecco</td><td>196</td><td>+18,8%</td><td>145</td><td>434</td><td>−18,7%</td><td>90</td><td>−11,8%</td></tr>
+<tr><td>Lodi</td><td>154</td><td>−4,3%</td><td>128</td><td>131</td><td>−14,9%</td><td>50</td><td>−9,1%</td></tr>
+<tr><td>Mantova</td><td>259</td><td>−4,1%</td><td>215</td><td>637</td><td>−8,2%</td><td>125</td><td>−7,4%</td></tr>
+<tr><td>Milano</td><td>1.834</td><td>+6,3%</td><td>1.348</td><td>189</td><td>−98,7%</td><td>111</td><td>−93,0%</td></tr>
+<tr><td>Monza e Brianza</td><td>634</td><td>−10,7%</td><td>506</td><td>2.493</td><td>−21,1%</td><td>548</td><td>−2,3%</td></tr>
+<tr><td>Pavia</td><td>542</td><td>+2,5%</td><td>446</td><td>338</td><td>−14,4%</td><td>564</td><td>−13,1%</td></tr>
+<tr><td>Sondrio</td><td>43</td><td>+7,5%</td><td>41</td><td>41</td><td>−6,8%</td><td>37</td><td>+19,4%</td></tr>
+<tr><td>Varese</td><td>663</td><td>−16,8%</td><td>574</td><td>1.409</td><td>+2,1%</td><td>359</td><td>−12,9%</td></tr>
+<tr><td><strong>Marche</strong></td><td><strong>815</strong></td><td><strong>−11,5%</strong></td><td><strong>628</strong></td><td><strong>1.289</strong></td><td><strong>−17,7%</strong></td><td><strong>659</strong></td><td><strong>+66,0%</strong></td></tr>
+<tr><td>Ancona</td><td>317</td><td>−14,6%</td><td>238</td><td>401</td><td>+7,2%</td><td>223</td><td>+23,2%</td></tr>
+<tr><td>Ascoli Piceno</td><td>81</td><td>+22,7%</td><td>81</td><td>41</td><td>−85,5%</td><td>254</td><td>+379,2%</td></tr>
+<tr><td>Fermo</td><td>86</td><td>−25,2%</td><td>74</td><td>295</td><td>+16,1%</td><td>32</td><td>−8,6%</td></tr>
+<tr><td>Macerata</td><td>126</td><td>−5,3%</td><td>99</td><td>380</td><td>−20,0%</td><td>101</td><td>+29,5%</td></tr>
+<tr><td>Pesaro e Urbino</td><td>205</td><td>−13,1%</td><td>136</td><td>172</td><td>−5,0%</td><td>49</td><td>−2,0%</td></tr>
+<tr><td><strong>Molise</strong></td><td><strong>114</strong></td><td><strong>+10,7%</strong></td><td><strong>112</strong></td><td><strong>478</strong></td><td><strong>−16,7%</strong></td><td><strong>255</strong></td><td><strong>−11,8%</strong></td></tr>
+<tr><td>Campobasso</td><td>98</td><td>+19,5%</td><td>98</td><td>423</td><td>−20,2%</td><td>240</td><td>−14,3%</td></tr>
+<tr><td>Isernia</td><td>16</td><td>−23,8%</td><td>14</td><td>55</td><td>+25,0%</td><td>15</td><td>+66,7%</td></tr>
+<tr><td><strong>Piemonte</strong></td><td><strong>3.574</strong></td><td><strong>−11,9%</strong></td><td><strong>3.067</strong></td><td><strong>7.340</strong></td><td><strong>−9,1%</strong></td><td><strong>2.103</strong></td><td><strong>−12,8%</strong></td></tr>
+<tr><td>Alessandria</td><td>356</td><td>−22,6%</td><td>333</td><td>1.299</td><td>+3,3%</td><td>201</td><td>+4,1%</td></tr>
+<tr><td>Asti</td><td>156</td><td>+9,1%</td><td>145</td><td>598</td><td>+10,7%</td><td>82</td><td>+1,2%</td></tr>
+<tr><td>Biella</td><td>123</td><td>−27,2%</td><td>122</td><td>139</td><td>−34,1%</td><td>37</td><td>−41,3%</td></tr>
+<tr><td>Cuneo</td><td>309</td><td>−14,4%</td><td>261</td><td>1.065</td><td>−3,6%</td><td>167</td><td>−3,5%</td></tr>
+<tr><td>Novara</td><td>325</td><td>−5,2%</td><td>279</td><td>638</td><td>−22,2%</td><td>134</td><td>−22,5%</td></tr>
+<tr><td>Torino</td><td>2.086</td><td>−11,2%</td><td>1.720</td><td>3.171</td><td>−15,4%</td><td>1.330</td><td>−17,9%</td></tr>
+<tr><td>Verbania</td><td>87</td><td>+17,6%</td><td>87</td><td>185</td><td>+9,5%</td><td>59</td><td>+59,5%</td></tr>
+<tr><td>Vercelli</td><td>132</td><td>−16,5%</td><td>120</td><td>245</td><td>+8,4%</td><td>93</td><td>+27,4%</td></tr>
+<tr><td><strong>Puglia</strong></td><td><strong>2.660</strong></td><td><strong>−0,4%</strong></td><td><strong>2.097</strong></td><td><strong>4.845</strong></td><td><strong>−0,3%</strong></td><td><strong>758</strong></td><td><strong>−3,9%</strong></td></tr>
+<tr><td>Bari</td><td>1.144</td><td>+6,5%</td><td>880</td><td>2.992</td><td>−1,5%</td><td>380</td><td>+3,8%</td></tr>
+<tr><td>Barletta-Andria-Trani</td><td>642</td><td>+8,8%</td><td>510</td><td>725</td><td>+0,6%</td><td>156</td><td>−13,3%</td></tr>
+<tr><td>Brindisi</td><td>153</td><td>−19,0%</td><td>131</td><td>395</td><td>+10,0%</td><td>25</td><td>−40,5%</td></tr>
+<tr><td>Foggia</td><td>235</td><td>−18,4%</td><td>191</td><td>366</td><td>+20,4%</td><td>99</td><td>+20,7%</td></tr>
+<tr><td>Lecce</td><td>241</td><td>−0,4%</td><td>180</td><td>367</td><td>−16,0%</td><td>98</td><td>−17,6%</td></tr>
+<tr><td>Taranto</td><td>245</td><td>−15,2%</td><td>205</td><td>0</td><td>—</td><td>0</td><td>—</td></tr>
+<tr><td><strong>Sardegna</strong></td><td><strong>350</strong></td><td><strong>−15,5%</strong></td><td><strong>131</strong></td><td><strong>606</strong></td><td><strong>−32,1%</strong></td><td><strong>237</strong></td><td><strong>−16,5%</strong></td></tr>
+<tr><td>Cagliari</td><td>178</td><td>−27,0%</td><td>9</td><td>271</td><td>−32,4%</td><td>121</td><td>−7,6%</td></tr>
+<tr><td>Nuoro</td><td>19</td><td>−5,0%</td><td>8</td><td>23</td><td>−8,0%</td><td>10</td><td>−63,0%</td></tr>
+<tr><td>Oristano</td><td>20</td><td>+33,3%</td><td>20</td><td>0</td><td>—</td><td>0</td><td>—</td></tr>
+<tr><td>Sassari</td><td>133</td><td>−1,5%</td><td>94</td><td>312</td><td>−33,0%</td><td>106</td><td>−15,9%</td></tr>
+<tr><td><strong>Sicilia</strong></td><td><strong>1.735</strong></td><td><strong>−11,3%</strong></td><td><strong>682</strong></td><td><strong>3.518</strong></td><td><strong>−9,5%</strong></td><td><strong>661</strong></td><td><strong>−11,7%</strong></td></tr>
+<tr><td>Agrigento</td><td>89</td><td>−8,2%</td><td>70</td><td>196</td><td>−9,3%</td><td>41</td><td>−29,3%</td></tr>
+<tr><td>Caltanissetta</td><td>0</td><td>—</td><td>0</td><td>0</td><td>—</td><td>25</td><td>−13,8%</td></tr>
+<tr><td>Catania</td><td>12</td><td>−25,0%</td><td>12</td><td>0</td><td>—</td><td>0</td><td>—</td></tr>
+<tr><td>Enna</td><td>0</td><td>—</td><td>0</td><td>30</td><td>−31,8%</td><td>12</td><td>+20,0%</td></tr>
+<tr><td>Messina</td><td>167</td><td>−12,1%</td><td>140</td><td>164</td><td>−31,1%</td><td>61</td><td>−16,4%</td></tr>
+<tr><td>Palermo</td><td>992</td><td>−11,1%</td><td>56</td><td>1.663</td><td>−4,7%</td><td>347</td><td>+1,2%</td></tr>
+<tr><td>Ragusa</td><td>113</td><td>−18,1%</td><td>107</td><td>489</td><td>+6,5%</td><td>71</td><td>−7,8%</td></tr>
+<tr><td>Siracusa</td><td>145</td><td>−25,6%</td><td>102</td><td>836</td><td>−9,2%</td><td>80</td><td>+15,9%</td></tr>
+<tr><td>Trapani</td><td>217</td><td>+5,9%</td><td>195</td><td>140</td><td>−47,2%</td><td>24</td><td>−73,3%</td></tr>
+<tr><td><strong>Toscana</strong></td><td><strong>2.427</strong></td><td><strong>−1,1%</strong></td><td><strong>1.765</strong></td><td><strong>5.723</strong></td><td><strong>−8,3%</strong></td><td><strong>1.348</strong></td><td><strong>−20,9%</strong></td></tr>
+<tr><td>Arezzo</td><td>189</td><td>+4,4%</td><td>151</td><td>246</td><td>−5,7%</td><td>122</td><td>+14,0%</td></tr>
+<tr><td>Firenze</td><td>538</td><td>−14,2%</td><td>360</td><td>2.004</td><td>−14,4%</td><td>312</td><td>−31,3%</td></tr>
+<tr><td>Grosseto</td><td>179</td><td>−4,8%</td><td>146</td><td>273</td><td>−9,9%</td><td>104</td><td>+9,5%</td></tr>
+<tr><td>Livorno</td><td>297</td><td>+16,0%</td><td>229</td><td>254</td><td>−4,9%</td><td>104</td><td>−20,0%</td></tr>
+<tr><td>Lucca</td><td>233</td><td>+24,6%</td><td>180</td><td>497</td><td>−19,1%</td><td>142</td><td>−38,0%</td></tr>
+<tr><td>Massa-Carrara</td><td>122</td><td>−12,9%</td><td>94</td><td>266</td><td>−0,4%</td><td>66</td><td>+3,1%</td></tr>
+<tr><td>Pisa</td><td>329</td><td>+23,2%</td><td>184</td><td>1.004</td><td>+15,1%</td><td>109</td><td>−47,3%</td></tr>
+<tr><td>Pistoia</td><td>218</td><td>−14,8%</td><td>171</td><td>311</td><td>−22,6%</td><td>112</td><td>−8,2%</td></tr>
+<tr><td>Prato</td><td>184</td><td>−8,5%</td><td>142</td><td>663</td><td>−1,2%</td><td>211</td><td>−3,2%</td></tr>
+<tr><td>Siena</td><td>138</td><td>−8,6%</td><td>108</td><td>205</td><td>−17,0%</td><td>66</td><td>−16,5%</td></tr>
+<tr><td><strong>Trentino-Alto Adige</strong></td><td><strong>432</strong></td><td><strong>+5,4%</strong></td><td><strong>252</strong></td><td><strong>435</strong></td><td><strong>−2,5%</strong></td><td><strong>248</strong></td><td><strong>−15,6%</strong></td></tr>
+<tr><td>Bolzano</td><td>240</td><td>+8,1%</td><td>120</td><td>173</td><td>−2,8%</td><td>112</td><td>−22,2%</td></tr>
+<tr><td>Trento</td><td>192</td><td>+2,1%</td><td>132</td><td>262</td><td>−2,2%</td><td>136</td><td>−9,3%</td></tr>
+<tr><td><strong>Umbria</strong></td><td><strong>466</strong></td><td><strong>−15,3%</strong></td><td><strong>390</strong></td><td><strong>292</strong></td><td><strong>−12,8%</strong></td><td><strong>226</strong></td><td><strong>−11,7%</strong></td></tr>
+<tr><td>Perugia</td><td>354</td><td>−3,5%</td><td>278</td><td>155</td><td>−20,5%</td><td>163</td><td>−18,9%</td></tr>
+<tr><td>Terni</td><td>112</td><td>−38,8%</td><td>112</td><td>137</td><td>−2,1%</td><td>63</td><td>+14,5%</td></tr>
+<tr><td><strong>Valle d'Aosta</strong></td><td><strong>64</strong></td><td><strong>−24,7%</strong></td><td><strong>54</strong></td><td><strong>177</strong></td><td><strong>−14,1%</strong></td><td><strong>19</strong></td><td><strong>−36,7%</strong></td></tr>
+<tr><td><strong>Veneto</strong></td><td><strong>2.091</strong></td><td><strong>+0,5%</strong></td><td><strong>1.521</strong></td><td><strong>3.851</strong></td><td><strong>−7,2%</strong></td><td><strong>1.335</strong></td><td><strong>−19,6%</strong></td></tr>
+<tr><td>Belluno</td><td>43</td><td>+10,3%</td><td>33</td><td>59</td><td>−29,8%</td><td>24</td><td>−27,3%</td></tr>
+<tr><td>Padova</td><td>271</td><td>−17,9%</td><td>205</td><td>827</td><td>+91,9%</td><td>296</td><td>−4,2%</td></tr>
+<tr><td>Rovigo</td><td>126</td><td>+21,2%</td><td>114</td><td>120</td><td>−8,4%</td><td>40</td><td>−20,0%</td></tr>
+<tr><td>Treviso</td><td>443</td><td>+9,1%</td><td>349</td><td>304</td><td>+14,7%</td><td>177</td><td>+0,6%</td></tr>
+<tr><td>Venezia</td><td>103</td><td>−16,3%</td><td>74</td><td>1.142</td><td>−30,8%</td><td>236</td><td>−52,5%</td></tr>
+<tr><td>Verona</td><td>623</td><td>−3,4%</td><td>390</td><td>1.062</td><td>−9,5%</td><td>324</td><td>−10,5%</td></tr>
+<tr><td>Vicenza</td><td>482</td><td>+11,3%</td><td>356</td><td>337</td><td>−19,0%</td><td>238</td><td>+1,7%</td></tr>
+</tbody></table></div>
+
+<h2>Come sono cambiati gli sfratti dal 2014 al 2025</h2>
+<p>Il 2014 è l'anno con più provvedimenti dell'intera serie, che parte dal 2004; il minimo è del 2020. I totali di richieste e sfratti eseguiti del 2023, del 2024 e del 2025 risentono del dato di Milano.</p>
+<div style="overflow-x:auto;width:0;min-width:100%"><table style="min-width:480px">
+<thead><tr><th>Anno</th><th>Provvedimenti</th><th>Richieste di esecuzione</th><th>Sfratti eseguiti</th></tr></thead>
+<tbody>
+<tr><td>2014</td><td>77.526</td><td>150.353</td><td>36.340</td></tr>
+<tr><td>2015</td><td>65.344</td><td>153.969</td><td>32.723</td></tr>
+<tr><td>2016</td><td>63.919</td><td>158.833</td><td>35.367</td></tr>
+<tr><td>2017</td><td>59.830</td><td>132.228</td><td>31.946</td></tr>
+<tr><td>2018</td><td>56.259</td><td>118.927</td><td>30.161</td></tr>
+<tr><td>2019</td><td>49.459</td><td>102.081</td><td>26.644</td></tr>
+<tr><td>2020</td><td>32.536</td><td>22.841</td><td>5.270</td></tr>
+<tr><td>2021</td><td>38.254</td><td>33.208</td><td>9.537</td></tr>
+<tr><td>2022</td><td>41.849</td><td>99.316</td><td>30.385</td></tr>
+<tr><td>2023</td><td>39.373</td><td>73.809</td><td>21.345</td></tr>
+<tr><td>2024</td><td>40.158</td><td>81.054</td><td>21.337</td></tr>
+<tr><td>2025</td><td>37.122</td><td>61.856</td><td>18.292</td></tr>
+</tbody></table></div>
+
+<h2>Come leggere i dati</h2>
+<ul>
+<li><strong>Riguardano solo le abitazioni.</strong> Negozi, uffici e capannoni non sono compresi.</li>
+<li><strong>Le tre colonne misurano cose diverse.</strong> Il provvedimento è il titolo emesso dall'autorità giudiziaria, la richiesta di esecuzione è quella presentata all'ufficiale giudiziario, lo sfratto eseguito è quello avvenuto con il suo intervento. Non seguono per forza gli stessi casi: uno sfratto eseguito nel 2025 può nascere da un provvedimento di anni prima.</li>
+<li><strong>Chi lascia la casa da solo non compare fra gli eseguiti.</strong> La colonna conta soltanto i rilasci con l'ufficiale giudiziario.</li>
+<li><strong>Uno zero non significa per forza assenza di sfratti.</strong> In alcune province, come Taranto, Catania, Potenza, Caltanissetta e Reggio Calabria, una o più voci sono a zero: può dipendere dalla mancata trasmissione dei dati.</li>
+<li><strong>Altri dati da leggere con cautela.</strong> Ad Ascoli Piceno le richieste scendono da 282 a 41 e gli eseguiti salgono da 53 a 254: le due voci potrebbero essere state scambiate, e da qui viene gran parte dell'aumento delle Marche. A Salerno provvedimenti e richieste hanno lo stesso valore sia nel 2024 sia nel 2025. Roma (956) e Palermo (763) contano da sole 1.719 dei 2.075 provvedimenti italiani per necessità del locatore.</li>
+<li><strong>I dati arrivano dagli uffici giudiziari</strong>, che li inviano ogni mese alle Prefetture; l'Ufficio Centrale di Statistica li elabora e li pubblica una volta l'anno.</li>
+</ul>
+<p>Per capire quanto dura una singola procedura può leggere la guida ai <a href="/blog/tempi-sfratto-per-morosita/">tempi dello sfratto per morosità</a>; per la fase finale, quella sull'<a href="/blog/esecuzione-sfratto-forza-pubblica/">esecuzione dello sfratto con la forza pubblica</a>.</p>
+
+<h2>Fonte e uso dei dati</h2>
+<p>Fonte: Ministero dell'Interno, Ufficio Centrale di Statistica, <a href="https://ucs.interno.gov.it/it/le-statistiche/le-indagini/territorio/procedure-di-rilascio-di-immobili-ad-uso-abitativo" target="_blank" rel="noopener">Procedure di rilascio di immobili ad uso abitativo</a> (INT 00004), edizione 2026, dati 2025, pubblicata il 6 ottobre 2026. Il confronto usa l'edizione precedente, con i dati 2024. La pagina del Ministero rimanda ora a un file ricaricato a dicembre 2026, che al 2 gennaio 2027 non risultava scaricabile: se contiene correzioni, aggiorneremo queste tabelle.</p>
+<p>Giornalisti, associazioni e studiosi possono riprendere le tabelle e i nostri calcoli citando il Ministero dell'Interno come fonte dei dati e Sfratto Sicuro, con un collegamento a questa pagina, per l'elaborazione.</p>
+
+<h2>Domande frequenti</h2>
+<h3>Quanti sfratti ci sono stati in Italia nel 2025?</h3>
+<p>I provvedimenti emessi sono stati 37.122, gli sfratti eseguiti con l'ufficiale giudiziario 18.292. Il secondo numero è influenzato dal dato di Milano, che appare incompleto.</p>
+<h3>Qual è la provincia con più sfratti?</h3>
+<p>Roma, con 4.793 provvedimenti nel 2025, seguita da Napoli con 2.376 e Torino con 2.086. Anche per sfratti eseguiti la prima è Roma, con 1.516.</p>
+<h3>Qual è la causa più frequente?</h3>
+<p>La voce più numerosa è «morosità e altre cause», con 26.632 provvedimenti su 37.122. Il Ministero non indica quanti siano per il solo mancato pagamento dell'affitto.</p>
+
+<p><em>Dati elaborati dalla Redazione Sfratto Sicuro. Contenuto informativo di carattere generale: non sostituisce una consulenza legale sul caso concreto.</em></p>
+`,
+  },
+  {
     slug: "piano-di-rientro-affitti-non-pagati",
     title: "Piano di rientro per affitti non pagati: cosa scrivere nell'accordo",
     description: "Piano di rientro per affitti non pagati: cosa scrivere nell'accordo con l'inquilino moroso per recuperare gli arretrati senza indebolire la tutela.",
