@@ -16,6 +16,81 @@ export interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    slug: "piano-di-rientro-affitti-non-pagati",
+    title: "Piano di rientro per affitti non pagati: cosa scrivere nell'accordo",
+    description: "Piano di rientro per affitti non pagati: cosa scrivere nell'accordo con l'inquilino moroso per recuperare gli arretrati senza indebolire la tutela.",
+    excerpt: "L'inquilino propone di pagare gli arretrati a rate. Come mettere per iscritto il piano di rientro, cosa inserire e quali errori possono indebolire la posizione del proprietario.",
+    lead: "Accettare un pagamento rateale degli affitti arretrati può essere una scelta sensata, a condizione che l'accordo sia scritto bene. Ecco cosa deve contenere un piano di rientro, quali effetti produce e come evitare che diventi un ostacolo se l'inquilino smette di pagare.",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    category: "Locazioni",
+    readingTime: "7 min",
+    sourceNote: "Generato automaticamente 2027-01-02. Keyword: piano di rientro per affitti non pagati, vol 20, KD 20 (DataForSEO; termine madre piano di rientro vol 590, KD 0). Fonti verificate su Simpliciter.",
+    html: `
+<p>Quando l'inquilino accumula canoni non pagati, capita spesso che proponga di saldare il debito a rate. Il <strong>piano di rientro per affitti non pagati</strong> è l'accordo scritto con cui locatore e conduttore stabiliscono come e quando verranno pagati gli arretrati. Questa guida spiega al proprietario cosa scrivere, quali effetti produce l'accordo e quali errori evitare per non indebolire la propria posizione, anche in vista di un eventuale sfratto.</p>
+
+<h2>Che cos'è un piano di rientro per affitti non pagati</h2>
+<p>È un accordo con cui il proprietario concede all'inquilino più tempo per pagare somme già scadute. Il debito non cambia natura: restano canoni di locazione non pagati. Il codice civile lo dice in termini generali: fissare un nuovo termine di pagamento, o modificare aspetti accessori dell'obbligazione, <strong>non crea un'obbligazione nuova</strong> (art. 1231 c.c.). Perché il vecchio debito si estingua e ne nasca uno diverso, la volontà di farlo deve risultare in modo non equivoco (art. 1230 c.c.). Per questo è bene che l'accordo dica espressamente che le parti non intendono sostituire il debito originario: un testo scritto come transazione, con concessioni reciproche, può essere letto dal giudice come un rapporto nuovo.</p>
+<p>Un caso recente mostra quanto conti la formulazione dell'accordo (Cass. civ., sez. III, ord. 30 dicembre 2026 n. 34020, locazione ad uso diverso). Il conduttore, di nuovo moroso, sosteneva che un accordo firmato anni prima per evitare uno sfratto avesse introdotto aumenti illegittimi del canone. I giudici di merito lo hanno interpretato come un piano di rientro della morosità già maturata, senza alcuna volontà di aumentare il canone. La Cassazione ha respinto il ricorso, ricordando che l'interpretazione del contratto spetta al giudice di merito: sono rimaste ferme la risoluzione e la condanna al pagamento.</p>
+
+<h2>Quando può convenire accettare la rateizzazione</h2>
+<p>Non esiste una risposta valida per tutti. In generale la rateizzazione può avere senso quando:</p>
+<ul>
+<li>la morosità è recente e riguarda poche mensilità;</li>
+<li>l'inquilino ha pagato regolarmente in passato e spiega in modo verificabile la difficoltà del momento;</li>
+<li>le rate proposte sono sostenibili e si aggiungono al canone corrente, senza sostituirlo;</li>
+<li>l'inquilino può offrire una garanzia, per esempio un familiare disposto a firmare come garante.</li>
+</ul>
+<p>Conviene invece essere prudenti quando i ritardi sono abituali o le promesse precedenti non sono state mantenute: la rateizzazione rischia soltanto di rinviare il problema.</p>
+
+<h2>Cosa scrivere nel piano di rientro: la checklist</h2>
+<p>L'accordo va scritto e firmato da entrambe le parti e dall'eventuale garante. Gli elementi da inserire sono questi:</p>
+<ul>
+<li><strong>Riconoscimento del debito.</strong> L'inquilino dichiara di dovere una somma precisa, con l'indicazione dei mesi a cui si riferisce (per esempio i canoni da marzo a giugno) e degli eventuali oneri accessori.</li>
+<li><strong>Importo e scadenza di ogni rata.</strong> Date e importi esatti, il conto su cui pagare e la causale da riportare nel bonifico.</li>
+<li><strong>Canone corrente.</strong> L'impegno a continuare a pagare puntualmente il canone mensile, in aggiunta alle rate.</li>
+<li><strong>Canone invariato.</strong> Una frase che precisi che l'accordo riguarda solo gli arretrati e che il canone e le altre condizioni del contratto restano quelle originarie. È il punto su cui si è concentrata la lite poi giunta in Cassazione con l'ordinanza n. 34020/2026.</li>
+<li><strong>Decadenza dalla rateizzazione.</strong> La previsione che il mancato pagamento anche di una sola rata, o di un canone corrente, fa venire meno la dilazione e rende subito dovuto l'intero importo residuo.</li>
+<li><strong>Nessuna rinuncia.</strong> La precisazione che la concessione delle rate e l'incasso dei pagamenti non valgono come rinuncia ai diritti del proprietario, compresa la possibilità di chiedere la risoluzione del contratto e il rilascio dell'immobile.</li>
+<li><strong>Eventuale garante.</strong> Se un terzo si impegna a pagare, deve firmare l'accordo indicando l'importo garantito e le scadenze.</li>
+</ul>
+
+<h2>Gli effetti del piano di rientro per il proprietario</h2>
+<h3>Una prova scritta del debito</h3>
+<p>Il riconoscimento firmato dall'inquilino dispensa il proprietario dall'onere di provare il rapporto da cui nasce il debito: la sua esistenza si presume fino a prova contraria (art. 1988 c.c.). È utile anche per chiedere un <a href="/blog/decreto-ingiuntivo-canoni-locazione/">decreto ingiuntivo per i canoni non pagati</a>, se le rate non vengono versate.</p>
+<h3>Interrompe la prescrizione</h3>
+<p>I canoni di locazione si prescrivono in cinque anni (art. 2948, n. 3, c.c.). Il riconoscimento del debito da parte dell'inquilino interrompe la prescrizione dei canoni non ancora prescritti (art. 2944 c.c.). Approfondimento: la guida alla <a href="/blog/prescrizione-canone-locazione/">prescrizione del canone di locazione</a>.</p>
+<h3>Non è, da solo, un titolo per il pignoramento</h3>
+<p>Una scrittura privata semplice non consente di procedere subito al pignoramento: serve prima un provvedimento del giudice, come il decreto ingiuntivo. Diverso è il caso della scrittura privata con firme autenticate, per esempio da un notaio: la legge la considera titolo esecutivo per le obbligazioni di somme di denaro in essa contenute, purché il credito sia certo, liquido ed esigibile (art. 474 c.p.c.). Per ottenere il rilascio forzato dell'immobile, invece, la scrittura privata autenticata non basta: occorre un provvedimento del giudice, come l'ordinanza di convalida dello sfratto, oppure un atto ricevuto da notaio o da altro pubblico ufficiale autorizzato.</p>
+
+<h2>Piano di rientro e sfratto per morosità</h2>
+<p>Concedere le rate non significa rinunciare a tutelarsi. Secondo la Cassazione, la tolleranza del locatore verso pagamenti tardivi non modifica le scadenze del contratto e non dà all'inquilino il diritto di pagare quando gli conviene: il locatore può manifestare, per il futuro, la volontà di esigere il pagamento puntuale (Cass. civ., sez. III, ord. 31 dicembre 2026 n. 34256). Diverso è il piano di rientro firmato: la dilazione degli arretrati è concordata e vincola anche il proprietario finché l'inquilino rispetta le rate. Per questo servono la clausola di decadenza e una dichiarazione scritta che non saranno tollerati ritardi sul canone corrente.</p>
+<p>Nelle locazioni abitative, salvo il termine di grazia di cui si dirà, la legge considera motivo di risoluzione del contratto il mancato pagamento del canone decorsi venti giorni dalla scadenza (art. 5, legge 392/1978). Se l'inquilino non rispetta il piano e decade dalla rateizzazione, il proprietario può quindi valutare l'intimazione di sfratto per morosità, facendo valere sia gli arretrati residui sia i canoni successivi non pagati. Nelle locazioni ad uso diverso quella soglia non si applica direttamente e la gravità dell'inadempimento è valutata dal giudice caso per caso.</p>
+<p>Se lo sfratto è già stato avviato, l'accordo deve indicare con precisione che cosa accade alla causa: per esempio un rinvio concordato dell'udienza, con la ripresa del procedimento in caso di mancato pagamento. È una scelta da valutare con l'avvocato, perché le conseguenze dipendono dalla fase in cui si trova il procedimento. Da non confondere con il termine di grazia: nelle sole locazioni abitative la legge consente all'inquilino di sanare la morosità in giudizio, pagando alla prima udienza canoni, oneri, interessi e spese, oppure entro un termine concesso dal giudice in caso di comprovate difficoltà (di regola fino a novanta giorni). È ammesso per un numero limitato di volte in quattro anni (art. 55, legge 392/1978). Il piano di rientro, invece, nasce solo dall'accordo delle parti e non toglie all'inquilino questa facoltà.</p>
+
+<h2>Errori da evitare</h2>
+<ul>
+<li><strong>Accordi a voce o messaggi generici.</strong> Senza un testo firmato, con importi e scadenze, è difficile dimostrare che cosa si era concordato.</li>
+<li><strong>Parole ambigue sul canone.</strong> Espressioni come «nuovo canone» o «adeguamento» in un accordo sugli arretrati possono alimentare contestazioni: meglio scrivere che il canone resta invariato.</li>
+<li><strong>Rate al posto del canone corrente.</strong> Se l'inquilino paga le rate ma non l'affitto del mese, il debito continua a crescere.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Se accetto le rate, posso ancora sfrattare l'inquilino?</h3>
+<p>Sì, se l'inquilino non rispetta l'accordo. La rateizzazione concede un termine per pagare gli arretrati, che vincola anche il proprietario finché le rate sono rispettate, ma non toglie al proprietario la possibilità di agire quando le rate o i canoni correnti non vengono pagati. Conviene che l'accordo escluda espressamente qualsiasi rinuncia.</p>
+<h3>Che cosa fare se l'inquilino salta una rata?</h3>
+<p>Conviene inviare subito una comunicazione scritta che richiami la clausola di decadenza e chieda il pagamento dell'intero residuo entro un termine breve. Se il pagamento non arriva, si valuta con l'avvocato lo strumento più adatto: sfratto per morosità, decreto ingiuntivo o entrambi.</p>
+
+<h2>In sintesi</h2>
+<p>Un piano di rientro ben scritto può aiutare a recuperare gli arretrati senza passare dal tribunale e, se l'inquilino non lo rispetta, lascia al proprietario una posizione più solida. Se l'inquilino ha già mancato più scadenze, è prudente valutarlo insieme alle altre strade disponibili.</p>
+<p>Se sta valutando una proposta di rateizzazione o deve recuperare canoni arretrati, Sfratto Sicuro può esaminare i documenti con Lei, con l'assistenza dello Studio dell'Avv. Danilo Ansalone: trova le informazioni nella pagina dedicata al <a href="/servizi/recupero-canoni-non-pagati/">recupero dei canoni non pagati</a>.</p>
+
+<p><strong>Riferimenti normativi:</strong> art. 1230 c.c. (novazione oggettiva); art. 1231 c.c. (modalità che non importano novazione); art. 1988 c.c. (promessa di pagamento e ricognizione di debito); art. 2944 c.c. (interruzione per effetto di riconoscimento); art. 2948 c.c. (prescrizione di cinque anni); art. 474 c.p.c. (titolo esecutivo); art. 5 legge 27 luglio 1978 n. 392 (inadempimento del conduttore); art. 55 legge n. 392/1978 (termine per il pagamento dei canoni scaduti). Giurisprudenza: Cass. civ., sez. III, ord. 30 dicembre 2026 n. 34020; Cass. civ., sez. III, ord. 31 dicembre 2026 n. 34256.</p>
+
+<p><em>Contenuto informativo di carattere generale: non sostituisce una consulenza legale sul caso concreto.</em></p>
+`,
+  },
+  {
     slug: "raccomandata-non-ritirata-inquilino-valore-legale",
     title: "Raccomandata non ritirata dall'inquilino: valore legale per il proprietario",
     description: "Raccomandata non ritirata dall'inquilino: valore legale di disdetta e diffida in giacenza, cosa conservare e cosa vale se contesta la firma.",
